@@ -1,0 +1,41 @@
+{
+  "run_id": "20261221_231533_505384Z",
+  "recorded_at_utc": "2026-12-21T23:15:33.936581+00:00",
+  "method": "SLIM-inspired",
+  "implementation_type": "inspired",
+  "scenario": "recommendationservice_disk/1",
+  "dataset_path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\RCAEval\\data\\re2-ob\\recommendationservice_disk\\1",
+  "input_modality": "metrics",
+  "ranking_basis": "bounded interpretable metric abnormality rule voting",
+  "known_faulty_service": "recommendationservice",
+  "known_faulty_service_rank": 5,
+  "top_candidate": "redis",
+  "top_score": 1.0,
+  "candidate_count": 11,
+  "raw_output_list_counts": {
+    "ranked_root_causes": 11,
+    "triggered_rules": 192
+  },
+  "runner_runtime_seconds": 0.4201147999847308,
+  "source_mode": "run_model",
+  "source_raw_path": null,
+  "raw_json_size_bytes": 148188,
+  "frozen_raw_output_path": "raw.json",
+  "raw_sha256": "4d438926c706cf317777fa8f1c520c7a4d03561b42bd3dea1f693f01cb030c50",
+  "score_semantics": {
+    "score_type": "bounded_rule_voting_localisation_score",
+    "meaning": "Triggered-rule confidence is bounded to [0,1] and summed per component, then divided by the number of eligible metrics for that component.",
+    "display_normalisation": "within-scenario maximum = 1.0",
+    "cross_method_comparable": false
+  },
+  "rule_generation": {
+    "baseline": "first 20% of scenario observations",
+    "threshold": 3.5,
+    "counter_handling": "metrics ending in '-total' are analysed using non-negative first differences",
+    "deviation_method": "median absolute deviation with standard-deviation fallback",
+    "confidence_mapping": "1 - exp(-(deviation - threshold) / threshold)"
+  },
+  "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "git_commit": null
+}

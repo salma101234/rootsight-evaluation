@@ -1,0 +1,15 @@
+{
+  "model": "Nezha original implementation with export launcher",
+  "source_use": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0002\\nezha\\20261222_215847_220507Z\\use.json",
+  "entity_id": "pattern_0001",
+  "original_score": 1.0,
+  "rank": 1,
+  "checks": {
+    "node_score_is_null": true,
+    "finding_score_is_null": true,
+    "rank_preserved": true,
+    "candidate_role_preserved": true,
+    "validator_passed": true
+  },
+  "status": "PASS"
+}

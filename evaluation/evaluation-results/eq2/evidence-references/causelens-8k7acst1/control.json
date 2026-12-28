@@ -1,0 +1,10 @@
+{
+  "model": "CauseLens",
+  "source_use": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0001\\20261222_215327_831185Z\\use.json",
+  "source_record": "relationships[0]",
+  "checks": {
+    "empty_list_preserved_and_accepted": true,
+    "dangling_reference_rejected": true
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "20261221_231302_721031Z",
+  "scenario": "productcatalogservice_loss_1",
+  "method": "TraceDiag-style",
+  "started_at_utc": "2026-12-21T23:13:02.722128+00:00",
+  "source_mode": "run_model",
+  "status": "PASS",
+  "timings_seconds": {
+    "model_execution": 33.75197700003628,
+    "evidence_preparation": 0.002740600029937923,
+    "explanation_modelling": 0.01175659999717027,
+    "timeline_figure_preparation": 1.169160199991893,
+    "validation": 0.06101990002207458,
+    "transformation_total": 0.014497200027108192,
+    "measured_processing_total": 1.1836574000190012
+  },
+  "artifacts": {
+    "raw.json": {
+      "sha256": "62d0280e57bbf8ffcbe8b7315461266f37cbf843eb518f2d498bf04c32529ea5",
+      "bytes": 5600
+    },
+    "raw_metadata.json": {
+      "sha256": "6ceb39f1432f576cd2e4dbcca2dd711c078c323732a5b4fbf542eee5d914e496",
+      "bytes": 1319
+    },
+    "seg.json": {
+      "sha256": "98dfa473bfbb030365a59d6b92aaaa457c09d88b5d6c810e41c339b25208a5b2",
+      "bytes": 30936
+    },
+    "use.json": {
+      "sha256": "a8cd001407410c259a0f53556d99eebf311f0bdc2aeed77a9baf7876acf8f610",
+      "bytes": 21804
+    },
+    "validation\\raw_to_use_validation.json": {
+      "sha256": "434e6d4f42e0971a99b26408728d1fc7b18c63ac686f4ad3409aa3e50c67a3ba",
+      "bytes": 514186
+    },
+    "validation\\use_to_seg_validation.json": {
+      "sha256": "7c6f5443595ddf832ac56de0c0321e09717c2c17cd7e68b8f9b2e33afdd39c55",
+      "bytes": 666048
+    },
+    "validation\\visual_preparation.json": {
+      "sha256": "629605c304846068295d97c6fbfa10f6aa232a35ea67c9dc7e1f085d0702bb97",
+      "bytes": 569
+    }
+  },
+  "finished_at_utc": "2026-12-21T23:13:37.846689+00:00"
+}

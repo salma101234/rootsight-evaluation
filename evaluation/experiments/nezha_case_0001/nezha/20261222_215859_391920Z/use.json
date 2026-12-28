@@ -1,0 +1,222 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "source_method": "Nezha original implementation with export launcher",
+    "implementation_type": "original_with_export_launcher",
+    "generated_at": "2026-12-22T21:58:59.488407Z",
+    "scenario_name": "nezha/hipster/case_0001/2022-08-22 03:55",
+    "input_modality": [
+      "logs",
+      "metrics",
+      "traces"
+    ],
+    "candidate_scope": "Native ranked event patterns associated with full pod identifiers",
+    "candidate_identification": "One diagnostic_pattern entity per exported native pattern; no service aggregation",
+    "ranking_basis": "Native result list order: descending pattern score, then descending deepth",
+    "score_semantics": {
+      "score_type": "native_nezha_pattern_score",
+      "meaning": "Pattern frequency comparison score preserved without calibration or normalisation",
+      "display_normalisation": "none",
+      "cross_method_comparable": false,
+      "rank_semantics": "USE rank is one based native list position; not a tie aware service or benchmark rank"
+    },
+    "provenance": {
+      "dataset": "Nezha supplied benchmark (namespace=hipster)",
+      "scenario_id": "nezha/hipster/case_0001/2022-08-22 03:55",
+      "notes": "Native export context is in ev_case_context. Pattern records are retained in evidence details. associated_with links encode native pod association, not service causality. No observed timestamps, severity, or confidence are inferred. Export does not repair original Nezha ranking errors; retain its manifest and log."
+    }
+  },
+  "incident": {
+    "incident_id": "nezha_c61eaa59c5f76a650c0221dd1dd2261aa6d26ecee4c0f998f4b236bb21323f0f",
+    "system": "Online Boutique",
+    "title": "Nezha analysis of nezha/hipster/case_0001/2022-08-22 03:55",
+    "summary": "2 native diagnostic patterns associated with 2 service instances. Event timing is unavailable.",
+    "start_time": null,
+    "end_time": null
+  },
+  "entities": [
+    {
+      "id": "analysis_c61eaa59c5f76a650c0221dd1dd2261aa6d26ecee4c0f998f4b236bb21323f0f",
+      "name": "nezha/hipster/case_0001/2022-08-22 03:55",
+      "type": "analysis_context",
+      "confidence": null
+    },
+    {
+      "id": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+      "name": "frontend-579b9bff58-t2dbm",
+      "type": "service_instance",
+      "confidence": null
+    },
+    {
+      "id": "pattern_0001",
+      "name": "frontend-579b9bff58-t2dbm | pattern 76_4 | position 1",
+      "type": "diagnostic_pattern",
+      "confidence": null
+    },
+    {
+      "id": "pod_a1b2edb8a8b83bd2f15a447112d90b11526b6003d7b2f25ce7142048a8d2da74",
+      "name": "currencyservice-cf787dd48-vpjrd",
+      "type": "service_instance",
+      "confidence": null
+    },
+    {
+      "id": "pattern_0002",
+      "name": "currencyservice-cf787dd48-vpjrd | pattern 104_106 | position 2",
+      "type": "diagnostic_pattern",
+      "confidence": null
+    }
+  ],
+  "root_causes": [
+    {
+      "entity_id": "pattern_0001",
+      "rank": 1,
+      "score": 1.0,
+      "diagnostic_metadata": {
+        "native_pattern": {
+          "events": "76_4",
+          "score": 1.0,
+          "deepth": 1,
+          "pod": "frontend-579b9bff58-t2dbm",
+          "resource": "CpuUsageRate(%)"
+        },
+        "native_position": 1,
+        "rank_semantics": "native_pattern_list_position",
+        "event_descriptions": {
+          "source_template_id": 76,
+          "target_template_id": 4,
+          "source": "frontend hipstershop.Frontend/Recv. start",
+          "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started"
+        }
+      }
+    },
+    {
+      "entity_id": "pattern_0002",
+      "rank": 2,
+      "score": 0.7028169014084507,
+      "diagnostic_metadata": {
+        "native_pattern": {
+          "events": "104_106",
+          "score": 0.7028169014084507,
+          "deepth": 2,
+          "pod": "currencyservice-cf787dd48-vpjrd"
+        },
+        "native_position": 2,
+        "rank_semantics": "native_pattern_list_position",
+        "event_descriptions": {
+          "source_template_id": 104,
+          "target_template_id": 106,
+          "source": "currencyservice grpc.hipstershop.CurrencyService/Convert start",
+          "target": "currencyservice hipstershop.CurrencyService/Carry start"
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "pattern_0001",
+      "target": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+      "type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0001"
+      ]
+    },
+    {
+      "source": "pattern_0002",
+      "target": "pod_a1b2edb8a8b83bd2f15a447112d90b11526b6003d7b2f25ce7142048a8d2da74",
+      "type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0002"
+      ]
+    }
+  ],
+  "events": [],
+  "evidence": [
+    {
+      "id": "ev_case_context",
+      "type": "rca_context",
+      "entity_id": "analysis_c61eaa59c5f76a650c0221dd1dd2261aa6d26ecee4c0f998f4b236bb21323f0f",
+      "timestamp": null,
+      "title": "Native Nezha export context",
+      "content": "Case context and export metadata. The query window is not an observed event timestamp.",
+      "details": {
+        "native_export_context": {
+          "export_schema_version": "1.0",
+          "method": "Nezha original implementation with export launcher",
+          "case_index": 1,
+          "namespace": "hipster",
+          "context": {
+            "abnormal_window_time": "2022-08-22 03:55",
+            "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+          },
+          "abnormal_pattern_score_native": [
+            "76_197",
+            "197_4"
+          ],
+          "measurements": {
+            "ranking_call_seconds": 37.607590222
+          },
+          "semantics": {
+            "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+            "score": "Native pattern score; not calibrated confidence.",
+            "deepth": "Native field spelling and value retained.",
+            "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+            "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+          }
+        }
+      }
+    },
+    {
+      "id": "ev_pattern_0001",
+      "type": "diagnostic_pattern",
+      "entity_id": "pattern_0001",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: frontend hipstershop.Frontend/Recv. start\nTarget template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started",
+      "details": {
+        "native_export_pattern": {
+          "position": 1,
+          "native": {
+            "events": "76_4",
+            "score": 1.0,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm",
+            "resource": "CpuUsageRate(%)"
+          },
+          "event_descriptions": {
+            "source_template_id": 76,
+            "target_template_id": 4,
+            "source": "frontend hipstershop.Frontend/Recv. start",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started"
+          }
+        }
+      }
+    },
+    {
+      "id": "ev_pattern_0002",
+      "type": "diagnostic_pattern",
+      "entity_id": "pattern_0002",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: currencyservice grpc.hipstershop.CurrencyService/Convert start\nTarget template: currencyservice hipstershop.CurrencyService/Carry start",
+      "details": {
+        "native_export_pattern": {
+          "position": 2,
+          "native": {
+            "events": "104_106",
+            "score": 0.7028169014084507,
+            "deepth": 2,
+            "pod": "currencyservice-cf787dd48-vpjrd"
+          },
+          "event_descriptions": {
+            "source_template_id": 104,
+            "target_template_id": 106,
+            "source": "currencyservice grpc.hipstershop.CurrencyService/Convert start",
+            "target": "currencyservice hipstershop.CurrencyService/Carry start"
+          }
+        }
+      }
+    }
+  ]
+}

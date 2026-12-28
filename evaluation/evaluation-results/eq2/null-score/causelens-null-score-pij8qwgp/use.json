@@ -1,0 +1,637 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "source_method": "CauseLens",
+    "implementation_type": "saved_original_results",
+    "generated_at": "2026-12-22T21:53:27.913471+00:00",
+    "scenario_name": "aiops_2022_fde2c6c5bab09db8_record_0001",
+    "input_modality": [
+      "metrics",
+      "traces"
+    ],
+    "ranking_basis": "Native candidate list position",
+    "score_semantics": {
+      "score_type": "native_causelens_score",
+      "display_normalisation": "none",
+      "cross_method_comparable": false,
+      "meaning": "Native score, not probability"
+    },
+    "provenance": {
+      "dataset": "aiops_2022",
+      "scenario_id": "aiops_2022_fde2c6c5bab09db8_record_0001",
+      "notes": "Saved results only. No CauseLens execution. Native paths and printed weights retained in evidence. No timed events inferred. Source may contain a native top ten candidate limit."
+    }
+  },
+  "incident": {
+    "incident_id": "cl_1cba6cf1f181d0e88922fa327acd951916bd68e9fe45fb4c419c53db78261e95",
+    "system": "Not specified in native result",
+    "title": "CauseLens aiops_2022_fde2c6c5bab09db8_record_0001",
+    "summary": "10 supplied candidates. Native case labels remain in evaluation context.",
+    "start_time": null,
+    "end_time": null
+  },
+  "entities": [
+    {
+      "id": "cl_a951eb3e662c7ea5a8f97279843deaec4d6ea4d124074df993d42972d44b6f48",
+      "name": "aiops_2022_fde2c6c5bab09db8_record_0001",
+      "type": "analysis_context",
+      "confidence": null
+    },
+    {
+      "id": "cl_5435df3dac1af6a82869469c7ca350044efdfe5fbe91dd0fb7a631cc2bf94485",
+      "name": "cartservice-/hipstershop.CartService/GetCart",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_23041fd35a3850b2f22612ed559b89e90a03cd6ceaa3e0317710165a733ec000",
+      "name": "frontend-hipstershop.CartService/GetCart",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_1bde524d92b7a649fc932ec5f069f4dce49bb2007c4fb996082de0b0e0ec69ba",
+      "name": "cartservice-HGET",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_aaebfcdd35474475551b0909462ab9f65ddc8074b421fbb1916aae7fc6a06fa6",
+      "name": "cartservice-/hipstershop.CartService/AddItem",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_221708a36f788795cc913211a3335d9c42d4680df5f27d8aa7d5e6a634cdbd58",
+      "name": "frontend-hipstershop.CartService/AddItem",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_3380fbe9d9feb06bea61025d176d9349b028545091d75195b2adc64f80e1c6b5",
+      "name": "cartservice-HMSET",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_f9f53d93eb56da3591eb894071f76fdd31474a1ad0644973032ff771befded5d",
+      "name": "cartservice-/hipstershop.CartService/EmptyCart",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_1e86de73ee8a19e150962e325fd0b5a99f41b9a0d78d4808f18def01849c4222",
+      "name": "checkoutservice-hipstershop.CartService/EmptyCart",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_4886057efefd50510da1b0b6b1efaeb9d0f76a9c105e40be5076a67970c4c9d4",
+      "name": "checkoutservice-hipstershop.CartService/GetCart",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_34e8a9f4e76b5bfcf26aeb6a8f6650363072b0d1d97f24d9404b22ae713207a5",
+      "name": "checkoutservice-hipstershop.CheckoutService/PlaceOrder",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_982cfeb46146f7d4b23a74b63b2927cd8b648ea0a4a72a66a84359a40b70b98a",
+      "name": "frontend-hipstershop.CheckoutService/PlaceOrder",
+      "type": "api",
+      "confidence": null
+    }
+  ],
+  "root_causes": [
+    {
+      "entity_id": "cl_5435df3dac1af6a82869469c7ca350044efdfe5fbe91dd0fb7a631cc2bf94485",
+      "rank": 1,
+      "score": null,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 3,
+          "score": 124.33532633068847,
+          "path": "api: cartservice-/hipstershop.CartService/GetCart --14.72--> api: frontend-hipstershop.CartService/GetCart",
+          "name": "cartservice-/hipstershop.CartService/GetCart"
+        },
+        "native_position": 1
+      }
+    },
+    {
+      "entity_id": "cl_1bde524d92b7a649fc932ec5f069f4dce49bb2007c4fb996082de0b0e0ec69ba",
+      "rank": 2,
+      "score": 85.63067022973411,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 4,
+          "score": 85.63067022973411,
+          "path": "api: cartservice-HGET",
+          "name": "cartservice-HGET"
+        },
+        "native_position": 2
+      }
+    },
+    {
+      "entity_id": "cl_aaebfcdd35474475551b0909462ab9f65ddc8074b421fbb1916aae7fc6a06fa6",
+      "rank": 3,
+      "score": 70.37561242973509,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 1,
+          "score": 70.37561242973509,
+          "path": "api: cartservice-/hipstershop.CartService/AddItem --4.63--> api: frontend-hipstershop.CartService/AddItem",
+          "name": "cartservice-/hipstershop.CartService/AddItem"
+        },
+        "native_position": 3
+      }
+    },
+    {
+      "entity_id": "cl_3380fbe9d9feb06bea61025d176d9349b028545091d75195b2adc64f80e1c6b5",
+      "rank": 4,
+      "score": 68.08477682045846,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 5,
+          "score": 68.08477682045846,
+          "path": "api: cartservice-HMSET --27.92--> api: cartservice-/hipstershop.CartService/EmptyCart --13.70--> api: checkoutservice-hipstershop.CartService/EmptyCart",
+          "name": "cartservice-HMSET"
+        },
+        "native_position": 4
+      }
+    },
+    {
+      "entity_id": "cl_4886057efefd50510da1b0b6b1efaeb9d0f76a9c105e40be5076a67970c4c9d4",
+      "rank": 5,
+      "score": 21.941011688895742,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 7,
+          "score": 21.941011688895742,
+          "path": "api: checkoutservice-hipstershop.CartService/GetCart",
+          "name": "checkoutservice-hipstershop.CartService/GetCart"
+        },
+        "native_position": 5
+      }
+    },
+    {
+      "entity_id": "cl_221708a36f788795cc913211a3335d9c42d4680df5f27d8aa7d5e6a634cdbd58",
+      "rank": 6,
+      "score": 19.730964122716212,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 19,
+          "score": 19.730964122716212,
+          "path": "api: frontend-hipstershop.CartService/AddItem",
+          "name": "frontend-hipstershop.CartService/AddItem"
+        },
+        "native_position": 6
+      }
+    },
+    {
+      "entity_id": "cl_23041fd35a3850b2f22612ed559b89e90a03cd6ceaa3e0317710165a733ec000",
+      "rank": 7,
+      "score": 18.806134219108642,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 20,
+          "score": 18.806134219108642,
+          "path": "api: frontend-hipstershop.CartService/GetCart",
+          "name": "frontend-hipstershop.CartService/GetCart"
+        },
+        "native_position": 7
+      }
+    },
+    {
+      "entity_id": "cl_f9f53d93eb56da3591eb894071f76fdd31474a1ad0644973032ff771befded5d",
+      "rank": 8,
+      "score": 16.2327887827105,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 2,
+          "score": 16.2327887827105,
+          "path": "api: cartservice-/hipstershop.CartService/EmptyCart --13.70--> api: checkoutservice-hipstershop.CartService/EmptyCart",
+          "name": "cartservice-/hipstershop.CartService/EmptyCart"
+        },
+        "native_position": 8
+      }
+    },
+    {
+      "entity_id": "cl_1e86de73ee8a19e150962e325fd0b5a99f41b9a0d78d4808f18def01849c4222",
+      "rank": 9,
+      "score": 9.205375529441772,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 6,
+          "score": 9.205375529441772,
+          "path": "api: checkoutservice-hipstershop.CartService/EmptyCart",
+          "name": "checkoutservice-hipstershop.CartService/EmptyCart"
+        },
+        "native_position": 9
+      }
+    },
+    {
+      "entity_id": "cl_34e8a9f4e76b5bfcf26aeb6a8f6650363072b0d1d97f24d9404b22ae713207a5",
+      "rank": 10,
+      "score": 8.279195828760765,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 8,
+          "score": 8.279195828760765,
+          "path": "api: checkoutservice-hipstershop.CheckoutService/PlaceOrder --8.18--> api: frontend-hipstershop.CheckoutService/PlaceOrder",
+          "name": "checkoutservice-hipstershop.CheckoutService/PlaceOrder"
+        },
+        "native_position": 10
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "cl_5435df3dac1af6a82869469c7ca350044efdfe5fbe91dd0fb7a631cc2bf94485",
+      "target": "cl_23041fd35a3850b2f22612ed559b89e90a03cd6ceaa3e0317710165a733ec000",
+      "type": "model_inferred_causal_effect",
+      "weight": 14.72,
+      "evidence_ids": [
+        "ev_candidate_0001"
+      ]
+    },
+    {
+      "source": "cl_aaebfcdd35474475551b0909462ab9f65ddc8074b421fbb1916aae7fc6a06fa6",
+      "target": "cl_221708a36f788795cc913211a3335d9c42d4680df5f27d8aa7d5e6a634cdbd58",
+      "type": "model_inferred_causal_effect",
+      "weight": 4.63,
+      "evidence_ids": [
+        "ev_candidate_0003"
+      ]
+    },
+    {
+      "source": "cl_3380fbe9d9feb06bea61025d176d9349b028545091d75195b2adc64f80e1c6b5",
+      "target": "cl_f9f53d93eb56da3591eb894071f76fdd31474a1ad0644973032ff771befded5d",
+      "type": "model_inferred_causal_effect",
+      "weight": 27.92,
+      "evidence_ids": [
+        "ev_candidate_0004"
+      ]
+    },
+    {
+      "source": "cl_f9f53d93eb56da3591eb894071f76fdd31474a1ad0644973032ff771befded5d",
+      "target": "cl_1e86de73ee8a19e150962e325fd0b5a99f41b9a0d78d4808f18def01849c4222",
+      "type": "model_inferred_causal_effect",
+      "weight": 13.7,
+      "evidence_ids": [
+        "ev_candidate_0004",
+        "ev_candidate_0008"
+      ]
+    },
+    {
+      "source": "cl_34e8a9f4e76b5bfcf26aeb6a8f6650363072b0d1d97f24d9404b22ae713207a5",
+      "target": "cl_982cfeb46146f7d4b23a74b63b2927cd8b648ea0a4a72a66a84359a40b70b98a",
+      "type": "model_inferred_causal_effect",
+      "weight": 8.18,
+      "evidence_ids": [
+        "ev_candidate_0010"
+      ]
+    }
+  ],
+  "events": [],
+  "evidence": [
+    {
+      "id": "ev_case_context",
+      "type": "evaluation_context",
+      "entity_id": "cl_a951eb3e662c7ea5a8f97279843deaec4d6ea4d124074df993d42972d44b6f48",
+      "timestamp": null,
+      "title": "Native case labels and provenance",
+      "content": "Case context only. Fault labels are not predicted diagnostic evidence.",
+      "details": {
+        "native_record_context": {
+          "timestamp": 1647736751,
+          "level": "service",
+          "cmdb_id": "cartservice",
+          "failure_type": "k8s\u5bb9\u5668\u7f51\u7edc\u5ef6\u8fdf"
+        },
+        "source_file": "raw.json",
+        "source_sha256": "45e2368581b616ba88c88d5f46ea5621ff05e6705fd3017cee7fdff320005553",
+        "record_number": 1,
+        "dataset": "aiops_2022",
+        "adapter_version": "1.1",
+        "timestamp_semantics": "Native record timestamp; not per-node event timing"
+      }
+    },
+    {
+      "id": "ev_candidate_0001",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_5435df3dac1af6a82869469c7ca350044efdfe5fbe91dd0fb7a631cc2bf94485",
+      "timestamp": null,
+      "title": "CauseLens candidate 1",
+      "content": "api: cartservice-/hipstershop.CartService/GetCart --14.72--> api: frontend-hipstershop.CartService/GetCart",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 3,
+          "score": 124.33532633068847,
+          "path": "api: cartservice-/hipstershop.CartService/GetCart --14.72--> api: frontend-hipstershop.CartService/GetCart",
+          "name": "cartservice-/hipstershop.CartService/GetCart"
+        },
+        "native_position": 1,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "cartservice-/hipstershop.CartService/GetCart"
+          },
+          {
+            "ntype": "api",
+            "name": "frontend-hipstershop.CartService/GetCart"
+          }
+        ],
+        "printed_edge_weights": [
+          "14.72"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0002",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_1bde524d92b7a649fc932ec5f069f4dce49bb2007c4fb996082de0b0e0ec69ba",
+      "timestamp": null,
+      "title": "CauseLens candidate 2",
+      "content": "api: cartservice-HGET",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 4,
+          "score": 85.63067022973411,
+          "path": "api: cartservice-HGET",
+          "name": "cartservice-HGET"
+        },
+        "native_position": 2,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "cartservice-HGET"
+          }
+        ],
+        "printed_edge_weights": []
+      }
+    },
+    {
+      "id": "ev_candidate_0003",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_aaebfcdd35474475551b0909462ab9f65ddc8074b421fbb1916aae7fc6a06fa6",
+      "timestamp": null,
+      "title": "CauseLens candidate 3",
+      "content": "api: cartservice-/hipstershop.CartService/AddItem --4.63--> api: frontend-hipstershop.CartService/AddItem",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 1,
+          "score": 70.37561242973509,
+          "path": "api: cartservice-/hipstershop.CartService/AddItem --4.63--> api: frontend-hipstershop.CartService/AddItem",
+          "name": "cartservice-/hipstershop.CartService/AddItem"
+        },
+        "native_position": 3,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "cartservice-/hipstershop.CartService/AddItem"
+          },
+          {
+            "ntype": "api",
+            "name": "frontend-hipstershop.CartService/AddItem"
+          }
+        ],
+        "printed_edge_weights": [
+          "4.63"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0004",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_3380fbe9d9feb06bea61025d176d9349b028545091d75195b2adc64f80e1c6b5",
+      "timestamp": null,
+      "title": "CauseLens candidate 4",
+      "content": "api: cartservice-HMSET --27.92--> api: cartservice-/hipstershop.CartService/EmptyCart --13.70--> api: checkoutservice-hipstershop.CartService/EmptyCart",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 5,
+          "score": 68.08477682045846,
+          "path": "api: cartservice-HMSET --27.92--> api: cartservice-/hipstershop.CartService/EmptyCart --13.70--> api: checkoutservice-hipstershop.CartService/EmptyCart",
+          "name": "cartservice-HMSET"
+        },
+        "native_position": 4,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "cartservice-HMSET"
+          },
+          {
+            "ntype": "api",
+            "name": "cartservice-/hipstershop.CartService/EmptyCart"
+          },
+          {
+            "ntype": "api",
+            "name": "checkoutservice-hipstershop.CartService/EmptyCart"
+          }
+        ],
+        "printed_edge_weights": [
+          "27.92",
+          "13.70"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0005",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_4886057efefd50510da1b0b6b1efaeb9d0f76a9c105e40be5076a67970c4c9d4",
+      "timestamp": null,
+      "title": "CauseLens candidate 5",
+      "content": "api: checkoutservice-hipstershop.CartService/GetCart",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 7,
+          "score": 21.941011688895742,
+          "path": "api: checkoutservice-hipstershop.CartService/GetCart",
+          "name": "checkoutservice-hipstershop.CartService/GetCart"
+        },
+        "native_position": 5,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "checkoutservice-hipstershop.CartService/GetCart"
+          }
+        ],
+        "printed_edge_weights": []
+      }
+    },
+    {
+      "id": "ev_candidate_0006",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_221708a36f788795cc913211a3335d9c42d4680df5f27d8aa7d5e6a634cdbd58",
+      "timestamp": null,
+      "title": "CauseLens candidate 6",
+      "content": "api: frontend-hipstershop.CartService/AddItem",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 19,
+          "score": 19.730964122716212,
+          "path": "api: frontend-hipstershop.CartService/AddItem",
+          "name": "frontend-hipstershop.CartService/AddItem"
+        },
+        "native_position": 6,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "frontend-hipstershop.CartService/AddItem"
+          }
+        ],
+        "printed_edge_weights": []
+      }
+    },
+    {
+      "id": "ev_candidate_0007",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_23041fd35a3850b2f22612ed559b89e90a03cd6ceaa3e0317710165a733ec000",
+      "timestamp": null,
+      "title": "CauseLens candidate 7",
+      "content": "api: frontend-hipstershop.CartService/GetCart",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 20,
+          "score": 18.806134219108642,
+          "path": "api: frontend-hipstershop.CartService/GetCart",
+          "name": "frontend-hipstershop.CartService/GetCart"
+        },
+        "native_position": 7,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "frontend-hipstershop.CartService/GetCart"
+          }
+        ],
+        "printed_edge_weights": []
+      }
+    },
+    {
+      "id": "ev_candidate_0008",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_f9f53d93eb56da3591eb894071f76fdd31474a1ad0644973032ff771befded5d",
+      "timestamp": null,
+      "title": "CauseLens candidate 8",
+      "content": "api: cartservice-/hipstershop.CartService/EmptyCart --13.70--> api: checkoutservice-hipstershop.CartService/EmptyCart",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 2,
+          "score": 16.2327887827105,
+          "path": "api: cartservice-/hipstershop.CartService/EmptyCart --13.70--> api: checkoutservice-hipstershop.CartService/EmptyCart",
+          "name": "cartservice-/hipstershop.CartService/EmptyCart"
+        },
+        "native_position": 8,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "cartservice-/hipstershop.CartService/EmptyCart"
+          },
+          {
+            "ntype": "api",
+            "name": "checkoutservice-hipstershop.CartService/EmptyCart"
+          }
+        ],
+        "printed_edge_weights": [
+          "13.70"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0009",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_1e86de73ee8a19e150962e325fd0b5a99f41b9a0d78d4808f18def01849c4222",
+      "timestamp": null,
+      "title": "CauseLens candidate 9",
+      "content": "api: checkoutservice-hipstershop.CartService/EmptyCart",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 6,
+          "score": 9.205375529441772,
+          "path": "api: checkoutservice-hipstershop.CartService/EmptyCart",
+          "name": "checkoutservice-hipstershop.CartService/EmptyCart"
+        },
+        "native_position": 9,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "checkoutservice-hipstershop.CartService/EmptyCart"
+          }
+        ],
+        "printed_edge_weights": []
+      }
+    },
+    {
+      "id": "ev_candidate_0010",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_34e8a9f4e76b5bfcf26aeb6a8f6650363072b0d1d97f24d9404b22ae713207a5",
+      "timestamp": null,
+      "title": "CauseLens candidate 10",
+      "content": "api: checkoutservice-hipstershop.CheckoutService/PlaceOrder --8.18--> api: frontend-hipstershop.CheckoutService/PlaceOrder",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 8,
+          "score": 8.279195828760765,
+          "path": "api: checkoutservice-hipstershop.CheckoutService/PlaceOrder --8.18--> api: frontend-hipstershop.CheckoutService/PlaceOrder",
+          "name": "checkoutservice-hipstershop.CheckoutService/PlaceOrder"
+        },
+        "native_position": 10,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "checkoutservice-hipstershop.CheckoutService/PlaceOrder"
+          },
+          {
+            "ntype": "api",
+            "name": "frontend-hipstershop.CheckoutService/PlaceOrder"
+          }
+        ],
+        "printed_edge_weights": [
+          "8.18"
+        ]
+      }
+    }
+  ]
+}

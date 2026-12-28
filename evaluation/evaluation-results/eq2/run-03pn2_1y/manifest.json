@@ -1,0 +1,455 @@
+{
+  "python": "3.14.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "implementation": {
+    "use_to_seg.py": "14cf401e8007068aa7a969773461723084c36c93474a5e2d4d9110639b4e26de",
+    "common.py": "c420eb5d8f7915bea2dc8c3b1b0b08d70647193a4287dff1cb1dcc0a545a1327",
+    "contracts.py": "bd8b982974495c05917659c6a9b70bca2924fb87ca9ceef689a25e6a3e9ae607",
+    "validate_raw_to_use.py": "e1e81d2ddcc5eb369b85134aef7bd08518f12a7702dc08cd5c5745774210bee7",
+    "validate_use_to_seg.py": "cbd51c4a262c9bef9ea1396cf007ecdbd07a7f7491e4de5dcd7119a8379feb71"
+  },
+  "scope": "Archived RAW and USE checked against each other; SEG regenerated from archived USE.",
+  "pilots": {
+    "tracediag/checkoutservice_cpu_1": {
+      "run_id": "20261221_231018_447552Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "pilot",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\checkoutservice_cpu_1\\tracediag\\20261221_231018_447552Z\\raw.json",
+          "sha256": "b5caf54d5433a4262d617784b3941119ab776eb315c71098a13a50394d57a60f"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\checkoutservice_cpu_1\\tracediag\\20261221_231018_447552Z\\use.json",
+          "sha256": "865c80b6f24db3da70e8e0b1f44143a5c8ece261789c0aa2c7dca7643504ce9e"
+        }
+      }
+    },
+    "tracediag/currencyservice_delay_1": {
+      "run_id": "20261221_231113_267684Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\currencyservice_delay_1\\tracediag\\20261221_231113_267684Z\\raw.json",
+          "sha256": "c324ec5de6ae9fa9f4f409d1fe92ff96e7788fac2fcb8ecad548f97f5ded99be"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\currencyservice_delay_1\\tracediag\\20261221_231113_267684Z\\use.json",
+          "sha256": "730a4cbd17e966d03e24b9dd17fe3876b1561b4f81dae06a258af97f87b16b09"
+        }
+      }
+    },
+    "tracediag/emailservice_mem_1": {
+      "run_id": "20261221_231205_925960Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\emailservice_mem_1\\tracediag\\20261221_231205_925960Z\\raw.json",
+          "sha256": "7ab5e9972dea5c474c79a53813471afdadbe255106c1537ac73454c30552ae45"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\emailservice_mem_1\\tracediag\\20261221_231205_925960Z\\use.json",
+          "sha256": "9db62b61eaa0b0fc7632981538f2652b951c5cd1cb1da5608c0820a7bfc9d137"
+        }
+      }
+    },
+    "tracediag/productcatalogservice_loss_1": {
+      "run_id": "20261221_231302_721031Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\productcatalogservice_loss_1\\tracediag\\20261221_231302_721031Z\\raw.json",
+          "sha256": "62d0280e57bbf8ffcbe8b7315461266f37cbf843eb518f2d498bf04c32529ea5"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\productcatalogservice_loss_1\\tracediag\\20261221_231302_721031Z\\use.json",
+          "sha256": "a8cd001407410c259a0f53556d99eebf311f0bdc2aeed77a9baf7876acf8f610"
+        }
+      }
+    },
+    "tracediag/recommendationservice_disk_1": {
+      "run_id": "20261221_231339_265668Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\recommendationservice_disk_1\\tracediag\\20261221_231339_265668Z\\raw.json",
+          "sha256": "70cec0fb848bee5ce1eac3eda9dffb9b96fb2c273ca77908252ee0d5542ece7c"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\recommendationservice_disk_1\\tracediag\\20261221_231339_265668Z\\use.json",
+          "sha256": "22b216afa47fa7bb3658604cdcc6a7fc310e78c9ad29fad6bf14c30c9464b7b3"
+        }
+      }
+    },
+    "slim/checkoutservice_cpu_1": {
+      "run_id": "20261221_231517_183923Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "pilot",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\checkoutservice_cpu_1\\slim\\20261221_231517_183923Z\\raw.json",
+          "sha256": "b2fc7d56d3bcad49151b865cd802a29e960ecb38b62a454fbcb0911063ff9a29"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\checkoutservice_cpu_1\\slim\\20261221_231517_183923Z\\use.json",
+          "sha256": "eedf7c41eab7f5a74d86ff93adfd79eb94b703445a6eb96905acbe1ce4f3f00f"
+        }
+      }
+    },
+    "slim/currencyservice_delay_1": {
+      "run_id": "20261221_231521_151965Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\currencyservice_delay_1\\slim\\20261221_231521_151965Z\\raw.json",
+          "sha256": "943f60f05930111808a8efe9a070f2332da94069a3b394bf8b5d13b290330875"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\currencyservice_delay_1\\slim\\20261221_231521_151965Z\\use.json",
+          "sha256": "13d19f121b7cc674ffda1179d47d88fdd251385113742965da9b64283828affb"
+        }
+      }
+    },
+    "slim/emailservice_mem_1": {
+      "run_id": "20261221_231525_495751Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\emailservice_mem_1\\slim\\20261221_231525_495751Z\\raw.json",
+          "sha256": "c3b9d488f427482428ed58c9834d8250cc9fc08506a1c62580b504379a30f93a"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\emailservice_mem_1\\slim\\20261221_231525_495751Z\\use.json",
+          "sha256": "89604be88d55fb88b8c74a973fab0478e45e90a555fbb10122b03c3d118af2ac"
+        }
+      }
+    },
+    "slim/productcatalogservice_loss_1": {
+      "run_id": "20261221_231529_270565Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\productcatalogservice_loss_1\\slim\\20261221_231529_270565Z\\raw.json",
+          "sha256": "04535b4e4e3241dd816dee407e2b9f967e1d7f6112afec060610b8cbaa9cbca3"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\productcatalogservice_loss_1\\slim\\20261221_231529_270565Z\\use.json",
+          "sha256": "e0c596e1b787eda008dcb4d6b670c6870b9c1dbcb9227c31c268c5d32dcfdf56"
+        }
+      }
+    },
+    "slim/recommendationservice_disk_1": {
+      "run_id": "20261221_231533_505384Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\recommendationservice_disk_1\\slim\\20261221_231533_505384Z\\raw.json",
+          "sha256": "4d438926c706cf317777fa8f1c520c7a4d03561b42bd3dea1f693f01cb030c50"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\recommendationservice_disk_1\\slim\\20261221_231533_505384Z\\use.json",
+          "sha256": "d8e614631a07bf16499698115996fe7821c602eba98557dbf1b70d2a395f0824"
+        }
+      }
+    },
+    "nezha/case_0002": {
+      "run_id": "20261222_215847_220507Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "pilot",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0002\\nezha\\20261222_215847_220507Z\\raw.json",
+          "sha256": "7477a9fe8ceac0be88830f39439fd0e770d826e03816dc51a5bb22a4af64d5d0"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0002\\nezha\\20261222_215847_220507Z\\use.json",
+          "sha256": "595ce5ee1b8311c18264c72d6c8ece5b9724d8108343d65e50d903694dd3f66e"
+        }
+      }
+    },
+    "nezha/case_0001": {
+      "run_id": "20261222_215859_391920Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0001\\nezha\\20261222_215859_391920Z\\raw.json",
+          "sha256": "5454a591a86ce826ab7359923b6ec56e670eb21fa525773b66c0b0de9573a5ea"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0001\\nezha\\20261222_215859_391920Z\\use.json",
+          "sha256": "a727fffab9884a5e652b5a904fbf4ecc50ec048d55a3b3444f861fc7a367a1c5"
+        }
+      }
+    },
+    "nezha/case_0004": {
+      "run_id": "20261222_215903_543251Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0004\\nezha\\20261222_215903_543251Z\\raw.json",
+          "sha256": "27564f863ebda74ae3d791797040ba7358aece93d8680eaa936c2e552ac5b742"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0004\\nezha\\20261222_215903_543251Z\\use.json",
+          "sha256": "01d249f72ee1484d3a9c4693f402bd3101bf912b9d78c4b2ba8653194804da16"
+        }
+      }
+    },
+    "nezha/case_0020": {
+      "run_id": "20261222_215907_123830Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0020\\nezha\\20261222_215907_123830Z\\raw.json",
+          "sha256": "9cd934b379c872d51c7a041279593a4310c37e4ca5f9e7edb38b1008bd4b6889"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0020\\nezha\\20261222_215907_123830Z\\use.json",
+          "sha256": "8b3b645b88d53d356b391b9dadf7ff533020fe8e104b9ef7fa963fec985c4d68"
+        }
+      }
+    },
+    "nezha/case_0040": {
+      "run_id": "20261222_215910_558585Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0040\\nezha\\20261222_215910_558585Z\\raw.json",
+          "sha256": "bf40541c8c5aa263075987542eb455fbdcafa6cd4d06d6ef26a0e0cccaf3a564"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0040\\nezha\\20261222_215910_558585Z\\use.json",
+          "sha256": "10832eb576aba084356d16be0cd9f649d639bfbf636dc05b94611fce010e1691"
+        }
+      }
+    },
+    "causelens/record_0001": {
+      "run_id": "20261222_215327_831185Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "pilot",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0001\\20261222_215327_831185Z\\raw.json",
+          "sha256": "45e2368581b616ba88c88d5f46ea5621ff05e6705fd3017cee7fdff320005553"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0001\\20261222_215327_831185Z\\use.json",
+          "sha256": "26583cf33a2db4b064efd43db397cf6f7434ef383942f1de49cc94aeb9bb7a8f"
+        }
+      }
+    },
+    "causelens/record_0004": {
+      "run_id": "20261222_215332_019534Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0004\\20261222_215332_019534Z\\raw.json",
+          "sha256": "5dfe5e5a68f6267776e76a62541b44dc6d85dbd712fa908147e042cf0d986d6e"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0004\\20261222_215332_019534Z\\use.json",
+          "sha256": "0090f7d72039fb9f56ed2feb9c61a75a54433bd02a150bf6647d72e4fd09448b"
+        }
+      }
+    },
+    "causelens/record_0006": {
+      "run_id": "20261222_215336_148950Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0006\\20261222_215336_148950Z\\raw.json",
+          "sha256": "b9665177ac8b1adf8477ad42f37663a4833071bb4be134874b916a3008c9ee66"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0006\\20261222_215336_148950Z\\use.json",
+          "sha256": "ad1d533c2d7b87065b46d2964be8c5890da35f043709b9aa75e339824c6662c5"
+        }
+      }
+    },
+    "causelens/record_0007": {
+      "run_id": "20261222_215340_004133Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0007\\20261222_215340_004133Z\\raw.json",
+          "sha256": "dd5b3514ae00b2eb79cf7a27190060cbdfea1f7c5e67aff3815f1e6b2b871041"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0007\\20261222_215340_004133Z\\use.json",
+          "sha256": "b3c2f4c57abfb1ed25b2edefd67528d8050a7d4d35f5cd6ff2c6fa84ba93e086"
+        }
+      }
+    },
+    "causelens/record_0174": {
+      "run_id": "20261222_215343_272905Z",
+      "raw_to_use": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "use_to_seg": {
+        "status": "PASS",
+        "failed_checks": []
+      },
+      "set": "additional",
+      "inputs": {
+        "raw.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0174\\20261222_215343_272905Z\\raw.json",
+          "sha256": "b94b3dfa8fe769bf8818fb50b7825163d977211b52bedb73338c402007f0b70a"
+        },
+        "use.json": {
+          "path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0174\\20261222_215343_272905Z\\use.json",
+          "sha256": "8093c25806ee348c7e55ff0269da341005f56eb69e7d4d9dd4cee048d4fbcd88"
+        }
+      }
+    }
+  },
+  "status": "PASS"
+}

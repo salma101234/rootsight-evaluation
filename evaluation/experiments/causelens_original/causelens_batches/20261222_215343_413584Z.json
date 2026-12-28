@@ -1,0 +1,105 @@
+{
+  "dataset": "aiops_2022",
+  "cases": [
+    {
+      "record_number": 174,
+      "runs": [
+        {
+          "folder": "evaluation\\experiments\\causelens_original\\464feace747017bf\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\record_0174\\20261222_215343_272905Z",
+          "method": "CauseLens",
+          "dataset": "aiops_2022",
+          "record_number": 174,
+          "run_id": "20261222_215343_272905Z",
+          "source_sha256": "fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9",
+          "source_path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\data\\causelens_exports\\aiops_2022\\rca_alpha_0.8.json",
+          "source_mode": "original_saved_results",
+          "model_execution_seconds": null,
+          "relative_overhead_percent": null,
+          "warmup": false,
+          "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+          "platform": "Windows-11-10.0.26300-SP0",
+          "status": "PASS",
+          "timings_seconds": {
+            "evidence_preparation": 0.011678400100208819,
+            "explanation_modelling": 0.015289400005713105,
+            "transformation_total": 0.026967800105921924,
+            "timeline_figure_preparation": 6.7999353632330894e-06,
+            "measured_processing_total": 0.026974600041285157
+          },
+          "archived_source": "evaluation\\experiments\\causelens_original\\native_sources\\fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9\\rca_alpha_0.8.json",
+          "source_bytes": 572142,
+          "selected_record_bytes": 2699,
+          "stage_status": {
+            "raw_to_use": "PASS",
+            "use_to_seg": "PASS",
+            "timeline": "PASS"
+          },
+          "counts": {
+            "raw_candidates": 10,
+            "use_entities": 11,
+            "use_relationships": 4,
+            "use_evidence": 11,
+            "seg_nodes": 11,
+            "seg_edges": 4,
+            "seg_evidence": 11
+          },
+          "artifacts": {
+            "raw.json": {
+              "sha256": "b94b3dfa8fe769bf8818fb50b7825163d977211b52bedb73338c402007f0b70a",
+              "bytes": 2699
+            },
+            "seg.json": {
+              "sha256": "50469645a1c869bdb5af6876d6168c154aa03ece58cc39ead5b269dad45eb85e",
+              "bytes": 29493
+            },
+            "use.json": {
+              "sha256": "8093c25806ee348c7e55ff0269da341005f56eb69e7d4d9dd4cee048d4fbcd88",
+              "bytes": 23159
+            },
+            "validation\\raw_to_use_validation.json": {
+              "sha256": "fff1fdf33dca582256d96d3eaa40f167b030849fc5f90b7b091f2e2399560d09",
+              "bytes": 242127
+            },
+            "validation\\use_to_seg_validation.json": {
+              "sha256": "0a13bd8502f66cdb9ad3160ce37a169dbfcbaad8c3cf2c4623bdc9459c3fd3f9",
+              "bytes": 443115
+            },
+            "validation\\visual_preparation.json": {
+              "sha256": "b1d196b1be471f76baa328270bc119191de5c3262aa5d702342affab855438d8",
+              "bytes": 570
+            }
+          }
+        }
+      ],
+      "warmups": [],
+      "successful_timings_seconds": {
+        "evidence_preparation": {
+          "n": 1,
+          "mean": 0.011678400100208819,
+          "sample_sd": null
+        },
+        "explanation_modelling": {
+          "n": 1,
+          "mean": 0.015289400005713105,
+          "sample_sd": null
+        },
+        "measured_processing_total": {
+          "n": 1,
+          "mean": 0.026974600041285157,
+          "sample_sd": null
+        },
+        "timeline_figure_preparation": {
+          "n": 1,
+          "mean": 6.7999353632330894e-06,
+          "sample_sd": null
+        },
+        "transformation_total": {
+          "n": 1,
+          "mean": 0.026967800105921924,
+          "sample_sd": null
+        }
+      }
+    }
+  ],
+  "timing_boundary": "Adaptation reads a frozen selected record and writes USE. SEG includes JSON I/O. Source archiving, selection, validation and reports excluded. Timeline figure builder only, not whole UI."
+}

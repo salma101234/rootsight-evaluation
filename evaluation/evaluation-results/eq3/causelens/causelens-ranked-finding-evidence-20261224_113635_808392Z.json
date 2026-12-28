@@ -1,0 +1,47 @@
+{
+  "scenario": "aiops_2022_fde2c6c5bab09db8_record_0001",
+  "operation": "retrieve_ranked_finding_evidence",
+  "position": 1,
+  "expected": {
+    "ntype": "api",
+    "id": 3,
+    "score": 124.33532633068847,
+    "path": "api: cartservice-/hipstershop.CartService/GetCart --14.72--> api: frontend-hipstershop.CartService/GetCart",
+    "name": "cartservice-/hipstershop.CartService/GetCart"
+  },
+  "generic_baseline": {
+    "status": "PASS",
+    "path": [
+      "cand",
+      0
+    ],
+    "record": {
+      "ntype": "api",
+      "id": 3,
+      "score": 124.33532633068847,
+      "path": "api: cartservice-/hipstershop.CartService/GetCart --14.72--> api: frontend-hipstershop.CartService/GetCart",
+      "name": "cartservice-/hipstershop.CartService/GetCart"
+    }
+  },
+  "rootsight": {
+    "status": "PASS",
+    "linked_records": [
+      {
+        "evidence_id": "ev_candidate_0001",
+        "record": {
+          "ntype": "api",
+          "id": 3,
+          "score": 124.33532633068847,
+          "path": "api: cartservice-/hipstershop.CartService/GetCart --14.72--> api: frontend-hipstershop.CartService/GetCart",
+          "name": "cartservice-/hipstershop.CartService/GetCart"
+        }
+      }
+    ]
+  },
+  "inputs": {
+    "model": "causelens",
+    "raw": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/experiments/causelens_original/464feace747017bf/fde2c6c5bab09db818f781956563d9cc1ca28c0c86be0139a511ed69404571f9/record_0001/20261222_215327_831185Z/raw.json",
+    "seg": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/evaluation-results/eq2/run-03pn2_1y/causelens/record_0001/seg.json",
+    "use": null
+  }
+}

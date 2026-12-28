@@ -1,0 +1,48 @@
+{
+  "run_id": "20261221_231113_267684Z",
+  "scenario": "currencyservice_delay_1",
+  "method": "TraceDiag-style",
+  "started_at_utc": "2026-12-21T23:11:13.269567+00:00",
+  "source_mode": "run_model",
+  "status": "PASS",
+  "timings_seconds": {
+    "model_execution": 49.795980800001416,
+    "evidence_preparation": 0.0031845999765209854,
+    "explanation_modelling": 0.013241299951914698,
+    "timeline_figure_preparation": 1.2244475999614224,
+    "validation": 0.06017080001765862,
+    "transformation_total": 0.016425899928435683,
+    "measured_processing_total": 1.240873499889858
+  },
+  "artifacts": {
+    "raw.json": {
+      "sha256": "c324ec5de6ae9fa9f4f409d1fe92ff96e7788fac2fcb8ecad548f97f5ded99be",
+      "bytes": 5593
+    },
+    "raw_metadata.json": {
+      "sha256": "e56776270cf4d4dbc78c2301e8c200ed167048c6c2db576fcd8bbfb40b373567",
+      "bytes": 1310
+    },
+    "seg.json": {
+      "sha256": "f88206289f52e03edd6063541a60e958b63c1255c49f897a04f0425774a5d77d",
+      "bytes": 30912
+    },
+    "use.json": {
+      "sha256": "730a4cbd17e966d03e24b9dd17fe3876b1561b4f81dae06a258af97f87b16b09",
+      "bytes": 21773
+    },
+    "validation\\raw_to_use_validation.json": {
+      "sha256": "9522ec8466a6bb4e0f2d079e2a4c1364314750d26eefa1c4550340cffe7ea2e1",
+      "bytes": 514158
+    },
+    "validation\\use_to_seg_validation.json": {
+      "sha256": "0ccc09f0b9cdda49bc49a4b318dc52b8f429b161e480994ba72501078d4f3f61",
+      "bytes": 665986
+    },
+    "validation\\visual_preparation.json": {
+      "sha256": "629605c304846068295d97c6fbfa10f6aa232a35ea67c9dc7e1f085d0702bb97",
+      "bytes": 569
+    }
+  },
+  "finished_at_utc": "2026-12-21T23:12:04.493104+00:00"
+}

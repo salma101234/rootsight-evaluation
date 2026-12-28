@@ -1,0 +1,359 @@
+{
+  "export_schema_version": "1.0",
+  "method": "Nezha original implementation with export launcher",
+  "case_index": 43,
+  "namespace": "hipster",
+  "context": {
+    "abnormal_window_time": "2022-08-23 14:49",
+    "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+  },
+  "patterns": [
+    {
+      "position": 1,
+      "native": {
+        "events": "8_214",
+        "score": 1.0,
+        "deepth": 7,
+        "pod": "productcatalogservice-668d5f85fb-jhwx9"
+      },
+      "event_descriptions": {
+        "source_template_id": 8,
+        "target_template_id": 214,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Query product with name and description <:*:>",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Query product successfully"
+      }
+    },
+    {
+      "position": 2,
+      "native": {
+        "events": "69_158",
+        "score": 1.0,
+        "deepth": 5,
+        "pod": "checkoutservice-578fcf4766-9csqn"
+      },
+      "event_descriptions": {
+        "source_template_id": 69,
+        "target_template_id": 158,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Start query cost of products<:ITEM:>",
+        "target": "checkoutservice hipstershop.CheckoutService/ConvertCurrency start"
+      }
+    },
+    {
+      "position": 3,
+      "native": {
+        "events": "120_198",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 120,
+        "target_template_id": 198,
+        "source": "adservice hipstershop.AdService/<:SPANID:> start",
+        "target": "MemoryUsageRate(%)"
+      }
+    },
+    {
+      "position": 4,
+      "native": {
+        "events": "28_120",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 28,
+        "target_template_id": 120,
+        "source": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> Received ad request (context words=<:ITEM:>",
+        "target": "adservice hipstershop.AdService/<:SPANID:> start"
+      }
+    },
+    {
+      "position": 5,
+      "native": {
+        "events": "24_100",
+        "score": 1.0,
+        "deepth": 3,
+        "pod": "currencyservice-cf787dd48-vpjrd"
+      },
+      "event_descriptions": {
+        "source_template_id": 24,
+        "target_template_id": 100,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Getting supported currencies...",
+        "target": "currencyservice hipstershop.CurrencyService/GetCurrencyData start"
+      }
+    },
+    {
+      "position": 6,
+      "native": {
+        "events": "38_84",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 38,
+        "target_template_id": 84,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> View user cart start",
+        "target": "frontend hipstershop.CurrencyService/Convert start"
+      }
+    },
+    {
+      "position": 7,
+      "native": {
+        "events": "18_17",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 17,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad started"
+      }
+    },
+    {
+      "position": 8,
+      "native": {
+        "events": "18_80",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 80,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CurrencyService/GetSupportedCurrencies start"
+      }
+    },
+    {
+      "position": 9,
+      "native": {
+        "events": "18_82",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 82,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CartService/GetCart start"
+      }
+    },
+    {
+      "position": 10,
+      "native": {
+        "events": "18_84",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 84,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CurrencyService/Convert start"
+      }
+    },
+    {
+      "position": 11,
+      "native": {
+        "events": "18_86",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 86,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.RecommendationService/ListRecommendations start"
+      }
+    },
+    {
+      "position": 12,
+      "native": {
+        "events": "16_15",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 16,
+        "target_template_id": 15,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad complete",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page complete"
+      }
+    },
+    {
+      "position": 13,
+      "native": {
+        "events": "38_37",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 38,
+        "target_template_id": 37,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> View user cart start",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> View user cart complete"
+      }
+    },
+    {
+      "position": 14,
+      "native": {
+        "events": "38_124",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 38,
+        "target_template_id": 124,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> View user cart start",
+        "target": "frontend hipstershop.ShippingService/GetQuote start"
+      }
+    },
+    {
+      "position": 15,
+      "native": {
+        "events": "3_2",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 3,
+        "target_template_id": 2,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Adding to cart started",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Adding to cart complete"
+      }
+    },
+    {
+      "position": 16,
+      "native": {
+        "events": "3_167",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 3,
+        "target_template_id": 167,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Adding to cart started",
+        "target": "frontend hipstershop.CartService/AddItem start"
+      }
+    },
+    {
+      "position": 17,
+      "native": {
+        "events": "38_78",
+        "score": 0.9027595269382391,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 38,
+        "target_template_id": 78,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> View user cart start",
+        "target": "frontend hipstershop.ProductCatalogService/GetProduct start"
+      }
+    },
+    {
+      "position": 18,
+      "native": {
+        "events": "49_78",
+        "score": 0.8653846153846154,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 49,
+        "target_template_id": 78,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete",
+        "target": "frontend hipstershop.ProductCatalogService/GetProduct start"
+      }
+    },
+    {
+      "position": 19,
+      "native": {
+        "events": "18_78",
+        "score": 0.8551319648093841,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 78,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.ProductCatalogService/GetProduct start"
+      }
+    },
+    {
+      "position": 20,
+      "native": {
+        "events": "23_100",
+        "score": 0.8529411764705882,
+        "deepth": 3,
+        "pod": "currencyservice-cf787dd48-vpjrd"
+      },
+      "event_descriptions": {
+        "source_template_id": 23,
+        "target_template_id": 100,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Received conversion request",
+        "target": "currencyservice hipstershop.CurrencyService/GetCurrencyData start"
+      }
+    },
+    {
+      "position": 21,
+      "native": {
+        "events": "23_106",
+        "score": 0.694478527607362,
+        "deepth": 3,
+        "pod": "currencyservice-cf787dd48-vpjrd"
+      },
+      "event_descriptions": {
+        "source_template_id": 23,
+        "target_template_id": 106,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Received conversion request",
+        "target": "currencyservice hipstershop.CurrencyService/Carry start"
+      }
+    }
+  ],
+  "abnormal_pattern_score_native": [
+    "8_207",
+    "73_143",
+    "72_205",
+    "71_196",
+    "69_206",
+    "50_139",
+    "3_194",
+    "38_195",
+    "207_91",
+    "206_157",
+    "205_153",
+    "196_155",
+    "195_138",
+    "194_138",
+    "192_138",
+    "18_192",
+    "139_138",
+    "138_1"
+  ],
+  "measurements": {
+    "ranking_call_seconds": 43.32229525799994
+  },
+  "semantics": {
+    "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+    "score": "Native pattern score; not calibrated confidence.",
+    "deepth": "Native field spelling and value retained.",
+    "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+    "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+  }
+}

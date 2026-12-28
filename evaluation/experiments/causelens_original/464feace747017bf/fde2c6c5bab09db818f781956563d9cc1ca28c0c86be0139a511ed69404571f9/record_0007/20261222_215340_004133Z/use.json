@@ -1,0 +1,589 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "source_method": "CauseLens",
+    "implementation_type": "saved_original_results",
+    "generated_at": "2026-12-22T21:53:40.065783+00:00",
+    "scenario_name": "aiops_2022_fde2c6c5bab09db8_record_0007",
+    "input_modality": [
+      "metrics",
+      "traces"
+    ],
+    "ranking_basis": "Native candidate list position",
+    "score_semantics": {
+      "score_type": "native_causelens_score",
+      "display_normalisation": "none",
+      "cross_method_comparable": false,
+      "meaning": "Native score, not probability"
+    },
+    "provenance": {
+      "dataset": "aiops_2022",
+      "scenario_id": "aiops_2022_fde2c6c5bab09db8_record_0007",
+      "notes": "Saved results only. No CauseLens execution. Native paths and printed weights retained in evidence. No timed events inferred. Source may contain a native top ten candidate limit."
+    }
+  },
+  "incident": {
+    "incident_id": "cl_867ba5d514c0e84a63752253b957f6ef32d6fa3d3ff43ae7ee0afde854211eb9",
+    "system": "Not specified in native result",
+    "title": "CauseLens aiops_2022_fde2c6c5bab09db8_record_0007",
+    "summary": "10 supplied candidates. Native case labels remain in evaluation context.",
+    "start_time": null,
+    "end_time": null
+  },
+  "entities": [
+    {
+      "id": "cl_5cbc33e173866ba1542456c4705f5ef4a889da3c031d3eeed6da72ba0b4cbd61",
+      "name": "aiops_2022_fde2c6c5bab09db8_record_0007",
+      "type": "analysis_context",
+      "confidence": null
+    },
+    {
+      "id": "cl_91eb245e4fff55c28b1054ef4901958c786efab74b30b089d69dbb5c0eea34c3",
+      "name": "recommendationservice-2",
+      "type": "pod",
+      "confidence": null
+    },
+    {
+      "id": "cl_6460fd5f475a82e67f7b67639cc9f6789208b6eda2bfe0d9bcbd8c8c7e152e4a",
+      "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_67c4b9f7d6792f69114343d2b8240b40351e14a482c55750a10c2c146e9cd115",
+      "name": "recommendationservice-1",
+      "type": "pod",
+      "confidence": null
+    },
+    {
+      "id": "cl_634f879708b5080a79710d4fc9f0b726bd2f66067597dc86c13197f9a5702429",
+      "name": "recommendationservice-0",
+      "type": "pod",
+      "confidence": null
+    },
+    {
+      "id": "cl_c48bcb7e2afe798d3944e0a4adacfb41ff1659ee8ea55ec68a26725bd95d8409",
+      "name": "recommendationservice-/hipstershop.ProductCatalogService/ListProducts",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_01afcb20c2f1fbb89504cf9953737970565c6f87179625b1423c7c723ae9d0b0",
+      "name": "recommendationservice2-0",
+      "type": "pod",
+      "confidence": null
+    },
+    {
+      "id": "cl_e2d7c9204d667bd650bd6904ba56bdfbd842578941191245bde60f91068c8ba4",
+      "name": "frontend-hipstershop.RecommendationService/ListRecommendations",
+      "type": "api",
+      "confidence": null
+    },
+    {
+      "id": "cl_78b27db9f9833fc8a19074f935d321abaa7902b41849a71fa0675f0fb0a836ed",
+      "name": "paymentservice-0",
+      "type": "pod",
+      "confidence": null
+    },
+    {
+      "id": "cl_a496994640563b264e267f65c0407f1651ba0a836caebab19a6a15cf3f5c472e",
+      "name": "productcatalogservice-2",
+      "type": "pod",
+      "confidence": null
+    },
+    {
+      "id": "cl_2e3579f4505bb9b406a4da007009ebad3b28c37b133d8fb005cf5473144147d5",
+      "name": "emailservice2-0",
+      "type": "pod",
+      "confidence": null
+    }
+  ],
+  "root_causes": [
+    {
+      "entity_id": "cl_91eb245e4fff55c28b1054ef4901958c786efab74b30b089d69dbb5c0eea34c3",
+      "rank": 1,
+      "score": 617.9307774665102,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 34,
+          "score": 617.9307774665102,
+          "path": "pod: recommendationservice-2 --15.64--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-2"
+        },
+        "native_position": 1
+      }
+    },
+    {
+      "entity_id": "cl_67c4b9f7d6792f69114343d2b8240b40351e14a482c55750a10c2c146e9cd115",
+      "rank": 2,
+      "score": 413.6779586723068,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 33,
+          "score": 413.6779586723068,
+          "path": "pod: recommendationservice-1 --17.89--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-1"
+        },
+        "native_position": 2
+      }
+    },
+    {
+      "entity_id": "cl_634f879708b5080a79710d4fc9f0b726bd2f66067597dc86c13197f9a5702429",
+      "rank": 3,
+      "score": 272.6919498209705,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 32,
+          "score": 272.6919498209705,
+          "path": "pod: recommendationservice-0 --14.15--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-0"
+        },
+        "native_position": 3
+      }
+    },
+    {
+      "entity_id": "cl_c48bcb7e2afe798d3944e0a4adacfb41ff1659ee8ea55ec68a26725bd95d8409",
+      "rank": 4,
+      "score": 49.65865100093395,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 32,
+          "score": 49.65865100093395,
+          "path": "api: recommendationservice-/hipstershop.ProductCatalogService/ListProducts --17.39--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-/hipstershop.ProductCatalogService/ListProducts"
+        },
+        "native_position": 4
+      }
+    },
+    {
+      "entity_id": "cl_6460fd5f475a82e67f7b67639cc9f6789208b6eda2bfe0d9bcbd8c8c7e152e4a",
+      "rank": 5,
+      "score": 47.62966571029569,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 33,
+          "score": 47.62966571029569,
+          "path": "api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+        },
+        "native_position": 5
+      }
+    },
+    {
+      "entity_id": "cl_01afcb20c2f1fbb89504cf9953737970565c6f87179625b1423c7c723ae9d0b0",
+      "rank": 6,
+      "score": 38.62443590415308,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 35,
+          "score": 38.62443590415308,
+          "path": "pod: recommendationservice2-0 --13.29--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice2-0"
+        },
+        "native_position": 6
+      }
+    },
+    {
+      "entity_id": "cl_e2d7c9204d667bd650bd6904ba56bdfbd842578941191245bde60f91068c8ba4",
+      "rank": 7,
+      "score": 10.419932104773867,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 27,
+          "score": 10.419932104773867,
+          "name": "frontend-hipstershop.RecommendationService/ListRecommendations"
+        },
+        "native_position": 7
+      }
+    },
+    {
+      "entity_id": "cl_78b27db9f9833fc8a19074f935d321abaa7902b41849a71fa0675f0fb0a836ed",
+      "rank": 8,
+      "score": 5.187213540102885,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 24,
+          "score": 5.187213540102885,
+          "name": "paymentservice-0"
+        },
+        "native_position": 8
+      }
+    },
+    {
+      "entity_id": "cl_a496994640563b264e267f65c0407f1651ba0a836caebab19a6a15cf3f5c472e",
+      "rank": 9,
+      "score": 5.103098261075417,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 30,
+          "score": 5.103098261075417,
+          "name": "productcatalogservice-2"
+        },
+        "native_position": 9
+      }
+    },
+    {
+      "entity_id": "cl_2e3579f4505bb9b406a4da007009ebad3b28c37b133d8fb005cf5473144147d5",
+      "rank": 10,
+      "score": 5.083192140711191,
+      "diagnostic_metadata": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 19,
+          "score": 5.083192140711191,
+          "name": "emailservice2-0"
+        },
+        "native_position": 10
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "cl_91eb245e4fff55c28b1054ef4901958c786efab74b30b089d69dbb5c0eea34c3",
+      "target": "cl_6460fd5f475a82e67f7b67639cc9f6789208b6eda2bfe0d9bcbd8c8c7e152e4a",
+      "type": "model_inferred_causal_effect",
+      "weight": 15.64,
+      "evidence_ids": [
+        "ev_candidate_0001"
+      ]
+    },
+    {
+      "source": "cl_67c4b9f7d6792f69114343d2b8240b40351e14a482c55750a10c2c146e9cd115",
+      "target": "cl_6460fd5f475a82e67f7b67639cc9f6789208b6eda2bfe0d9bcbd8c8c7e152e4a",
+      "type": "model_inferred_causal_effect",
+      "weight": 17.89,
+      "evidence_ids": [
+        "ev_candidate_0002"
+      ]
+    },
+    {
+      "source": "cl_634f879708b5080a79710d4fc9f0b726bd2f66067597dc86c13197f9a5702429",
+      "target": "cl_6460fd5f475a82e67f7b67639cc9f6789208b6eda2bfe0d9bcbd8c8c7e152e4a",
+      "type": "model_inferred_causal_effect",
+      "weight": 14.15,
+      "evidence_ids": [
+        "ev_candidate_0003"
+      ]
+    },
+    {
+      "source": "cl_c48bcb7e2afe798d3944e0a4adacfb41ff1659ee8ea55ec68a26725bd95d8409",
+      "target": "cl_6460fd5f475a82e67f7b67639cc9f6789208b6eda2bfe0d9bcbd8c8c7e152e4a",
+      "type": "model_inferred_causal_effect",
+      "weight": 17.39,
+      "evidence_ids": [
+        "ev_candidate_0004"
+      ]
+    },
+    {
+      "source": "cl_01afcb20c2f1fbb89504cf9953737970565c6f87179625b1423c7c723ae9d0b0",
+      "target": "cl_6460fd5f475a82e67f7b67639cc9f6789208b6eda2bfe0d9bcbd8c8c7e152e4a",
+      "type": "model_inferred_causal_effect",
+      "weight": 13.29,
+      "evidence_ids": [
+        "ev_candidate_0006"
+      ]
+    }
+  ],
+  "events": [],
+  "evidence": [
+    {
+      "id": "ev_case_context",
+      "type": "evaluation_context",
+      "entity_id": "cl_5cbc33e173866ba1542456c4705f5ef4a889da3c031d3eeed6da72ba0b4cbd61",
+      "timestamp": null,
+      "title": "Native case labels and provenance",
+      "content": "Case context only. Fault labels are not predicted diagnostic evidence.",
+      "details": {
+        "native_record_context": {
+          "timestamp": 1647749457,
+          "level": "service",
+          "cmdb_id": "recommendationservice",
+          "failure_type": "k8s容器cpu负载"
+        },
+        "source_file": "raw.json",
+        "source_sha256": "dd5b3514ae00b2eb79cf7a27190060cbdfea1f7c5e67aff3815f1e6b2b871041",
+        "record_number": 1,
+        "dataset": "aiops_2022",
+        "adapter_version": "1.1",
+        "timestamp_semantics": "Native record timestamp; not per-node event timing"
+      }
+    },
+    {
+      "id": "ev_candidate_0001",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_91eb245e4fff55c28b1054ef4901958c786efab74b30b089d69dbb5c0eea34c3",
+      "timestamp": null,
+      "title": "CauseLens candidate 1",
+      "content": "pod: recommendationservice-2 --15.64--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "details": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 34,
+          "score": 617.9307774665102,
+          "path": "pod: recommendationservice-2 --15.64--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-2"
+        },
+        "native_position": 1,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "pod",
+            "name": "recommendationservice-2"
+          },
+          {
+            "ntype": "api",
+            "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+          }
+        ],
+        "printed_edge_weights": [
+          "15.64"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0002",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_67c4b9f7d6792f69114343d2b8240b40351e14a482c55750a10c2c146e9cd115",
+      "timestamp": null,
+      "title": "CauseLens candidate 2",
+      "content": "pod: recommendationservice-1 --17.89--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "details": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 33,
+          "score": 413.6779586723068,
+          "path": "pod: recommendationservice-1 --17.89--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-1"
+        },
+        "native_position": 2,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "pod",
+            "name": "recommendationservice-1"
+          },
+          {
+            "ntype": "api",
+            "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+          }
+        ],
+        "printed_edge_weights": [
+          "17.89"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0003",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_634f879708b5080a79710d4fc9f0b726bd2f66067597dc86c13197f9a5702429",
+      "timestamp": null,
+      "title": "CauseLens candidate 3",
+      "content": "pod: recommendationservice-0 --14.15--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "details": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 32,
+          "score": 272.6919498209705,
+          "path": "pod: recommendationservice-0 --14.15--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-0"
+        },
+        "native_position": 3,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "pod",
+            "name": "recommendationservice-0"
+          },
+          {
+            "ntype": "api",
+            "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+          }
+        ],
+        "printed_edge_weights": [
+          "14.15"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0004",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_c48bcb7e2afe798d3944e0a4adacfb41ff1659ee8ea55ec68a26725bd95d8409",
+      "timestamp": null,
+      "title": "CauseLens candidate 4",
+      "content": "api: recommendationservice-/hipstershop.ProductCatalogService/ListProducts --17.39--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 32,
+          "score": 49.65865100093395,
+          "path": "api: recommendationservice-/hipstershop.ProductCatalogService/ListProducts --17.39--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-/hipstershop.ProductCatalogService/ListProducts"
+        },
+        "native_position": 4,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "recommendationservice-/hipstershop.ProductCatalogService/ListProducts"
+          },
+          {
+            "ntype": "api",
+            "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+          }
+        ],
+        "printed_edge_weights": [
+          "17.39"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0005",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_6460fd5f475a82e67f7b67639cc9f6789208b6eda2bfe0d9bcbd8c8c7e152e4a",
+      "timestamp": null,
+      "title": "CauseLens candidate 5",
+      "content": "api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 33,
+          "score": 47.62966571029569,
+          "path": "api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+        },
+        "native_position": 5,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "api",
+            "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+          }
+        ],
+        "printed_edge_weights": []
+      }
+    },
+    {
+      "id": "ev_candidate_0006",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_01afcb20c2f1fbb89504cf9953737970565c6f87179625b1423c7c723ae9d0b0",
+      "timestamp": null,
+      "title": "CauseLens candidate 6",
+      "content": "pod: recommendationservice2-0 --13.29--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "details": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 35,
+          "score": 38.62443590415308,
+          "path": "pod: recommendationservice2-0 --13.29--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+          "name": "recommendationservice2-0"
+        },
+        "native_position": 6,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "parsed",
+        "parsed_path_nodes": [
+          {
+            "ntype": "pod",
+            "name": "recommendationservice2-0"
+          },
+          {
+            "ntype": "api",
+            "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+          }
+        ],
+        "printed_edge_weights": [
+          "13.29"
+        ]
+      }
+    },
+    {
+      "id": "ev_candidate_0007",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_e2d7c9204d667bd650bd6904ba56bdfbd842578941191245bde60f91068c8ba4",
+      "timestamp": null,
+      "title": "CauseLens candidate 7",
+      "content": "No native explanation path supplied.",
+      "details": {
+        "native_candidate": {
+          "ntype": "api",
+          "id": 27,
+          "score": 10.419932104773867,
+          "name": "frontend-hipstershop.RecommendationService/ListRecommendations"
+        },
+        "native_position": 7,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "unavailable"
+      }
+    },
+    {
+      "id": "ev_candidate_0008",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_78b27db9f9833fc8a19074f935d321abaa7902b41849a71fa0675f0fb0a836ed",
+      "timestamp": null,
+      "title": "CauseLens candidate 8",
+      "content": "No native explanation path supplied.",
+      "details": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 24,
+          "score": 5.187213540102885,
+          "name": "paymentservice-0"
+        },
+        "native_position": 8,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "unavailable"
+      }
+    },
+    {
+      "id": "ev_candidate_0009",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_a496994640563b264e267f65c0407f1651ba0a836caebab19a6a15cf3f5c472e",
+      "timestamp": null,
+      "title": "CauseLens candidate 9",
+      "content": "No native explanation path supplied.",
+      "details": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 30,
+          "score": 5.103098261075417,
+          "name": "productcatalogservice-2"
+        },
+        "native_position": 9,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "unavailable"
+      }
+    },
+    {
+      "id": "ev_candidate_0010",
+      "type": "native_diagnostic_candidate",
+      "entity_id": "cl_2e3579f4505bb9b406a4da007009ebad3b28c37b133d8fb005cf5473144147d5",
+      "timestamp": null,
+      "title": "CauseLens candidate 10",
+      "content": "No native explanation path supplied.",
+      "details": {
+        "native_candidate": {
+          "ntype": "pod",
+          "id": 19,
+          "score": 5.083192140711191,
+          "name": "emailservice2-0"
+        },
+        "native_position": 10,
+        "path_semantics": "Model inferred explanation path; weights have native printed precision",
+        "path_parse_status": "unavailable"
+      }
+    }
+  ]
+}

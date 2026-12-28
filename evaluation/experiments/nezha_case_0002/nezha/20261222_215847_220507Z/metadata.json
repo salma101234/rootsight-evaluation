@@ -1,0 +1,69 @@
+{
+  "run_id": "20261222_215847_220507Z",
+  "started_at_utc": "2026-12-22T21:58:47.222572+00:00",
+  "source_mode": "saved_nezha_export",
+  "source_raw_path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\data\\nezha_exports\\case_0002.json",
+  "method": "Nezha",
+  "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "timings_seconds": {
+    "evidence_preparation": 0.006706400075927377,
+    "explanation_modelling": 0.017470700084231794,
+    "transformation_total": 0.02417710016015917,
+    "timeline_figure_preparation": 8.300063200294971e-06,
+    "measured_processing_total": 0.024185400223359466
+  },
+  "status": "PASS",
+  "native_run_status": "COMPLETED_WITH_RANKING_ERRORS",
+  "native_case_index": 2,
+  "namespace": "hipster",
+  "native_window_label": "2022-08-22 04:04",
+  "model_execution_seconds": null,
+  "relative_overhead_percent": null,
+  "counts": {
+    "raw_patterns": 10,
+    "use_candidates": 10,
+    "use_relationships": 10,
+    "use_evidence": 11,
+    "seg_nodes": 13,
+    "seg_edges": 10,
+    "seg_evidence_links": 11,
+    "seg_timeline_events": 0
+  },
+  "stage_status": {
+    "raw_to_use": "PASS",
+    "use_to_seg": "PASS",
+    "timeline": "PASS"
+  },
+  "finished_at_utc": "2026-12-22T21:58:47.380496+00:00",
+  "artifacts": {
+    "raw.json": {
+      "sha256": "7477a9fe8ceac0be88830f39439fd0e770d826e03816dc51a5bb22a4af64d5d0",
+      "bytes": 5605
+    },
+    "seg.json": {
+      "sha256": "6c2b71f386dfa2c172891cf93c04add3e6d396a22e7e271baa278e9ee53c7ff9",
+      "bytes": 34549
+    },
+    "source_manifest.json": {
+      "sha256": "3c1889aa84f3b7cf1cd184f30c64ba165359be96f7c357dcd08a0033384aab61",
+      "bytes": 9516
+    },
+    "use.json": {
+      "sha256": "595ce5ee1b8311c18264c72d6c8ece5b9724d8108343d65e50d903694dd3f66e",
+      "bytes": 25348
+    },
+    "validation\\raw_to_use_validation.json": {
+      "sha256": "9ff81fff3e0467936e466788f635efb692a037a93438cd1e96d95c09f2c2d059",
+      "bytes": 307902
+    },
+    "validation\\use_to_seg_validation.json": {
+      "sha256": "e6ac6df8a7d26219026e70ec9e26ca219e87c99b3d7ea09bb56defa720090cd0",
+      "bytes": 509658
+    },
+    "validation\\visual_preparation.json": {
+      "sha256": "b1d196b1be471f76baa328270bc119191de5c3262aa5d702342affab855438d8",
+      "bytes": 570
+    }
+  }
+}

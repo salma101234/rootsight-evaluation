@@ -1,0 +1,350 @@
+{
+  "export_schema_version": "1.1",
+  "method": "Nezha original implementation with export launcher",
+  "case_index": 2,
+  "namespace": "hipster",
+  "context": {
+    "abnormal_window_time": "2022-08-22 04:04",
+    "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+  },
+  "patterns": [
+    {
+      "position": 1,
+      "native": {
+        "events": "120_198",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 120,
+        "target_template_id": 198,
+        "source": "adservice hipstershop.AdService/<:SPANID:> start",
+        "target": "MemoryUsageRate(%)"
+      },
+      "actual_pattern_association": {
+        "status": "not_applied_resource_branch",
+        "selected_actual_pattern": null,
+        "matching_actual_pattern_ids": [],
+        "rule": "The inspected native evaluation logger does not perform actual-pattern matching when the resource key is present."
+      }
+    },
+    {
+      "position": 2,
+      "native": {
+        "events": "28_119",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 28,
+        "target_template_id": 119,
+        "source": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> Received ad request (context words=<:ITEM:>",
+        "target": "adservice hipstershop.AdServiceImpl/getAds end"
+      },
+      "actual_pattern_association": {
+        "status": "not_applied_resource_branch",
+        "selected_actual_pattern": null,
+        "matching_actual_pattern_ids": [],
+        "rule": "The inspected native evaluation logger does not perform actual-pattern matching when the resource key is present."
+      }
+    },
+    {
+      "position": 3,
+      "native": {
+        "events": "28_120",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 28,
+        "target_template_id": 120,
+        "source": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> Received ad request (context words=<:ITEM:>",
+        "target": "adservice hipstershop.AdService/<:SPANID:> start"
+      },
+      "actual_pattern_association": {
+        "status": "not_applied_resource_branch",
+        "selected_actual_pattern": null,
+        "matching_actual_pattern_ids": [],
+        "rule": "The inspected native evaluation logger does not perform actual-pattern matching when the resource key is present."
+      }
+    },
+    {
+      "position": 4,
+      "native": {
+        "events": "18_78",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 78,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.ProductCatalogService/GetProduct start"
+      },
+      "actual_pattern_association": {
+        "status": "matched",
+        "selected_actual_pattern": {
+          "native_order": 2,
+          "events": "18_191",
+          "event_descriptions": {
+            "source_template_id": 18,
+            "target_template_id": 191,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Product id not specified"
+          }
+        },
+        "matching_actual_pattern_ids": [
+          "18_191"
+        ],
+        "rule": "First actual pattern in native returned order with the same source event ID. Reproduces the inspected evaluation logging rule; not a highest-score selection."
+      }
+    },
+    {
+      "position": 5,
+      "native": {
+        "events": "18_17",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 17,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad started"
+      },
+      "actual_pattern_association": {
+        "status": "matched",
+        "selected_actual_pattern": {
+          "native_order": 2,
+          "events": "18_191",
+          "event_descriptions": {
+            "source_template_id": 18,
+            "target_template_id": 191,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Product id not specified"
+          }
+        },
+        "matching_actual_pattern_ids": [
+          "18_191"
+        ],
+        "rule": "First actual pattern in native returned order with the same source event ID. Reproduces the inspected evaluation logging rule; not a highest-score selection."
+      }
+    },
+    {
+      "position": 6,
+      "native": {
+        "events": "18_80",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 80,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CurrencyService/GetSupportedCurrencies start"
+      },
+      "actual_pattern_association": {
+        "status": "matched",
+        "selected_actual_pattern": {
+          "native_order": 2,
+          "events": "18_191",
+          "event_descriptions": {
+            "source_template_id": 18,
+            "target_template_id": 191,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Product id not specified"
+          }
+        },
+        "matching_actual_pattern_ids": [
+          "18_191"
+        ],
+        "rule": "First actual pattern in native returned order with the same source event ID. Reproduces the inspected evaluation logging rule; not a highest-score selection."
+      }
+    },
+    {
+      "position": 7,
+      "native": {
+        "events": "18_82",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 82,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CartService/GetCart start"
+      },
+      "actual_pattern_association": {
+        "status": "matched",
+        "selected_actual_pattern": {
+          "native_order": 2,
+          "events": "18_191",
+          "event_descriptions": {
+            "source_template_id": 18,
+            "target_template_id": 191,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Product id not specified"
+          }
+        },
+        "matching_actual_pattern_ids": [
+          "18_191"
+        ],
+        "rule": "First actual pattern in native returned order with the same source event ID. Reproduces the inspected evaluation logging rule; not a highest-score selection."
+      }
+    },
+    {
+      "position": 8,
+      "native": {
+        "events": "18_84",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 84,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CurrencyService/Convert start"
+      },
+      "actual_pattern_association": {
+        "status": "matched",
+        "selected_actual_pattern": {
+          "native_order": 2,
+          "events": "18_191",
+          "event_descriptions": {
+            "source_template_id": 18,
+            "target_template_id": 191,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Product id not specified"
+          }
+        },
+        "matching_actual_pattern_ids": [
+          "18_191"
+        ],
+        "rule": "First actual pattern in native returned order with the same source event ID. Reproduces the inspected evaluation logging rule; not a highest-score selection."
+      }
+    },
+    {
+      "position": 9,
+      "native": {
+        "events": "18_86",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 86,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.RecommendationService/ListRecommendations start"
+      },
+      "actual_pattern_association": {
+        "status": "matched",
+        "selected_actual_pattern": {
+          "native_order": 2,
+          "events": "18_191",
+          "event_descriptions": {
+            "source_template_id": 18,
+            "target_template_id": 191,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Product id not specified"
+          }
+        },
+        "matching_actual_pattern_ids": [
+          "18_191"
+        ],
+        "rule": "First actual pattern in native returned order with the same source event ID. Reproduces the inspected evaluation logging rule; not a highest-score selection."
+      }
+    },
+    {
+      "position": 10,
+      "native": {
+        "events": "16_15",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 16,
+        "target_template_id": 15,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad complete",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page complete"
+      },
+      "actual_pattern_association": {
+        "status": "no_match",
+        "selected_actual_pattern": null,
+        "matching_actual_pattern_ids": [],
+        "rule": "First actual pattern in native returned order with the same source event ID. Reproduces the inspected evaluation logging rule; not a highest-score selection."
+      }
+    }
+  ],
+  "abnormal_pattern_score_native": [
+    "191_138",
+    "18_191",
+    "138_1"
+  ],
+  "actual_patterns": [
+    {
+      "native_order": 1,
+      "events": "191_138",
+      "event_descriptions": {
+        "source_template_id": 191,
+        "target_template_id": 138,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Product id not specified",
+        "target": "TraceID: <:TRACEID:>, SpanID: <:SPANID:> Request error"
+      }
+    },
+    {
+      "native_order": 2,
+      "events": "18_191",
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 191,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Product id not specified"
+      }
+    },
+    {
+      "native_order": 3,
+      "events": "138_1",
+      "event_descriptions": {
+        "source_template_id": 138,
+        "target_template_id": 1,
+        "source": "TraceID: <:TRACEID:>, SpanID: <:SPANID:> Request error",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request complete"
+      }
+    }
+  ],
+  "measurements": {
+    "ranking_call_seconds": 43.47896016799859
+  },
+  "semantics": {
+    "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+    "score": "Native pattern score; not calibrated confidence.",
+    "deepth": "Native field spelling and value retained.",
+    "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+    "actual_patterns": "Patterns returned by abnormal_pattern_ranker, in native order. Numeric actual-pattern scores are not returned by the inspected implementation.",
+    "actual_pattern_association": "Exporter-derived association reproducing the inspected inner-service evaluation logging rule. It is not an explicit paired record returned by pattern_ranker.",
+    "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+  },
+  "enrichment_provenance": {
+    "source_file": "outputs/nezha_native/20261102_124440_611793Z/case_0002.json",
+    "source_sha256": "7477a9fe8ceac0be88830f39439fd0e770d826e03816dc51a5bb22a4af64d5d0",
+    "enriched_at_utc": "2026-11-25T04:09:17.147577+00:00",
+    "template_miner_sha256": "28dc2c814e97031a64cca2b8336fa4fd36733fcfad2a58af88002ce61202aecd",
+    "saved_descriptions_checked": 20,
+    "description_origin": "Actual pattern descriptions resolved using the current miner. Historical descriptions for additional IDs are not independently verified.",
+    "association_origin": "Reconstructed from saved native ordering using the inspected inner-service evaluation logging rule.",
+    "rca_rerun": false
+  }
+}

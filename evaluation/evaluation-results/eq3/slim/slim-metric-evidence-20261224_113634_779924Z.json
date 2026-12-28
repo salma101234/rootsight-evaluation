@@ -1,0 +1,287 @@
+{
+  "scenario": "checkoutservice_cpu/1",
+  "operation": "retrieve_metric_evidence",
+  "service": "adservice",
+  "expected_rule_ids": [
+    "rule_0001",
+    "rule_0012",
+    "rule_0023",
+    "rule_0034",
+    "rule_0035",
+    "rule_0053",
+    "rule_0063",
+    "rule_0073",
+    "rule_0074",
+    "rule_0075",
+    "rule_0076",
+    "rule_0077",
+    "rule_0079",
+    "rule_0090",
+    "rule_0101",
+    "rule_0112",
+    "rule_0123",
+    "rule_0137",
+    "rule_0145",
+    "rule_0152",
+    "rule_0159",
+    "rule_0165"
+  ],
+  "generic_baseline": {
+    "status": "PASS",
+    "matches": [
+      {
+        "path": [
+          "triggered_rules",
+          0
+        ],
+        "rule_id": "rule_0001"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          11
+        ],
+        "rule_id": "rule_0012"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          22
+        ],
+        "rule_id": "rule_0023"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          33
+        ],
+        "rule_id": "rule_0034"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          34
+        ],
+        "rule_id": "rule_0035"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          52
+        ],
+        "rule_id": "rule_0053"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          62
+        ],
+        "rule_id": "rule_0063"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          72
+        ],
+        "rule_id": "rule_0073"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          73
+        ],
+        "rule_id": "rule_0074"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          74
+        ],
+        "rule_id": "rule_0075"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          75
+        ],
+        "rule_id": "rule_0076"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          76
+        ],
+        "rule_id": "rule_0077"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          78
+        ],
+        "rule_id": "rule_0079"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          89
+        ],
+        "rule_id": "rule_0090"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          100
+        ],
+        "rule_id": "rule_0101"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          111
+        ],
+        "rule_id": "rule_0112"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          122
+        ],
+        "rule_id": "rule_0123"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          136
+        ],
+        "rule_id": "rule_0137"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          144
+        ],
+        "rule_id": "rule_0145"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          151
+        ],
+        "rule_id": "rule_0152"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          158
+        ],
+        "rule_id": "rule_0159"
+      },
+      {
+        "path": [
+          "triggered_rules",
+          164
+        ],
+        "rule_id": "rule_0165"
+      }
+    ]
+  },
+  "rootsight": {
+    "status": "PASS",
+    "linked_records": [
+      {
+        "evidence_id": "ev_035",
+        "rule_id": "rule_0035"
+      },
+      {
+        "evidence_id": "ev_001",
+        "rule_id": "rule_0001"
+      },
+      {
+        "evidence_id": "ev_012",
+        "rule_id": "rule_0012"
+      },
+      {
+        "evidence_id": "ev_112",
+        "rule_id": "rule_0112"
+      },
+      {
+        "evidence_id": "ev_079",
+        "rule_id": "rule_0079"
+      },
+      {
+        "evidence_id": "ev_101",
+        "rule_id": "rule_0101"
+      },
+      {
+        "evidence_id": "ev_137",
+        "rule_id": "rule_0137"
+      },
+      {
+        "evidence_id": "ev_145",
+        "rule_id": "rule_0145"
+      },
+      {
+        "evidence_id": "ev_152",
+        "rule_id": "rule_0152"
+      },
+      {
+        "evidence_id": "ev_073",
+        "rule_id": "rule_0073"
+      },
+      {
+        "evidence_id": "ev_075",
+        "rule_id": "rule_0075"
+      },
+      {
+        "evidence_id": "ev_077",
+        "rule_id": "rule_0077"
+      },
+      {
+        "evidence_id": "ev_023",
+        "rule_id": "rule_0023"
+      },
+      {
+        "evidence_id": "ev_090",
+        "rule_id": "rule_0090"
+      },
+      {
+        "evidence_id": "ev_074",
+        "rule_id": "rule_0074"
+      },
+      {
+        "evidence_id": "ev_076",
+        "rule_id": "rule_0076"
+      },
+      {
+        "evidence_id": "ev_165",
+        "rule_id": "rule_0165"
+      },
+      {
+        "evidence_id": "ev_034",
+        "rule_id": "rule_0034"
+      },
+      {
+        "evidence_id": "ev_053",
+        "rule_id": "rule_0053"
+      },
+      {
+        "evidence_id": "ev_063",
+        "rule_id": "rule_0063"
+      },
+      {
+        "evidence_id": "ev_123",
+        "rule_id": "rule_0123"
+      },
+      {
+        "evidence_id": "ev_159",
+        "rule_id": "rule_0159"
+      }
+    ]
+  },
+  "inputs": {
+    "model": "slim",
+    "raw": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/experiments/checkoutservice_cpu_1/slim/20261221_231517_183923Z/raw.json",
+    "seg": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/evaluation-results/eq2/run-03pn2_1y/slim/checkoutservice_cpu_1/seg.json",
+    "use": null
+  }
+}

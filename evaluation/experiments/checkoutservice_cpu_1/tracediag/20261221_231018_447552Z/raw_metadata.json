@@ -1,0 +1,33 @@
+{
+  "run_id": "20261221_231018_447552Z",
+  "recorded_at_utc": "2026-12-21T23:11:10.068171+00:00",
+  "method": "TraceDiag-style",
+  "implementation_type": "inspired",
+  "scenario": "checkoutservice_cpu/1",
+  "dataset_path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\RCAEval\\data\\re2-ob\\checkoutservice_cpu\\1",
+  "input_modality": "traces",
+  "ranking_basis": "span duration and error status",
+  "known_faulty_service": "checkoutservice",
+  "known_faulty_service_rank": 1,
+  "top_candidate": "checkoutservice",
+  "top_score": 0.0216,
+  "candidate_count": 7,
+  "raw_output_list_counts": {
+    "ranked_root_causes": 7,
+    "causal_links": 9,
+    "suspicious_spans": 10
+  },
+  "runner_runtime_seconds": 51.61776510003256,
+  "source_mode": "run_model",
+  "source_raw_path": null,
+  "raw_json_size_bytes": 5589,
+  "frozen_raw_output_path": "raw.json",
+  "raw_sha256": "b5caf54d5433a4262d617784b3941119ab776eb315c71098a13a50394d57a60f",
+  "score_semantics": {
+    "meaning": "Trace duration and error status based score as provided by TraceDiag-style runner",
+    "cross_method_comparable": false
+  },
+  "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "git_commit": null
+}

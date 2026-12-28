@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "source": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\data\\nezha_exports\\case_0004.json",
+      "runs": [
+        {
+          "folder": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\nezha_case_0004\\nezha\\20261222_215903_543251Z",
+          "status": "PASS",
+          "stage_status": {
+            "raw_to_use": "PASS",
+            "use_to_seg": "PASS",
+            "timeline": "PASS"
+          },
+          "error": null,
+          "robustness_status": null
+        }
+      ],
+      "successful_timings_seconds": {
+        "evidence_preparation": {
+          "n": 1,
+          "mean": 0.0034847999922931194,
+          "sample_sd": null
+        },
+        "explanation_modelling": {
+          "n": 1,
+          "mean": 0.015692500048317015,
+          "sample_sd": null
+        },
+        "measured_processing_total": {
+          "n": 1,
+          "mean": 0.019187199999578297,
+          "sample_sd": null
+        },
+        "timeline_figure_preparation": {
+          "n": 1,
+          "mean": 9.899958968162537e-06,
+          "sample_sd": null
+        },
+        "transformation_total": {
+          "n": 1,
+          "mean": 0.019177300040610135,
+          "sample_sd": null
+        }
+      }
+    }
+  ],
+  "timing_boundary": "Adaptation and SEG include JSON I/O. Timeline measures the figure builder only. Totals exclude validation, browser rendering and native RCA."
+}

@@ -1,0 +1,78 @@
+{
+  "timestamp": 1647736751,
+  "level": "service",
+  "cmdb_id": "cartservice",
+  "failure_type": "k8s容器网络延迟",
+  "cand": [
+    {
+      "ntype": "api",
+      "id": 3,
+      "score": 124.33532633068847,
+      "path": "api: cartservice-/hipstershop.CartService/GetCart --14.72--> api: frontend-hipstershop.CartService/GetCart",
+      "name": "cartservice-/hipstershop.CartService/GetCart"
+    },
+    {
+      "ntype": "api",
+      "id": 4,
+      "score": 85.63067022973411,
+      "path": "api: cartservice-HGET",
+      "name": "cartservice-HGET"
+    },
+    {
+      "ntype": "api",
+      "id": 1,
+      "score": 70.37561242973509,
+      "path": "api: cartservice-/hipstershop.CartService/AddItem --4.63--> api: frontend-hipstershop.CartService/AddItem",
+      "name": "cartservice-/hipstershop.CartService/AddItem"
+    },
+    {
+      "ntype": "api",
+      "id": 5,
+      "score": 68.08477682045846,
+      "path": "api: cartservice-HMSET --27.92--> api: cartservice-/hipstershop.CartService/EmptyCart --13.70--> api: checkoutservice-hipstershop.CartService/EmptyCart",
+      "name": "cartservice-HMSET"
+    },
+    {
+      "ntype": "api",
+      "id": 7,
+      "score": 21.941011688895742,
+      "path": "api: checkoutservice-hipstershop.CartService/GetCart",
+      "name": "checkoutservice-hipstershop.CartService/GetCart"
+    },
+    {
+      "ntype": "api",
+      "id": 19,
+      "score": 19.730964122716212,
+      "path": "api: frontend-hipstershop.CartService/AddItem",
+      "name": "frontend-hipstershop.CartService/AddItem"
+    },
+    {
+      "ntype": "api",
+      "id": 20,
+      "score": 18.806134219108642,
+      "path": "api: frontend-hipstershop.CartService/GetCart",
+      "name": "frontend-hipstershop.CartService/GetCart"
+    },
+    {
+      "ntype": "api",
+      "id": 2,
+      "score": 16.2327887827105,
+      "path": "api: cartservice-/hipstershop.CartService/EmptyCart --13.70--> api: checkoutservice-hipstershop.CartService/EmptyCart",
+      "name": "cartservice-/hipstershop.CartService/EmptyCart"
+    },
+    {
+      "ntype": "api",
+      "id": 6,
+      "score": 9.205375529441772,
+      "path": "api: checkoutservice-hipstershop.CartService/EmptyCart",
+      "name": "checkoutservice-hipstershop.CartService/EmptyCart"
+    },
+    {
+      "ntype": "api",
+      "id": 8,
+      "score": 8.279195828760765,
+      "path": "api: checkoutservice-hipstershop.CheckoutService/PlaceOrder --8.18--> api: frontend-hipstershop.CheckoutService/PlaceOrder",
+      "name": "checkoutservice-hipstershop.CheckoutService/PlaceOrder"
+    }
+  ]
+}

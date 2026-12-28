@@ -1,0 +1,367 @@
+{
+  "export_schema_version": "1.0",
+  "started_at_utc": "2026-11-02T12:44:40.614452+00:00",
+  "status": "COMPLETED_WITH_RANKING_ERRORS",
+  "arguments": [
+    "--ns",
+    "hipster",
+    "--level",
+    "service"
+  ],
+  "cases": [
+    {
+      "file": "case_0001.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 03:55"
+    },
+    {
+      "file": "case_0002.json",
+      "pattern_count": 10,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 04:04"
+    },
+    {
+      "file": "case_0003.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 04:12"
+    },
+    {
+      "file": "case_0004.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 04:20"
+    },
+    {
+      "file": "case_0005.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 04:29"
+    },
+    {
+      "file": "case_0006.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 04:38"
+    },
+    {
+      "file": "case_0007.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 04:46"
+    },
+    {
+      "file": "case_0008.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 04:54"
+    },
+    {
+      "file": "case_0009.json",
+      "pattern_count": 5,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 05:03"
+    },
+    {
+      "file": "case_0010.json",
+      "pattern_count": 3,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 05:11"
+    },
+    {
+      "file": "case_0011.json",
+      "pattern_count": 9,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 05:20"
+    },
+    {
+      "file": "case_0012.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 05:29"
+    },
+    {
+      "file": "case_0013.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 05:37"
+    },
+    {
+      "file": "case_0014.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 05:45"
+    },
+    {
+      "file": "case_0015.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 05:54"
+    },
+    {
+      "file": "case_0016.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 06:03"
+    },
+    {
+      "file": "case_0017.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 06:37"
+    },
+    {
+      "file": "case_0018.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 06:54"
+    },
+    {
+      "file": "case_0019.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 07:03"
+    },
+    {
+      "file": "case_0020.json",
+      "pattern_count": 6,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 07:12"
+    },
+    {
+      "file": "case_0021.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 07:19"
+    },
+    {
+      "file": "case_0022.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 07:28"
+    },
+    {
+      "file": "case_0023.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 07:46"
+    },
+    {
+      "file": "case_0024.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-22 07:55"
+    },
+    {
+      "file": "case_0025.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 12:03"
+    },
+    {
+      "file": "case_0026.json",
+      "pattern_count": 10,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 12:12"
+    },
+    {
+      "file": "case_0027.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 12:20"
+    },
+    {
+      "file": "case_0028.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 12:29"
+    },
+    {
+      "file": "case_0029.json",
+      "pattern_count": 3,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 12:37"
+    },
+    {
+      "file": "case_0030.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 12:47"
+    },
+    {
+      "file": "case_0031.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 12:55"
+    },
+    {
+      "file": "case_0032.json",
+      "pattern_count": 5,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 13:04"
+    },
+    {
+      "file": "case_0033.json",
+      "pattern_count": 3,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 13:12"
+    },
+    {
+      "file": "case_0034.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 13:21"
+    },
+    {
+      "file": "case_0035.json",
+      "pattern_count": 11,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 13:29"
+    },
+    {
+      "file": "case_0036.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 13:39"
+    },
+    {
+      "file": "case_0037.json",
+      "pattern_count": 3,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 13:47"
+    },
+    {
+      "file": "case_0038.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 13:56"
+    },
+    {
+      "file": "case_0039.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 14:05"
+    },
+    {
+      "file": "case_0040.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 14:14"
+    },
+    {
+      "file": "case_0041.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 14:23"
+    },
+    {
+      "file": "case_0042.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 14:32"
+    },
+    {
+      "file": "case_0043.json",
+      "pattern_count": 21,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 14:49"
+    },
+    {
+      "file": "case_0044.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 14:57"
+    },
+    {
+      "file": "case_0045.json",
+      "pattern_count": 28,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 15:06"
+    },
+    {
+      "file": "case_0046.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 15:14"
+    },
+    {
+      "file": "case_0047.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 15:23"
+    },
+    {
+      "file": "case_0048.json",
+      "pattern_count": 9,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 15:31"
+    },
+    {
+      "file": "case_0049.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 15:40"
+    },
+    {
+      "file": "case_0050.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 15:49"
+    },
+    {
+      "file": "case_0051.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 15:58"
+    },
+    {
+      "file": "case_0052.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 16:07"
+    },
+    {
+      "file": "case_0053.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 16:15"
+    },
+    {
+      "file": "case_0054.json",
+      "pattern_count": 2,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 16:24"
+    },
+    {
+      "file": "case_0055.json",
+      "pattern_count": 5,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 16:33"
+    },
+    {
+      "file": "case_0056.json",
+      "pattern_count": 1,
+      "namespace": "hipster",
+      "abnormal_window_time": "2022-08-23 16:42"
+    }
+  ],
+  "source_sha256": {
+    "main.py": "ad838f5bb34a41e82cbe35e54ed5374d9988142498ac2b412d1ca154cf4414f8",
+    "pattern_ranker.py": "f89e15671a49df46de3134b33470a3171cdc4346c5a16a7d0a25ace1ea675e3a",
+    "data_integrate.py": "faf251d732cca1e9eedcacce2fe9d41d1f5c2074028fc2d31085655e9e9fff1a"
+  },
+  "scope": "All completed pattern_ranker calls. Original evaluation log remains the source for ground truth and benchmark summary.",
+  "ranking_error_logs": [
+    {
+      "level": "ERROR",
+      "message": "Catch an exception: pop index out of range",
+      "file": "pattern_ranker.py",
+      "line": 185
+    }
+  ],
+  "finished_at_utc": "2026-11-02T13:56:35.027911+00:00",
+  "exported_case_count": 56,
+  "exported_pattern_count": 189,
+  "status_scope": "Launcher completion and pattern_ranker logger errors only; not a scientific validation verdict or a check of every process log."
+}

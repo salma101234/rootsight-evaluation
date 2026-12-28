@@ -1,0 +1,75 @@
+{
+  "timestamp": 1648733714,
+  "level": "pod",
+  "cmdb_id": "emailservice-1",
+  "failure_type": "k8s容器网络丢包",
+  "cand": [
+    {
+      "ntype": "pod",
+      "id": 17,
+      "score": 1591.7871214468014,
+      "path": "pod: emailservice-1 --26.96--> api: emailservice-/hipstershop.EmailService/SendOrderConfirmation --5.76--> api: checkoutservice-hipstershop.EmailService/SendOrderConfirmation --4.95--> api: checkoutservice-hipstershop.CheckoutService/PlaceOrder --6.79--> api: frontend-hipstershop.CheckoutService/PlaceOrder",
+      "name": "emailservice-1"
+    },
+    {
+      "ntype": "api",
+      "id": 17,
+      "score": 27.338454174106555,
+      "path": "api: emailservice-/hipstershop.EmailService/SendOrderConfirmation --5.76--> api: checkoutservice-hipstershop.EmailService/SendOrderConfirmation --4.95--> api: checkoutservice-hipstershop.CheckoutService/PlaceOrder --6.79--> api: frontend-hipstershop.CheckoutService/PlaceOrder",
+      "name": "emailservice-/hipstershop.EmailService/SendOrderConfirmation"
+    },
+    {
+      "ntype": "pod",
+      "id": 19,
+      "score": 7.3704076273141155,
+      "path": "api: emailservice2-0",
+      "name": "emailservice2-0"
+    },
+    {
+      "ntype": "api",
+      "id": 21,
+      "score": 7.0691219101146245,
+      "path": "api: frontend-hipstershop.CheckoutService/PlaceOrder",
+      "name": "frontend-hipstershop.CheckoutService/PlaceOrder"
+    },
+    {
+      "ntype": "api",
+      "id": 8,
+      "score": 5.275450875117165,
+      "path": "api: checkoutservice-hipstershop.CheckoutService/PlaceOrder --6.79--> api: frontend-hipstershop.CheckoutService/PlaceOrder",
+      "name": "checkoutservice-hipstershop.CheckoutService/PlaceOrder"
+    },
+    {
+      "ntype": "pod",
+      "id": 27,
+      "score": 4.899655578660717,
+      "name": "paymentservice2-0"
+    },
+    {
+      "ntype": "api",
+      "id": 10,
+      "score": 4.274061493891191,
+      "path": "api: checkoutservice-hipstershop.EmailService/SendOrderConfirmation --4.95--> api: checkoutservice-hipstershop.CheckoutService/PlaceOrder --6.79--> api: frontend-hipstershop.CheckoutService/PlaceOrder",
+      "name": "checkoutservice-hipstershop.EmailService/SendOrderConfirmation"
+    },
+    {
+      "ntype": "api",
+      "id": 24,
+      "score": 3.015346805171743,
+      "name": "frontend-hipstershop.Frontend/Recv."
+    },
+    {
+      "ntype": "pod",
+      "id": 30,
+      "score": 2.483390554413445,
+      "name": "productcatalogservice-2"
+    },
+    {
+      "ntype": "pod",
+      "id": 18,
+      "score": 2.469667160914917,
+      "path": "api: emailservice-2",
+      "name": "emailservice-2"
+    }
+  ]
+}

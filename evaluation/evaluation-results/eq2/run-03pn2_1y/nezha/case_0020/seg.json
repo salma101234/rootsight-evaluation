@@ -1,0 +1,635 @@
+{
+  "seg_type": "StructuredExplanationGraph",
+  "metadata": {
+    "schema_version": "1.0",
+    "source_method": "Nezha original implementation with export launcher",
+    "implementation_type": "original_with_export_launcher",
+    "generated_at": "2026-12-22T21:59:07.193574Z",
+    "scenario_name": "nezha/hipster/case_0020/2022-08-22 07:12",
+    "input_modality": [
+      "logs",
+      "metrics",
+      "traces"
+    ],
+    "candidate_scope": "Native ranked event patterns associated with full pod identifiers",
+    "candidate_identification": "One diagnostic_pattern entity per exported native pattern; no service aggregation",
+    "ranking_basis": "Native result list order: descending pattern score, then descending deepth",
+    "score_semantics": {
+      "score_type": "native_nezha_pattern_score",
+      "meaning": "Pattern frequency comparison score preserved without calibration or normalisation",
+      "display_normalisation": "none",
+      "cross_method_comparable": false,
+      "rank_semantics": "USE rank is one based native list position; not a tie aware service or benchmark rank"
+    },
+    "provenance": {
+      "dataset": "Nezha supplied benchmark (namespace=hipster)",
+      "scenario_id": "nezha/hipster/case_0020/2022-08-22 07:12",
+      "notes": "Native export context is in ev_case_context. Pattern records are retained in evidence details. associated_with links encode native pod association, not service causality. No observed timestamps, severity, or confidence are inferred. Export does not repair original Nezha ranking errors; retain its manifest and log."
+    }
+  },
+  "incident": {
+    "incident_id": "nezha_e31a336922620be93218640e97280395cd6a4cdca4cf0520bccb3f2249d4aeea",
+    "system": "Online Boutique",
+    "title": "Nezha analysis of nezha/hipster/case_0020/2022-08-22 07:12",
+    "summary": "6 native diagnostic patterns associated with 4 service instances. Event timing is unavailable.",
+    "start_time": null,
+    "end_time": null
+  },
+  "nodes": [
+    {
+      "id": "analysis_e31a336922620be93218640e97280395cd6a4cdca4cf0520bccb3f2249d4aeea",
+      "type": "ExplanationNode",
+      "label": "nezha/hipster/case_0020/2022-08-22 07:12",
+      "entity_type": "analysis_context",
+      "confidence": null,
+      "rank": null,
+      "score": null,
+      "role": "context"
+    },
+    {
+      "id": "pod_876812fa54b9a0d6a898c052a5f87686cb9298f5b5167dc039f46ebe4b5e9cb2",
+      "type": "ExplanationNode",
+      "label": "recommendationservice-6cfdd55578-gfj6q",
+      "entity_type": "service_instance",
+      "confidence": null,
+      "rank": null,
+      "score": null,
+      "role": "context"
+    },
+    {
+      "id": "pattern_0001",
+      "type": "ExplanationNode",
+      "label": "recommendationservice-6cfdd55578-gfj6q | pattern 108_7 | position 1",
+      "entity_type": "diagnostic_pattern",
+      "confidence": null,
+      "rank": 1,
+      "score": 1.0,
+      "role": "root_cause_candidate"
+    },
+    {
+      "id": "pod_a1b2edb8a8b83bd2f15a447112d90b11526b6003d7b2f25ce7142048a8d2da74",
+      "type": "ExplanationNode",
+      "label": "currencyservice-cf787dd48-vpjrd",
+      "entity_type": "service_instance",
+      "confidence": null,
+      "rank": null,
+      "score": null,
+      "role": "context"
+    },
+    {
+      "id": "pattern_0002",
+      "type": "ExplanationNode",
+      "label": "currencyservice-cf787dd48-vpjrd | pattern 104_106 | position 2",
+      "entity_type": "diagnostic_pattern",
+      "confidence": null,
+      "rank": 2,
+      "score": 0.7067988668555241,
+      "role": "candidate"
+    },
+    {
+      "id": "pod_507b6cf5f01f84dea7fe067a44351278f1027c133112e355ef57e838b4a33a64",
+      "type": "ExplanationNode",
+      "label": "adservice-5f6585d649-fnmft",
+      "entity_type": "service_instance",
+      "confidence": null,
+      "rank": null,
+      "score": null,
+      "role": "context"
+    },
+    {
+      "id": "pattern_0003",
+      "type": "ExplanationNode",
+      "label": "adservice-5f6585d649-fnmft | pattern 28_208 | position 3",
+      "entity_type": "diagnostic_pattern",
+      "confidence": null,
+      "rank": 3,
+      "score": 0.6753246753246753,
+      "role": "candidate"
+    },
+    {
+      "id": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+      "type": "ExplanationNode",
+      "label": "frontend-579b9bff58-t2dbm",
+      "entity_type": "service_instance",
+      "confidence": null,
+      "rank": null,
+      "score": null,
+      "role": "context"
+    },
+    {
+      "id": "pattern_0004",
+      "type": "ExplanationNode",
+      "label": "frontend-579b9bff58-t2dbm | pattern 4_42 | position 4",
+      "entity_type": "diagnostic_pattern",
+      "confidence": null,
+      "rank": 4,
+      "score": 0.6753246753246753,
+      "role": "candidate"
+    },
+    {
+      "id": "pattern_0005",
+      "type": "ExplanationNode",
+      "label": "frontend-579b9bff58-t2dbm | pattern 16_41 | position 5",
+      "entity_type": "diagnostic_pattern",
+      "confidence": null,
+      "rank": 5,
+      "score": 0.6753246753246753,
+      "role": "candidate"
+    },
+    {
+      "id": "pattern_0006",
+      "type": "ExplanationNode",
+      "label": "frontend-579b9bff58-t2dbm | pattern 4_40 | position 6",
+      "entity_type": "diagnostic_pattern",
+      "confidence": null,
+      "rank": 6,
+      "score": 0.6744186046511628,
+      "role": "candidate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "pattern_0001",
+      "target": "pod_876812fa54b9a0d6a898c052a5f87686cb9298f5b5167dc039f46ebe4b5e9cb2",
+      "type": "ExplanationRelationship",
+      "relationship_type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0001"
+      ]
+    },
+    {
+      "source": "pattern_0002",
+      "target": "pod_a1b2edb8a8b83bd2f15a447112d90b11526b6003d7b2f25ce7142048a8d2da74",
+      "type": "ExplanationRelationship",
+      "relationship_type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0002"
+      ]
+    },
+    {
+      "source": "pattern_0003",
+      "target": "pod_507b6cf5f01f84dea7fe067a44351278f1027c133112e355ef57e838b4a33a64",
+      "type": "ExplanationRelationship",
+      "relationship_type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0003"
+      ]
+    },
+    {
+      "source": "pattern_0004",
+      "target": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+      "type": "ExplanationRelationship",
+      "relationship_type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0004"
+      ]
+    },
+    {
+      "source": "pattern_0005",
+      "target": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+      "type": "ExplanationRelationship",
+      "relationship_type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0005"
+      ]
+    },
+    {
+      "source": "pattern_0006",
+      "target": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+      "type": "ExplanationRelationship",
+      "relationship_type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0006"
+      ]
+    }
+  ],
+  "evidence_links": [
+    {
+      "evidence_id": "ev_case_context",
+      "type": "EvidenceLink",
+      "linked_entity": "analysis_e31a336922620be93218640e97280395cd6a4cdca4cf0520bccb3f2249d4aeea",
+      "entity_name": "nezha/hipster/case_0020/2022-08-22 07:12",
+      "evidence_type": "rca_context",
+      "timestamp": null,
+      "title": "Native Nezha export context",
+      "content": "Case context and export metadata. The query window is not an observed event timestamp.",
+      "details": {
+        "native_export_context": {
+          "export_schema_version": "1.0",
+          "method": "Nezha original implementation with export launcher",
+          "case_index": 20,
+          "namespace": "hipster",
+          "context": {
+            "abnormal_window_time": "2022-08-22 07:12",
+            "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+          },
+          "abnormal_pattern_score_native": [
+            "7_202",
+            "457_6",
+            "457_110",
+            "202_109",
+            "197_7",
+            "197_457",
+            "108_197"
+          ],
+          "measurements": {
+            "ranking_call_seconds": 32.879370528000436
+          },
+          "semantics": {
+            "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+            "score": "Native pattern score; not calibrated confidence.",
+            "deepth": "Native field spelling and value retained.",
+            "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+            "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+          }
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_pattern_0001",
+      "type": "EvidenceLink",
+      "linked_entity": "pattern_0001",
+      "entity_name": "recommendationservice-6cfdd55578-gfj6q | pattern 108_7 | position 1",
+      "evidence_type": "diagnostic_pattern",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: recommendationservice /hipstershop.RecommendationService/ListRecommendations start\nTarget template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Query Recommendations",
+      "details": {
+        "native_export_pattern": {
+          "position": 1,
+          "native": {
+            "events": "108_7",
+            "score": 1.0,
+            "deepth": 2,
+            "pod": "recommendationservice-6cfdd55578-gfj6q",
+            "resource": "CpuUsageRate(%)"
+          },
+          "event_descriptions": {
+            "source_template_id": 108,
+            "target_template_id": 7,
+            "source": "recommendationservice /hipstershop.RecommendationService/ListRecommendations start",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Query Recommendations"
+          }
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_pattern_0002",
+      "type": "EvidenceLink",
+      "linked_entity": "pattern_0002",
+      "entity_name": "currencyservice-cf787dd48-vpjrd | pattern 104_106 | position 2",
+      "evidence_type": "diagnostic_pattern",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: currencyservice grpc.hipstershop.CurrencyService/Convert start\nTarget template: currencyservice hipstershop.CurrencyService/Carry start",
+      "details": {
+        "native_export_pattern": {
+          "position": 2,
+          "native": {
+            "events": "104_106",
+            "score": 0.7067988668555241,
+            "deepth": 2,
+            "pod": "currencyservice-cf787dd48-vpjrd"
+          },
+          "event_descriptions": {
+            "source_template_id": 104,
+            "target_template_id": 106,
+            "source": "currencyservice grpc.hipstershop.CurrencyService/Convert start",
+            "target": "currencyservice hipstershop.CurrencyService/Carry start"
+          }
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_pattern_0003",
+      "type": "EvidenceLink",
+      "linked_entity": "pattern_0003",
+      "entity_name": "adservice-5f6585d649-fnmft | pattern 28_208 | position 3",
+      "evidence_type": "diagnostic_pattern",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: <:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> Received ad request (context words=<:ITEM:>\nTarget template: <:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> No context provided. Constructe random Ads start",
+      "details": {
+        "native_export_pattern": {
+          "position": 3,
+          "native": {
+            "events": "28_208",
+            "score": 0.6753246753246753,
+            "deepth": 4,
+            "pod": "adservice-5f6585d649-fnmft",
+            "resource": "MemoryUsageRate(%)"
+          },
+          "event_descriptions": {
+            "source_template_id": 28,
+            "target_template_id": 208,
+            "source": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> Received ad request (context words=<:ITEM:>",
+            "target": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> No context provided. Constructe random Ads start"
+          }
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_pattern_0004",
+      "type": "EvidenceLink",
+      "linked_entity": "pattern_0004",
+      "entity_name": "frontend-579b9bff58-t2dbm | pattern 4_42 | position 4",
+      "evidence_type": "diagnostic_pattern",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started\nTarget template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Request home started",
+      "details": {
+        "native_export_pattern": {
+          "position": 4,
+          "native": {
+            "events": "4_42",
+            "score": 0.6753246753246753,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm"
+          },
+          "event_descriptions": {
+            "source_template_id": 4,
+            "target_template_id": 42,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request home started"
+          }
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_pattern_0005",
+      "type": "EvidenceLink",
+      "linked_entity": "pattern_0005",
+      "entity_name": "frontend-579b9bff58-t2dbm | pattern 16_41 | position 5",
+      "evidence_type": "diagnostic_pattern",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad complete\nTarget template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Request home complete",
+      "details": {
+        "native_export_pattern": {
+          "position": 5,
+          "native": {
+            "events": "16_41",
+            "score": 0.6753246753246753,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm"
+          },
+          "event_descriptions": {
+            "source_template_id": 16,
+            "target_template_id": 41,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad complete",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request home complete"
+          }
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_pattern_0006",
+      "type": "EvidenceLink",
+      "linked_entity": "pattern_0006",
+      "entity_name": "frontend-579b9bff58-t2dbm | pattern 4_40 | position 6",
+      "evidence_type": "diagnostic_pattern",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started\nTarget template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Setting currency started",
+      "details": {
+        "native_export_pattern": {
+          "position": 6,
+          "native": {
+            "events": "4_40",
+            "score": 0.6744186046511628,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm"
+          },
+          "event_descriptions": {
+            "source_template_id": 4,
+            "target_template_id": 40,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Setting currency started"
+          }
+        }
+      }
+    }
+  ],
+  "attributes": {
+    "ranked_root_causes": [
+      {
+        "entity_id": "pattern_0001",
+        "entity_name": "recommendationservice-6cfdd55578-gfj6q | pattern 108_7 | position 1",
+        "rank": 1,
+        "score": 1.0,
+        "diagnostic_metadata": {
+          "native_pattern": {
+            "events": "108_7",
+            "score": 1.0,
+            "deepth": 2,
+            "pod": "recommendationservice-6cfdd55578-gfj6q",
+            "resource": "CpuUsageRate(%)"
+          },
+          "native_position": 1,
+          "rank_semantics": "native_pattern_list_position",
+          "event_descriptions": {
+            "source_template_id": 108,
+            "target_template_id": 7,
+            "source": "recommendationservice /hipstershop.RecommendationService/ListRecommendations start",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Query Recommendations"
+          }
+        }
+      },
+      {
+        "entity_id": "pattern_0002",
+        "entity_name": "currencyservice-cf787dd48-vpjrd | pattern 104_106 | position 2",
+        "rank": 2,
+        "score": 0.7067988668555241,
+        "diagnostic_metadata": {
+          "native_pattern": {
+            "events": "104_106",
+            "score": 0.7067988668555241,
+            "deepth": 2,
+            "pod": "currencyservice-cf787dd48-vpjrd"
+          },
+          "native_position": 2,
+          "rank_semantics": "native_pattern_list_position",
+          "event_descriptions": {
+            "source_template_id": 104,
+            "target_template_id": 106,
+            "source": "currencyservice grpc.hipstershop.CurrencyService/Convert start",
+            "target": "currencyservice hipstershop.CurrencyService/Carry start"
+          }
+        }
+      },
+      {
+        "entity_id": "pattern_0003",
+        "entity_name": "adservice-5f6585d649-fnmft | pattern 28_208 | position 3",
+        "rank": 3,
+        "score": 0.6753246753246753,
+        "diagnostic_metadata": {
+          "native_pattern": {
+            "events": "28_208",
+            "score": 0.6753246753246753,
+            "deepth": 4,
+            "pod": "adservice-5f6585d649-fnmft",
+            "resource": "MemoryUsageRate(%)"
+          },
+          "native_position": 3,
+          "rank_semantics": "native_pattern_list_position",
+          "event_descriptions": {
+            "source_template_id": 28,
+            "target_template_id": 208,
+            "source": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> Received ad request (context words=<:ITEM:>",
+            "target": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> No context provided. Constructe random Ads start"
+          }
+        }
+      },
+      {
+        "entity_id": "pattern_0004",
+        "entity_name": "frontend-579b9bff58-t2dbm | pattern 4_42 | position 4",
+        "rank": 4,
+        "score": 0.6753246753246753,
+        "diagnostic_metadata": {
+          "native_pattern": {
+            "events": "4_42",
+            "score": 0.6753246753246753,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm"
+          },
+          "native_position": 4,
+          "rank_semantics": "native_pattern_list_position",
+          "event_descriptions": {
+            "source_template_id": 4,
+            "target_template_id": 42,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request home started"
+          }
+        }
+      },
+      {
+        "entity_id": "pattern_0005",
+        "entity_name": "frontend-579b9bff58-t2dbm | pattern 16_41 | position 5",
+        "rank": 5,
+        "score": 0.6753246753246753,
+        "diagnostic_metadata": {
+          "native_pattern": {
+            "events": "16_41",
+            "score": 0.6753246753246753,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm"
+          },
+          "native_position": 5,
+          "rank_semantics": "native_pattern_list_position",
+          "event_descriptions": {
+            "source_template_id": 16,
+            "target_template_id": 41,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad complete",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request home complete"
+          }
+        }
+      },
+      {
+        "entity_id": "pattern_0006",
+        "entity_name": "frontend-579b9bff58-t2dbm | pattern 4_40 | position 6",
+        "rank": 6,
+        "score": 0.6744186046511628,
+        "diagnostic_metadata": {
+          "native_pattern": {
+            "events": "4_40",
+            "score": 0.6744186046511628,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm"
+          },
+          "native_position": 6,
+          "rank_semantics": "native_pattern_list_position",
+          "event_descriptions": {
+            "source_template_id": 4,
+            "target_template_id": 40,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Setting currency started"
+          }
+        }
+      }
+    ],
+    "timeline_events": [],
+    "relationships": [
+      {
+        "source_id": "pattern_0001",
+        "source_name": "recommendationservice-6cfdd55578-gfj6q | pattern 108_7 | position 1",
+        "target_id": "pod_876812fa54b9a0d6a898c052a5f87686cb9298f5b5167dc039f46ebe4b5e9cb2",
+        "target_name": "recommendationservice-6cfdd55578-gfj6q",
+        "type": "associated_with",
+        "weight": null,
+        "evidence_ids": [
+          "ev_pattern_0001"
+        ]
+      },
+      {
+        "source_id": "pattern_0002",
+        "source_name": "currencyservice-cf787dd48-vpjrd | pattern 104_106 | position 2",
+        "target_id": "pod_a1b2edb8a8b83bd2f15a447112d90b11526b6003d7b2f25ce7142048a8d2da74",
+        "target_name": "currencyservice-cf787dd48-vpjrd",
+        "type": "associated_with",
+        "weight": null,
+        "evidence_ids": [
+          "ev_pattern_0002"
+        ]
+      },
+      {
+        "source_id": "pattern_0003",
+        "source_name": "adservice-5f6585d649-fnmft | pattern 28_208 | position 3",
+        "target_id": "pod_507b6cf5f01f84dea7fe067a44351278f1027c133112e355ef57e838b4a33a64",
+        "target_name": "adservice-5f6585d649-fnmft",
+        "type": "associated_with",
+        "weight": null,
+        "evidence_ids": [
+          "ev_pattern_0003"
+        ]
+      },
+      {
+        "source_id": "pattern_0004",
+        "source_name": "frontend-579b9bff58-t2dbm | pattern 4_42 | position 4",
+        "target_id": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+        "target_name": "frontend-579b9bff58-t2dbm",
+        "type": "associated_with",
+        "weight": null,
+        "evidence_ids": [
+          "ev_pattern_0004"
+        ]
+      },
+      {
+        "source_id": "pattern_0005",
+        "source_name": "frontend-579b9bff58-t2dbm | pattern 16_41 | position 5",
+        "target_id": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+        "target_name": "frontend-579b9bff58-t2dbm",
+        "type": "associated_with",
+        "weight": null,
+        "evidence_ids": [
+          "ev_pattern_0005"
+        ]
+      },
+      {
+        "source_id": "pattern_0006",
+        "source_name": "frontend-579b9bff58-t2dbm | pattern 4_40 | position 6",
+        "target_id": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+        "target_name": "frontend-579b9bff58-t2dbm",
+        "type": "associated_with",
+        "weight": null,
+        "evidence_ids": [
+          "ev_pattern_0006"
+        ]
+      }
+    ],
+    "validation_report": {
+      "required_keys_present": true,
+      "entity_count": 11,
+      "root_cause_count": 6,
+      "relationship_count": 6,
+      "event_count": 0,
+      "evidence_count": 7,
+      "issues": []
+    }
+  }
+}

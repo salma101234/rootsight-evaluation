@@ -1,0 +1,112 @@
+{
+  "export_schema_version": "1.0",
+  "method": "Nezha original implementation with export launcher",
+  "case_index": 55,
+  "namespace": "hipster",
+  "context": {
+    "abnormal_window_time": "2022-08-23 16:33",
+    "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+  },
+  "patterns": [
+    {
+      "position": 1,
+      "native": {
+        "events": "120_198",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "CpuUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 120,
+        "target_template_id": 198,
+        "source": "adservice hipstershop.AdService/<:SPANID:> start",
+        "target": "MemoryUsageRate(%)"
+      }
+    },
+    {
+      "position": 2,
+      "native": {
+        "events": "24_100",
+        "score": 0.8235294117647058,
+        "deepth": 3,
+        "pod": "currencyservice-cf787dd48-vpjrd"
+      },
+      "event_descriptions": {
+        "source_template_id": 24,
+        "target_template_id": 100,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Getting supported currencies...",
+        "target": "currencyservice hipstershop.CurrencyService/GetCurrencyData start"
+      }
+    },
+    {
+      "position": 3,
+      "native": {
+        "events": "16_41",
+        "score": 0.8059701492537313,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 16,
+        "target_template_id": 41,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad complete",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request home complete"
+      }
+    },
+    {
+      "position": 4,
+      "native": {
+        "events": "17_16",
+        "score": 0.6988235294117647,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 17,
+        "target_template_id": 16,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad started",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad complete"
+      }
+    },
+    {
+      "position": 5,
+      "native": {
+        "events": "23_100",
+        "score": 0.6904761904761905,
+        "deepth": 3,
+        "pod": "currencyservice-cf787dd48-vpjrd"
+      },
+      "event_descriptions": {
+        "source_template_id": 23,
+        "target_template_id": 100,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Received conversion request",
+        "target": "currencyservice hipstershop.CurrencyService/GetCurrencyData start"
+      }
+    }
+  ],
+  "abnormal_pattern_score_native": [
+    "208_136",
+    "197_28",
+    "197_27",
+    "197_136",
+    "197_122",
+    "197_120",
+    "190_41",
+    "190_15",
+    "17_190",
+    "136_197",
+    "120_197",
+    "118_197"
+  ],
+  "measurements": {
+    "ranking_call_seconds": 72.08183270100017
+  },
+  "semantics": {
+    "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+    "score": "Native pattern score; not calibrated confidence.",
+    "deepth": "Native field spelling and value retained.",
+    "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+    "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+  }
+}

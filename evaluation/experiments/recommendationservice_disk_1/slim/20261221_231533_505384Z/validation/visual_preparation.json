@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "Timeline figure construction from the saved SEG only",
+  "timeline_events": 192,
+  "events_with_usable_timestamps": 192,
+  "temporal_data_available": true,
+  "timeline_expected": true,
+  "figure_created": true,
+  "expected_behavior": "timeline_figure_created",
+  "policy": "Create a timeline when usable timestamps are available. When temporal information is unavailable, return no timeline rather than inventing timestamps.",
+  "note": "This does not validate the full Streamlit view or browser rendering."
+}

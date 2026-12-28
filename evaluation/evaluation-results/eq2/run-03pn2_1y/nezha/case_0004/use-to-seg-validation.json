@@ -1,0 +1,3562 @@
+{
+  "validation_type": "USE-to-SEG Transformation Validation",
+  "specification_version": "5.0",
+  "validated_at_utc": "2026-12-23T01:11:26.345139+00:00",
+  "method": "Nezha original implementation with export launcher",
+  "scenario": "nezha/hipster/case_0004/2022-08-22 04:20",
+  "source_files": {
+    "use": "use.json",
+    "seg": "seg.json"
+  },
+  "validation": {
+    "structure": {
+      "expected_field_checks": 137,
+      "correct_field_checks": 137,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE",
+          "expected": "JSON object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.metadata",
+          "expected": "required object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.incident",
+          "expected": "required object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[0].id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[0].name",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[0].type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[1]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[1].id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[1].name",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[1].type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[2]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[2].id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[2].name",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[2].type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes[0].entity_id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes[0].rank",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes[0].score",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.relationships",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.relationships[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.relationships[0].source",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.relationships[0].target",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.relationships[0].type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.relationships[0].evidence_ids",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.events",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0].id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0].entity_id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0].type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0].timestamp",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0].title",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0].content",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1].id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1].entity_id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1].type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1].timestamp",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1].title",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1].content",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.metadata.schema_version",
+          "expected": "required nonempty metadata string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.metadata.source_method",
+          "expected": "required nonempty metadata string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.metadata.scenario_name",
+          "expected": "required nonempty metadata string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.metadata.generated_at",
+          "expected": "required nonempty metadata string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.metadata.provenance",
+          "expected": "optional provenance must be an object when present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.incident.incident_id",
+          "expected": "required incident field; unknown times may be null",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.incident.system",
+          "expected": "required incident field; unknown times may be null",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.incident.title",
+          "expected": "required incident field; unknown times may be null",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.incident.summary",
+          "expected": "required incident field; unknown times may be null",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.incident.start_time",
+          "expected": "required incident field; unknown times may be null",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.incident.end_time",
+          "expected": "required incident field; unknown times may be null",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities.unique",
+          "expected": "unique record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities.identifiers",
+          "expected": "valid record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes.unique",
+          "expected": "unique record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes.identifiers",
+          "expected": "valid record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.events.unique",
+          "expected": "unique record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.events.identifiers",
+          "expected": "valid record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence.unique",
+          "expected": "unique record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence.identifiers",
+          "expected": "valid record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[0].id.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[1].id.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.entities[2].id.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes[0].entity_id.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes[0].score.numeric",
+          "expected": "finite numeric value",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.root_causes[0].rank.integer",
+          "expected": "positive integer rank",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.relationships[0].source.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.relationships[0].target.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0].id.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[0].entity_id.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1].id.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "USE.evidence[1].entity_id.nonempty",
+          "expected": "nonempty string identifier",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG",
+          "expected": "JSON object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.metadata",
+          "expected": "required object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.incident",
+          "expected": "required object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.attributes",
+          "expected": "required object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[0].id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[0].label",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[0].entity_type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[0].rank",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[0].score",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[1]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[1].id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[1].label",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[1].entity_type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[1].rank",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[1].score",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[2]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[2].id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[2].label",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[2].entity_type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[2].rank",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes[2].score",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.edges",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.edges[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.edges[0].source",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.edges[0].target",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.edges[0].relationship_type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.edges[0].evidence_ids",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[0].evidence_id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[0].linked_entity",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[0].evidence_type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[0].timestamp",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[0].title",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[0].content",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[1]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[1].evidence_id",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[1].linked_entity",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[1].evidence_type",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[1].timestamp",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[1].title",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links[1].content",
+          "expected": "required field is present",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.attributes",
+          "expected": "JSON object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.attributes.ranked_root_causes",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.attributes.ranked_root_causes[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.attributes.timeline_events",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.attributes.relationships",
+          "expected": "required list, including an explicit empty list",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.attributes.relationships[0]",
+          "expected": "record must be an object",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "comparison",
+          "path": "SEG.seg_type",
+          "expected": "StructuredExplanationGraph",
+          "actual": "StructuredExplanationGraph",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes.unique",
+          "expected": "unique record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.nodes.identifiers",
+          "expected": "valid record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.ranked_root_causes.unique",
+          "expected": "unique record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.ranked_root_causes.identifiers",
+          "expected": "valid record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "comparison",
+          "path": "GC7.node['analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743'].candidate_membership",
+          "expected": false,
+          "actual": false,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "comparison",
+          "path": "GC7.node['pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28'].candidate_membership",
+          "expected": false,
+          "actual": false,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "comparison",
+          "path": "GC7.node['pattern_0001'].candidate_membership",
+          "expected": true,
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "comparison",
+          "path": "GC6.relationship_multiset",
+          "expected": [
+            "{\"evidence_ids\": [\"ev_pattern_0001\"], \"source\": \"pattern_0001\", \"target\": \"pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28\", \"type\": \"associated_with\", \"weight\": null}"
+          ],
+          "actual": [
+            "{\"evidence_ids\": [\"ev_pattern_0001\"], \"source\": \"pattern_0001\", \"target\": \"pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28\", \"type\": \"associated_with\", \"weight\": null}"
+          ],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.timeline_events.unique",
+          "expected": "unique record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.timeline_events.identifiers",
+          "expected": "valid record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links.unique",
+          "expected": "unique record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "structure",
+          "kind": "assertion",
+          "path": "SEG.evidence_links.identifiers",
+          "expected": "valid record identifiers",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "references": {
+      "expected_field_checks": 7,
+      "correct_field_checks": 7,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "references",
+          "kind": "comparison",
+          "path": "USE.metadata.provenance.scenario_id",
+          "expected": "nezha/hipster/case_0004/2022-08-22 04:20",
+          "actual": "nezha/hipster/case_0004/2022-08-22 04:20",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "references",
+          "kind": "assertion",
+          "path": "USE.root_causes[0].entity_id",
+          "expected": "reference to an existing entity",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "references",
+          "kind": "assertion",
+          "path": "USE.relationships[0].source",
+          "expected": "reference to an existing entity",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "references",
+          "kind": "assertion",
+          "path": "USE.relationships[0].target",
+          "expected": "reference to an existing entity",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "references",
+          "kind": "assertion",
+          "path": "USE.relationships[0].evidence_ids",
+          "expected": "valid evidence references",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "references",
+          "kind": "assertion",
+          "path": "USE.evidence[0].entity_id",
+          "expected": "reference to an existing entity",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "references",
+          "kind": "assertion",
+          "path": "USE.evidence[1].entity_id",
+          "expected": "reference to an existing entity",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "readiness": {
+      "expected_field_checks": 10,
+      "correct_field_checks": 10,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.entities[0].name",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.entities[0].type",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.entities[1].name",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.entities[1].type",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.entities[2].name",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.entities[2].type",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.evidence[0].title",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.evidence[0].type",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.evidence[1].title",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "readiness",
+          "kind": "assertion",
+          "path": "USE.evidence[1].type",
+          "expected": "required explanation text is a nonempty string",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "unsupported_additions": {
+      "expected_field_checks": 10,
+      "correct_field_checks": 10,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "SEG.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "SEG.attributes.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "node.analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "node.pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "node.pattern_0001.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "ranked.pattern_0001.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "edges.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "relationships.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "evidence_links.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unsupported_additions",
+          "kind": "comparison",
+          "path": "evidence_links.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "context": {
+      "expected_field_checks": 2,
+      "correct_field_checks": 2,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "context",
+          "kind": "comparison",
+          "path": "metadata",
+          "expected": {
+            "schema_version": "1.0",
+            "source_method": "Nezha original implementation with export launcher",
+            "implementation_type": "original_with_export_launcher",
+            "generated_at": "2026-12-22T21:59:03.636403Z",
+            "scenario_name": "nezha/hipster/case_0004/2022-08-22 04:20",
+            "input_modality": [
+              "logs",
+              "metrics",
+              "traces"
+            ],
+            "candidate_scope": "Native ranked event patterns associated with full pod identifiers",
+            "candidate_identification": "One diagnostic_pattern entity per exported native pattern; no service aggregation",
+            "ranking_basis": "Native result list order: descending pattern score, then descending deepth",
+            "score_semantics": {
+              "score_type": "native_nezha_pattern_score",
+              "meaning": "Pattern frequency comparison score preserved without calibration or normalisation",
+              "display_normalisation": "none",
+              "cross_method_comparable": false,
+              "rank_semantics": "USE rank is one based native list position; not a tie aware service or benchmark rank"
+            },
+            "provenance": {
+              "dataset": "Nezha supplied benchmark (namespace=hipster)",
+              "scenario_id": "nezha/hipster/case_0004/2022-08-22 04:20",
+              "notes": "Native export context is in ev_case_context. Pattern records are retained in evidence details. associated_with links encode native pod association, not service causality. No observed timestamps, severity, or confidence are inferred. Export does not repair original Nezha ranking errors; retain its manifest and log."
+            }
+          },
+          "actual": {
+            "schema_version": "1.0",
+            "source_method": "Nezha original implementation with export launcher",
+            "implementation_type": "original_with_export_launcher",
+            "generated_at": "2026-12-22T21:59:03.636403Z",
+            "scenario_name": "nezha/hipster/case_0004/2022-08-22 04:20",
+            "input_modality": [
+              "logs",
+              "metrics",
+              "traces"
+            ],
+            "candidate_scope": "Native ranked event patterns associated with full pod identifiers",
+            "candidate_identification": "One diagnostic_pattern entity per exported native pattern; no service aggregation",
+            "ranking_basis": "Native result list order: descending pattern score, then descending deepth",
+            "score_semantics": {
+              "score_type": "native_nezha_pattern_score",
+              "meaning": "Pattern frequency comparison score preserved without calibration or normalisation",
+              "display_normalisation": "none",
+              "cross_method_comparable": false,
+              "rank_semantics": "USE rank is one based native list position; not a tie aware service or benchmark rank"
+            },
+            "provenance": {
+              "dataset": "Nezha supplied benchmark (namespace=hipster)",
+              "scenario_id": "nezha/hipster/case_0004/2022-08-22 04:20",
+              "notes": "Native export context is in ev_case_context. Pattern records are retained in evidence details. associated_with links encode native pod association, not service causality. No observed timestamps, severity, or confidence are inferred. Export does not repair original Nezha ranking errors; retain its manifest and log."
+            }
+          },
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "context",
+          "kind": "comparison",
+          "path": "incident",
+          "expected": {
+            "incident_id": "nezha_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+            "system": "Online Boutique",
+            "title": "Nezha analysis of nezha/hipster/case_0004/2022-08-22 04:20",
+            "summary": "1 native diagnostic patterns associated with 1 service instances. Event timing is unavailable.",
+            "start_time": null,
+            "end_time": null
+          },
+          "actual": {
+            "incident_id": "nezha_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+            "system": "Online Boutique",
+            "title": "Nezha analysis of nezha/hipster/case_0004/2022-08-22 04:20",
+            "summary": "1 native diagnostic patterns associated with 1 service instances. Event timing is unavailable.",
+            "start_time": null,
+            "end_time": null
+          },
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "entities": {
+      "expected_field_checks": 17,
+      "correct_field_checks": 17,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.record_count",
+          "expected": 3,
+          "actual": 3,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.identifiers",
+          "expected": [
+            "('analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743',)",
+            "('pattern_0001',)",
+            "('pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28',)"
+          ],
+          "actual": [
+            "('analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743',)",
+            "('pattern_0001',)",
+            "('pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28',)"
+          ],
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "assertion",
+          "path": "nodes.('analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743',).found",
+          "expected": "mapped record exists",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743',).id->id",
+          "expected": "analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+          "actual": "analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743',).name->label",
+          "expected": "nezha/hipster/case_0004/2022-08-22 04:20",
+          "actual": "nezha/hipster/case_0004/2022-08-22 04:20",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743',).type->entity_type",
+          "expected": "analysis_context",
+          "actual": "analysis_context",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743',).confidence->confidence",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "assertion",
+          "path": "nodes.('pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28',).found",
+          "expected": "mapped record exists",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28',).id->id",
+          "expected": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+          "actual": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28',).name->label",
+          "expected": "frontend-579b9bff58-t2dbm",
+          "actual": "frontend-579b9bff58-t2dbm",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28',).type->entity_type",
+          "expected": "service_instance",
+          "actual": "service_instance",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28',).confidence->confidence",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "assertion",
+          "path": "nodes.('pattern_0001',).found",
+          "expected": "mapped record exists",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('pattern_0001',).id->id",
+          "expected": "pattern_0001",
+          "actual": "pattern_0001",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('pattern_0001',).name->label",
+          "expected": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+          "actual": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('pattern_0001',).type->entity_type",
+          "expected": "diagnostic_pattern",
+          "actual": "diagnostic_pattern",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "entities",
+          "kind": "comparison",
+          "path": "nodes.('pattern_0001',).confidence->confidence",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "unmapped_source_fields": {
+      "expected_field_checks": 7,
+      "correct_field_checks": 7,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "unmapped_source_fields",
+          "kind": "comparison",
+          "path": "nodes.('analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743',).source.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "information_preservation"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unmapped_source_fields",
+          "kind": "comparison",
+          "path": "nodes.('pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28',).source.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "information_preservation"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unmapped_source_fields",
+          "kind": "comparison",
+          "path": "nodes.('pattern_0001',).source.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "information_preservation"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unmapped_source_fields",
+          "kind": "comparison",
+          "path": "ranked_root_causes.('pattern_0001',).source.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "information_preservation"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unmapped_source_fields",
+          "kind": "comparison",
+          "path": "relationships[0].source.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "information_preservation"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unmapped_source_fields",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_case_context',).source.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "information_preservation"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "unmapped_source_fields",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_pattern_0001',).source.unsupported_fields",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "information_preservation"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "root_causes": {
+      "expected_field_checks": 13,
+      "correct_field_checks": 13,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "node.analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743.rank",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "node.analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743.score",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "node.pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28.rank",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "node.pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28.score",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "node.pattern_0001.rank",
+          "expected": 1,
+          "actual": 1,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "node.pattern_0001.score",
+          "expected": 1.0,
+          "actual": 1.0,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "ranked_root_causes.record_count",
+          "expected": 1,
+          "actual": 1,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "ranked_root_causes.identifiers",
+          "expected": [
+            "('pattern_0001',)"
+          ],
+          "actual": [
+            "('pattern_0001',)"
+          ],
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "assertion",
+          "path": "ranked_root_causes.('pattern_0001',).found",
+          "expected": "mapped record exists",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "ranked_root_causes.('pattern_0001',).entity_id->entity_id",
+          "expected": "pattern_0001",
+          "actual": "pattern_0001",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "ranked_root_causes.('pattern_0001',).rank->rank",
+          "expected": 1,
+          "actual": 1,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "ranked_root_causes.('pattern_0001',).score->score",
+          "expected": 1.0,
+          "actual": 1.0,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "root_causes",
+          "kind": "comparison",
+          "path": "ranked_root_causes.('pattern_0001',).diagnostic_metadata->diagnostic_metadata",
+          "expected": {
+            "native_pattern": {
+              "events": "50_49",
+              "score": 1.0,
+              "deepth": 1,
+              "pod": "frontend-579b9bff58-t2dbm"
+            },
+            "native_position": 1,
+            "rank_semantics": "native_pattern_list_position",
+            "event_descriptions": {
+              "source_template_id": 50,
+              "target_template_id": 49,
+              "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started",
+              "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete"
+            }
+          },
+          "actual": {
+            "native_pattern": {
+              "events": "50_49",
+              "score": 1.0,
+              "deepth": 1,
+              "pod": "frontend-579b9bff58-t2dbm"
+            },
+            "native_position": 1,
+            "rank_semantics": "native_pattern_list_position",
+            "event_descriptions": {
+              "source_template_id": 50,
+              "target_template_id": 49,
+              "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started",
+              "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete"
+            }
+          },
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "derived_representation": {
+      "expected_field_checks": 14,
+      "correct_field_checks": 14,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "node.analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743.type",
+          "expected": "ExplanationNode",
+          "actual": "ExplanationNode",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "node.analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743.role",
+          "expected": "context",
+          "actual": "context",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "node.pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28.type",
+          "expected": "ExplanationNode",
+          "actual": "ExplanationNode",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "node.pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28.role",
+          "expected": "context",
+          "actual": "context",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "node.pattern_0001.type",
+          "expected": "ExplanationNode",
+          "actual": "ExplanationNode",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "node.pattern_0001.role",
+          "expected": "root_cause_candidate",
+          "actual": "root_cause_candidate",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "ranked.pattern_0001.entity_name",
+          "expected": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+          "actual": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "edge.type",
+          "expected": "ExplanationRelationship",
+          "actual": "ExplanationRelationship",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "relationship.source_name",
+          "expected": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+          "actual": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "relationship.target_name",
+          "expected": "frontend-579b9bff58-t2dbm",
+          "actual": "frontend-579b9bff58-t2dbm",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "evidence_links.entity_name",
+          "expected": "nezha/hipster/case_0004/2022-08-22 04:20",
+          "actual": "nezha/hipster/case_0004/2022-08-22 04:20",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "evidence_links.type",
+          "expected": "EvidenceLink",
+          "actual": "EvidenceLink",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "evidence_links.entity_name",
+          "expected": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+          "actual": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "derived_representation",
+          "kind": "comparison",
+          "path": "evidence_links.type",
+          "expected": "EvidenceLink",
+          "actual": "EvidenceLink",
+          "match": true,
+          "criteria": [
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "relationships": {
+      "expected_field_checks": 2,
+      "correct_field_checks": 2,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "relationships",
+          "kind": "comparison",
+          "path": "P5.edges.source_relationship_multiset",
+          "expected": [
+            "{\"evidence_ids\": [\"ev_pattern_0001\"], \"source\": \"pattern_0001\", \"target\": \"pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28\", \"type\": \"associated_with\", \"weight\": null}"
+          ],
+          "actual": [
+            "{\"evidence_ids\": [\"ev_pattern_0001\"], \"source\": \"pattern_0001\", \"target\": \"pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28\", \"type\": \"associated_with\", \"weight\": null}"
+          ],
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "relationships",
+          "kind": "comparison",
+          "path": "P5.relationships.source_relationship_multiset",
+          "expected": [
+            "{\"evidence_ids\": [\"ev_pattern_0001\"], \"source\": \"pattern_0001\", \"target\": \"pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28\", \"type\": \"associated_with\", \"weight\": null}"
+          ],
+          "actual": [
+            "{\"evidence_ids\": [\"ev_pattern_0001\"], \"source\": \"pattern_0001\", \"target\": \"pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28\", \"type\": \"associated_with\", \"weight\": null}"
+          ],
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "events": {
+      "expected_field_checks": 2,
+      "correct_field_checks": 2,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "events",
+          "kind": "comparison",
+          "path": "timeline_events.record_count",
+          "expected": 0,
+          "actual": 0,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "events",
+          "kind": "comparison",
+          "path": "timeline_events.identifiers",
+          "expected": [],
+          "actual": [],
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    },
+    "evidence": {
+      "expected_field_checks": 18,
+      "correct_field_checks": 18,
+      "check_pass_rate": 100.0,
+      "failed_checks": 0,
+      "mandatory": true,
+      "status": "PASS",
+      "details": [
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.record_count",
+          "expected": 2,
+          "actual": 2,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.identifiers",
+          "expected": [
+            "('ev_case_context',)",
+            "('ev_pattern_0001',)"
+          ],
+          "actual": [
+            "('ev_case_context',)",
+            "('ev_pattern_0001',)"
+          ],
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "assertion",
+          "path": "evidence_links.('ev_case_context',).found",
+          "expected": "mapped record exists",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_case_context',).id->evidence_id",
+          "expected": "ev_case_context",
+          "actual": "ev_case_context",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_case_context',).entity_id->linked_entity",
+          "expected": "analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+          "actual": "analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_case_context',).type->evidence_type",
+          "expected": "rca_context",
+          "actual": "rca_context",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_case_context',).timestamp->timestamp",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_case_context',).title->title",
+          "expected": "Native Nezha export context",
+          "actual": "Native Nezha export context",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_case_context',).content->content",
+          "expected": "Case context and export metadata. The query window is not an observed event timestamp.",
+          "actual": "Case context and export metadata. The query window is not an observed event timestamp.",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_case_context',).details->details",
+          "expected": {
+            "native_export_context": {
+              "export_schema_version": "1.0",
+              "method": "Nezha original implementation with export launcher",
+              "case_index": 4,
+              "namespace": "hipster",
+              "context": {
+                "abnormal_window_time": "2022-08-22 04:20",
+                "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+              },
+              "abnormal_pattern_score_native": [
+                "50_139",
+                "139_138",
+                "138_1"
+              ],
+              "measurements": {
+                "ranking_call_seconds": 65.35127911000018
+              },
+              "semantics": {
+                "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+                "score": "Native pattern score; not calibrated confidence.",
+                "deepth": "Native field spelling and value retained.",
+                "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+                "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+              }
+            }
+          },
+          "actual": {
+            "native_export_context": {
+              "export_schema_version": "1.0",
+              "method": "Nezha original implementation with export launcher",
+              "case_index": 4,
+              "namespace": "hipster",
+              "context": {
+                "abnormal_window_time": "2022-08-22 04:20",
+                "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+              },
+              "abnormal_pattern_score_native": [
+                "50_139",
+                "139_138",
+                "138_1"
+              ],
+              "measurements": {
+                "ranking_call_seconds": 65.35127911000018
+              },
+              "semantics": {
+                "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+                "score": "Native pattern score; not calibrated confidence.",
+                "deepth": "Native field spelling and value retained.",
+                "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+                "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+              }
+            }
+          },
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "assertion",
+          "path": "evidence_links.('ev_pattern_0001',).found",
+          "expected": "mapped record exists",
+          "actual": true,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_pattern_0001',).id->evidence_id",
+          "expected": "ev_pattern_0001",
+          "actual": "ev_pattern_0001",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_pattern_0001',).entity_id->linked_entity",
+          "expected": "pattern_0001",
+          "actual": "pattern_0001",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_pattern_0001',).type->evidence_type",
+          "expected": "diagnostic_pattern",
+          "actual": "diagnostic_pattern",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_pattern_0001',).timestamp->timestamp",
+          "expected": null,
+          "actual": null,
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_pattern_0001',).title->title",
+          "expected": "Nezha ranked event pattern",
+          "actual": "Nezha ranked event pattern",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_pattern_0001',).content->content",
+          "expected": "Source template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started\nTarget template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete",
+          "actual": "Source template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started\nTarget template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete",
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        },
+        {
+          "dimension": "evidence",
+          "kind": "comparison",
+          "path": "evidence_links.('ev_pattern_0001',).details->details",
+          "expected": {
+            "native_export_pattern": {
+              "position": 1,
+              "native": {
+                "events": "50_49",
+                "score": 1.0,
+                "deepth": 1,
+                "pod": "frontend-579b9bff58-t2dbm"
+              },
+              "event_descriptions": {
+                "source_template_id": 50,
+                "target_template_id": 49,
+                "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started",
+                "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete"
+              }
+            }
+          },
+          "actual": {
+            "native_export_pattern": {
+              "position": 1,
+              "native": {
+                "events": "50_49",
+                "score": 1.0,
+                "deepth": 1,
+                "pod": "frontend-579b9bff58-t2dbm"
+              },
+              "event_descriptions": {
+                "source_template_id": 50,
+                "target_template_id": 49,
+                "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started",
+                "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete"
+              }
+            }
+          },
+          "match": true,
+          "criteria": [
+            "information_preservation",
+            "transformation_correctness"
+          ],
+          "mandatory": true,
+          "severity": "FAIL"
+        }
+      ]
+    }
+  },
+  "file_measurements": {
+    "source_json_size_bytes": 6136,
+    "target_json_size_bytes": 7673,
+    "size_ratio_target_to_source": 1.2505,
+    "source_sha256": "01d249f72ee1484d3a9c4693f402bd3101bf912b9d78c4b2ba8653194804da16",
+    "target_sha256": "60e012504a536a7cf65b30ece8d8e7fa099a47d01f972d7b5668e8fafa6c2f2d"
+  },
+  "performance": {
+    "use_to_seg_runtime_seconds": 0.00022739998530596495
+  },
+  "scope_notes": [
+    "Record order is not diagnostic information; matching uses identifiers and typed relationship endpoints.",
+    "Explicitly empty collections are valid. Missing collections and duplicate identifiers fail.",
+    "Absent optional metadata/details may be omitted or represented by null; nonnull additions fail.",
+    "The result measures preservation under specification 5.0, not RCA accuracy or human diagnostic benefit."
+  ],
+  "criteria": {
+    "transformation_correctness": {
+      "status": "PASS",
+      "total_checks": 232,
+      "failed_checks": 0
+    },
+    "information_preservation": {
+      "status": "PASS",
+      "total_checks": 61,
+      "failed_checks": 0
+    }
+  },
+  "coverage": {},
+  "findings": [],
+  "advisories": [],
+  "explanation_readiness": {
+    "status": "NOT ASSESSED",
+    "reason": "Separate final SEG assessment required."
+  },
+  "summary": {
+    "total_checks": 239,
+    "failed_checks": 0,
+    "advisory_checks": 0,
+    "advisory_findings": 0
+  },
+  "status": {
+    "checks": {
+      "structure": true,
+      "references": true,
+      "readiness": true,
+      "unsupported_additions": true,
+      "context": true,
+      "entities": true,
+      "unmapped_source_fields": true,
+      "root_causes": true,
+      "derived_representation": true,
+      "relationships": true,
+      "events": true,
+      "evidence": true
+    },
+    "overall_status": "PASS"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "case": "checkoutservice_cpu_1",
+  "run_id": "20261221_231018_447552Z",
+  "source_paths": [
+    "evaluation/experiments/checkoutservice_cpu_1/tracediag/20261221_231018_447552Z/raw.json",
+    "evaluation/experiments/checkoutservice_cpu_1/tracediag/20261221_231018_447552Z/use.json",
+    "evaluation/evaluation-results/eq2/run-03pn2_1y/tracediag/checkoutservice_cpu_1/seg.json"
+  ],
+  "sha256": {
+    "raw.json": "b5caf54d5433a4262d617784b3941119ab776eb315c71098a13a50394d57a60f",
+    "use.json": "865c80b6f24db3da70e8e0b1f44143a5c8ece261789c0aa2c7dca7643504ce9e",
+    "seg.json": "625248909bb5541064e5edd469d0a0783128977d4c035f88dbe151c3a383ff83"
+  },
+  "source": "svc_frontendservice",
+  "target": "svc_checkoutservice",
+  "evidence_ids": [
+    "ev_005"
+  ],
+  "changes": {
+    "t1": [
+      "relationships[4].type"
+    ],
+    "t2": [
+      "edges[4].relationship_type",
+      "attributes.relationships[4].type"
+    ]
+  },
+  "original_type": "trace_parent_child",
+  "replacement_type": "model_inferred_causal_effect",
+  "results": {
+    "t1-original": {
+      "status": "PASS",
+      "failed_checks": {}
+    },
+    "t1-relabelled": {
+      "status": "FAIL",
+      "failed_checks": {
+        "readiness": [
+          "relationship[4].title",
+          "relationship[4].content",
+          "relationship[4].label"
+        ],
+        "derived_representation": [
+          "relationship[4].weight",
+          "relationship[4].severity"
+        ],
+        "relationships": [
+          "relationship[4].found",
+          "relationship[4].source",
+          "relationship[4].target",
+          "relationship[4].type",
+          "relationship[4].traceID",
+          "relationship[4].duration",
+          "relationship[4].statusCode",
+          "relationship[4].evidence_ids"
+        ],
+        "evidence": [
+          "relationship[4].evidence.found",
+          "relationship[4].type",
+          "mapped_evidence_count"
+        ],
+        "events": [
+          "relationship[4].event_count",
+          "relationship[4].evidence_ids"
+        ]
+      }
+    },
+    "t2-original": {
+      "status": "PASS",
+      "failed_checks": {}
+    },
+    "t2-relabelled": {
+      "status": "FAIL",
+      "failed_checks": {
+        "relationships": [
+          "P5.edges.source_relationship_multiset",
+          "P5.relationships.source_relationship_multiset"
+        ]
+      }
+    }
+  }
+}

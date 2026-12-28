@@ -1,0 +1,212 @@
+{
+  "method": "TraceDiag-style",
+  "scenario": "emailservice_mem/1",
+  "ranking_basis": "span duration and error status",
+  "ranked_root_causes": [
+    {
+      "service": "checkoutservice",
+      "score": 0.0205,
+      "span_count": 9198,
+      "error_count": 0,
+      "rank": 1
+    },
+    {
+      "service": "frontendservice",
+      "score": 0.0067,
+      "span_count": 206407,
+      "error_count": 0,
+      "rank": 2
+    },
+    {
+      "service": "emailservice",
+      "score": 0.004,
+      "span_count": 1153,
+      "error_count": 0,
+      "rank": 3
+    },
+    {
+      "service": "recommendationservice",
+      "score": 0.0014,
+      "span_count": 27436,
+      "error_count": 0,
+      "rank": 4
+    },
+    {
+      "service": "currencyservice",
+      "score": 0.0002,
+      "span_count": 56704,
+      "error_count": 0,
+      "rank": 5
+    },
+    {
+      "service": "paymentservice",
+      "score": 0.0001,
+      "span_count": 964,
+      "error_count": 0,
+      "rank": 6
+    },
+    {
+      "service": "productcatalogservice",
+      "score": 0.0,
+      "span_count": 102795,
+      "error_count": 0,
+      "rank": 7
+    }
+  ],
+  "causal_links": [
+    {
+      "source": "frontendservice",
+      "target": "productcatalogservice",
+      "type": "trace_parent_child",
+      "traceID": "fcc37f024424e548de87595e6b123ff1",
+      "duration": 16.0,
+      "statusCode": 0
+    },
+    {
+      "source": "frontendservice",
+      "target": "currencyservice",
+      "type": "trace_parent_child",
+      "traceID": "1365984b2d0497d57b64aab776ade055",
+      "duration": 146.0,
+      "statusCode": 0
+    },
+    {
+      "source": "frontendservice",
+      "target": "recommendationservice",
+      "type": "trace_parent_child",
+      "traceID": "fcc37f024424e548de87595e6b123ff1",
+      "duration": 4625.0,
+      "statusCode": 0
+    },
+    {
+      "source": "recommendationservice",
+      "target": "productcatalogservice",
+      "type": "trace_parent_child",
+      "traceID": "fcc37f024424e548de87595e6b123ff1",
+      "duration": 15.0,
+      "statusCode": 0
+    },
+    {
+      "source": "frontendservice",
+      "target": "checkoutservice",
+      "type": "trace_parent_child",
+      "traceID": "683f7e9d9a1200e575462dee8e9a14b9",
+      "duration": 113546.0,
+      "statusCode": 0
+    },
+    {
+      "source": "checkoutservice",
+      "target": "productcatalogservice",
+      "type": "trace_parent_child",
+      "traceID": "683f7e9d9a1200e575462dee8e9a14b9",
+      "duration": 24.0,
+      "statusCode": 0
+    },
+    {
+      "source": "checkoutservice",
+      "target": "currencyservice",
+      "type": "trace_parent_child",
+      "traceID": "773507e1205ec25ea1a7f9253ee443a0",
+      "duration": 138.0,
+      "statusCode": 0
+    },
+    {
+      "source": "checkoutservice",
+      "target": "paymentservice",
+      "type": "trace_parent_child",
+      "traceID": "683f7e9d9a1200e575462dee8e9a14b9",
+      "duration": 174.0,
+      "statusCode": 0
+    },
+    {
+      "source": "checkoutservice",
+      "target": "emailservice",
+      "type": "trace_parent_child",
+      "traceID": "683f7e9d9a1200e575462dee8e9a14b9",
+      "duration": 236.0,
+      "statusCode": 0
+    }
+  ],
+  "suspicious_spans": [
+    {
+      "traceID": "08aaa10046586a1a32092508303e9c97",
+      "spanID": "cab3c18991b1878d",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 2583965.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "08aaa10046586a1a32092508303e9c97",
+      "spanID": "1acd4e749d017f79",
+      "service": "frontendservice",
+      "operation": "hipstershop.CheckoutService/PlaceOrder",
+      "duration": 2528565.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "08aaa10046586a1a32092508303e9c97",
+      "spanID": "25195fa8122f6ab8",
+      "service": "checkoutservice",
+      "operation": "hipstershop.CheckoutService/PlaceOrder",
+      "duration": 2525242.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "d2e7489374f6e0986267edd5c81b2e60",
+      "spanID": "dc7ebc6320c15cdb",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 2269119.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "d2e7489374f6e0986267edd5c81b2e60",
+      "spanID": "257f9384d85a2a0d",
+      "service": "frontendservice",
+      "operation": "hipstershop.CheckoutService/PlaceOrder",
+      "duration": 2243985.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "d2e7489374f6e0986267edd5c81b2e60",
+      "spanID": "760faf9de635e13b",
+      "service": "checkoutservice",
+      "operation": "hipstershop.CheckoutService/PlaceOrder",
+      "duration": 2240911.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "d7606933b797339395afd34976c51643",
+      "spanID": "686ffa75f491c3d6",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 2150579.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "d7606933b797339395afd34976c51643",
+      "spanID": "c6104f746e3ca43a",
+      "service": "frontendservice",
+      "operation": "hipstershop.CheckoutService/PlaceOrder",
+      "duration": 2101348.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "dd8177998a604713df66982130e69a07",
+      "spanID": "85539c870b6893e9",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 2095371.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "d7606933b797339395afd34976c51643",
+      "spanID": "3f5ef38debac732d",
+      "service": "checkoutservice",
+      "operation": "hipstershop.CheckoutService/PlaceOrder",
+      "duration": 2086905.0,
+      "statusCode": 0
+    }
+  ]
+}

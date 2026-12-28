@@ -1,0 +1,270 @@
+{
+  "scenario": "checkoutservice_cpu/1",
+  "operation": "retrieve_outgoing_neighbourhood",
+  "source": "frontendservice",
+  "expected": [
+    {
+      "source": "frontendservice",
+      "target": "currencyservice",
+      "type": "trace_parent_child",
+      "evidence": [
+        {
+          "source": "frontendservice",
+          "target": "currencyservice",
+          "type": "trace_parent_child",
+          "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+          "duration": 186.0,
+          "statusCode": 0
+        }
+      ]
+    },
+    {
+      "source": "frontendservice",
+      "target": "productcatalogservice",
+      "type": "trace_parent_child",
+      "evidence": [
+        {
+          "source": "frontendservice",
+          "target": "productcatalogservice",
+          "type": "trace_parent_child",
+          "traceID": "26e74eeaa91cde16a44883aa36a33007",
+          "duration": 13.0,
+          "statusCode": 0
+        }
+      ]
+    },
+    {
+      "source": "frontendservice",
+      "target": "recommendationservice",
+      "type": "trace_parent_child",
+      "evidence": [
+        {
+          "source": "frontendservice",
+          "target": "recommendationservice",
+          "type": "trace_parent_child",
+          "traceID": "a9bf40e2c393d087a780d0f3eac23aa5",
+          "duration": 3816.0,
+          "statusCode": 0
+        }
+      ]
+    },
+    {
+      "source": "frontendservice",
+      "target": "checkoutservice",
+      "type": "trace_parent_child",
+      "evidence": [
+        {
+          "source": "frontendservice",
+          "target": "checkoutservice",
+          "type": "trace_parent_child",
+          "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+          "duration": 212952.0,
+          "statusCode": 0
+        }
+      ]
+    }
+  ],
+  "configurations": {
+    "B1_native": {
+      "status": "PASS",
+      "relationships": [
+        {
+          "source": "frontendservice",
+          "target": "currencyservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "currencyservice",
+              "type": "trace_parent_child",
+              "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+              "duration": 186.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "productcatalogservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "productcatalogservice",
+              "type": "trace_parent_child",
+              "traceID": "26e74eeaa91cde16a44883aa36a33007",
+              "duration": 13.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "recommendationservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "recommendationservice",
+              "type": "trace_parent_child",
+              "traceID": "a9bf40e2c393d087a780d0f3eac23aa5",
+              "duration": 3816.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "checkoutservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "checkoutservice",
+              "type": "trace_parent_child",
+              "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+              "duration": 212952.0,
+              "statusCode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "B2_use": {
+      "status": "PASS",
+      "relationships": [
+        {
+          "source": "frontendservice",
+          "target": "currencyservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "currencyservice",
+              "type": "trace_parent_child",
+              "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+              "duration": 186.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "productcatalogservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "productcatalogservice",
+              "type": "trace_parent_child",
+              "traceID": "26e74eeaa91cde16a44883aa36a33007",
+              "duration": 13.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "recommendationservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "recommendationservice",
+              "type": "trace_parent_child",
+              "traceID": "a9bf40e2c393d087a780d0f3eac23aa5",
+              "duration": 3816.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "checkoutservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "checkoutservice",
+              "type": "trace_parent_child",
+              "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+              "duration": 212952.0,
+              "statusCode": 0
+            }
+          ]
+        }
+      ]
+    },
+    "B3_seg": {
+      "status": "PASS",
+      "relationships": [
+        {
+          "source": "frontendservice",
+          "target": "currencyservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "currencyservice",
+              "type": "trace_parent_child",
+              "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+              "duration": 186.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "productcatalogservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "productcatalogservice",
+              "type": "trace_parent_child",
+              "traceID": "26e74eeaa91cde16a44883aa36a33007",
+              "duration": 13.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "recommendationservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "recommendationservice",
+              "type": "trace_parent_child",
+              "traceID": "a9bf40e2c393d087a780d0f3eac23aa5",
+              "duration": 3816.0,
+              "statusCode": 0
+            }
+          ]
+        },
+        {
+          "source": "frontendservice",
+          "target": "checkoutservice",
+          "type": "trace_parent_child",
+          "evidence": [
+            {
+              "source": "frontendservice",
+              "target": "checkoutservice",
+              "type": "trace_parent_child",
+              "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+              "duration": 212952.0,
+              "statusCode": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "inputs": {
+    "model": "tracediag",
+    "raw": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/experiments/checkoutservice_cpu_1/tracediag/20261221_231018_447552Z/raw.json",
+    "seg": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/evaluation-results/eq2/run-03pn2_1y/tracediag/checkoutservice_cpu_1/seg.json",
+    "use": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/experiments/checkoutservice_cpu_1/tracediag/20261221_231018_447552Z/use.json"
+  }
+}

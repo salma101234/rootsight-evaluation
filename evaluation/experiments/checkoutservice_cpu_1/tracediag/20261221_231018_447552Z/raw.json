@@ -1,0 +1,212 @@
+{
+  "method": "TraceDiag-style",
+  "scenario": "checkoutservice_cpu/1",
+  "ranking_basis": "span duration and error status",
+  "ranked_root_causes": [
+    {
+      "service": "checkoutservice",
+      "score": 0.0216,
+      "span_count": 9238,
+      "error_count": 0,
+      "rank": 1
+    },
+    {
+      "service": "frontendservice",
+      "score": 0.0182,
+      "span_count": 199519,
+      "error_count": 0,
+      "rank": 2
+    },
+    {
+      "service": "recommendationservice",
+      "score": 0.0015,
+      "span_count": 26434,
+      "error_count": 0,
+      "rank": 3
+    },
+    {
+      "service": "currencyservice",
+      "score": 0.0004,
+      "span_count": 55032,
+      "error_count": 0,
+      "rank": 4
+    },
+    {
+      "service": "paymentservice",
+      "score": 0.0001,
+      "span_count": 957,
+      "error_count": 0,
+      "rank": 5
+    },
+    {
+      "service": "emailservice",
+      "score": 0.0001,
+      "span_count": 1245,
+      "error_count": 0,
+      "rank": 6
+    },
+    {
+      "service": "productcatalogservice",
+      "score": 0.0,
+      "span_count": 99572,
+      "error_count": 0,
+      "rank": 7
+    }
+  ],
+  "causal_links": [
+    {
+      "source": "frontendservice",
+      "target": "currencyservice",
+      "type": "trace_parent_child",
+      "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+      "duration": 186.0,
+      "statusCode": 0
+    },
+    {
+      "source": "frontendservice",
+      "target": "productcatalogservice",
+      "type": "trace_parent_child",
+      "traceID": "26e74eeaa91cde16a44883aa36a33007",
+      "duration": 13.0,
+      "statusCode": 0
+    },
+    {
+      "source": "frontendservice",
+      "target": "recommendationservice",
+      "type": "trace_parent_child",
+      "traceID": "a9bf40e2c393d087a780d0f3eac23aa5",
+      "duration": 3816.0,
+      "statusCode": 0
+    },
+    {
+      "source": "recommendationservice",
+      "target": "productcatalogservice",
+      "type": "trace_parent_child",
+      "traceID": "a9bf40e2c393d087a780d0f3eac23aa5",
+      "duration": 17.0,
+      "statusCode": 0
+    },
+    {
+      "source": "frontendservice",
+      "target": "checkoutservice",
+      "type": "trace_parent_child",
+      "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+      "duration": 212952.0,
+      "statusCode": 0
+    },
+    {
+      "source": "checkoutservice",
+      "target": "productcatalogservice",
+      "type": "trace_parent_child",
+      "traceID": "7ec141689d9879b9ed8d7dd7222daad6",
+      "duration": 8.0,
+      "statusCode": 0
+    },
+    {
+      "source": "checkoutservice",
+      "target": "currencyservice",
+      "type": "trace_parent_child",
+      "traceID": "25c98444f413185060a8eb2c6ca72748",
+      "duration": 94.0,
+      "statusCode": 0
+    },
+    {
+      "source": "checkoutservice",
+      "target": "paymentservice",
+      "type": "trace_parent_child",
+      "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+      "duration": 234.0,
+      "statusCode": 0
+    },
+    {
+      "source": "checkoutservice",
+      "target": "emailservice",
+      "type": "trace_parent_child",
+      "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+      "duration": 295.0,
+      "statusCode": 0
+    }
+  ],
+  "suspicious_spans": [
+    {
+      "traceID": "777bc5b5f907d040d455a90a9328ae92",
+      "spanID": "f2df3b08fc4d79f9",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 2396393.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "3a6f000f053639c106a48430dedc7982",
+      "spanID": "a4a5533c7bdd89ba",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 2174534.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "0d2d45a5bb7da9976cadecc78b367413",
+      "spanID": "0e85852136bd1fe4",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 2129370.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "669f4efd0ae90ff6bae0d42b329cde86",
+      "spanID": "3de29bea8fa7db73",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 2010423.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "f0c5ef22577a69f2e6209b5c03cf3b5c",
+      "spanID": "66b5029a3c5dc93e",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 1885990.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "e72867e0837b43e9aa5de87a38965d5e",
+      "spanID": "3418247593fe4431",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 1829229.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "9b9f75325a549ca28a4b6b9091b8af48",
+      "spanID": "823f62b0164776a2",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 1795942.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "1f31723a0d770d18e9c6109ed4078ffb",
+      "spanID": "1c6c94f49bbad076",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 1788443.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "de6a503bf0003321a77f9ca923d0bd87",
+      "spanID": "fecaffccd09a1711",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 1779842.0,
+      "statusCode": 0
+    },
+    {
+      "traceID": "0981fb2d162f3d6fc0fce3be061f9ee2",
+      "spanID": "126c9004cb4e03f9",
+      "service": "frontendservice",
+      "operation": "frontend",
+      "duration": 1766210.0,
+      "statusCode": 0
+    }
+  ]
+}

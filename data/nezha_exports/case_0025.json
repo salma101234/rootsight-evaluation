@@ -1,0 +1,57 @@
+{
+  "export_schema_version": "1.0",
+  "method": "Nezha original implementation with export launcher",
+  "case_index": 25,
+  "namespace": "hipster",
+  "context": {
+    "abnormal_window_time": "2022-08-23 12:03",
+    "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+  },
+  "patterns": [
+    {
+      "position": 1,
+      "native": {
+        "events": "76_4",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm",
+        "resource": "CpuUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 76,
+        "target_template_id": 4,
+        "source": "frontend hipstershop.Frontend/Recv. start",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Request started"
+      }
+    },
+    {
+      "position": 2,
+      "native": {
+        "events": "24_100",
+        "score": 0.7368421052631579,
+        "deepth": 3,
+        "pod": "currencyservice-cf787dd48-vpjrd"
+      },
+      "event_descriptions": {
+        "source_template_id": 24,
+        "target_template_id": 100,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Getting supported currencies...",
+        "target": "currencyservice hipstershop.CurrencyService/GetCurrencyData start"
+      }
+    }
+  ],
+  "abnormal_pattern_score_native": [
+    "76_197",
+    "197_4"
+  ],
+  "measurements": {
+    "ranking_call_seconds": 59.4353188870009
+  },
+  "semantics": {
+    "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+    "score": "Native pattern score; not calibrated confidence.",
+    "deepth": "Native field spelling and value retained.",
+    "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+    "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+  }
+}

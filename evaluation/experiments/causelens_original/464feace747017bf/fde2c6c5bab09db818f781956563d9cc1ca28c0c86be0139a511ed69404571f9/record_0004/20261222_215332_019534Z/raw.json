@@ -1,0 +1,72 @@
+{
+  "timestamp": 1647741299,
+  "level": "pod",
+  "cmdb_id": "emailservice-0",
+  "failure_type": "k8s容器读io负载",
+  "cand": [
+    {
+      "ntype": "pod",
+      "id": 16,
+      "score": 684.0508260996785,
+      "path": "pod: emailservice-0 --15.73--> api: emailservice-/hipstershop.EmailService/SendOrderConfirmation",
+      "name": "emailservice-0"
+    },
+    {
+      "ntype": "api",
+      "id": 17,
+      "score": 14.28765029716648,
+      "path": "api: emailservice-/hipstershop.EmailService/SendOrderConfirmation",
+      "name": "emailservice-/hipstershop.EmailService/SendOrderConfirmation"
+    },
+    {
+      "ntype": "pod",
+      "id": 34,
+      "score": 5.9748043781077715,
+      "name": "recommendationservice-2"
+    },
+    {
+      "ntype": "pod",
+      "id": 30,
+      "score": 5.449999064197669,
+      "name": "productcatalogservice-2"
+    },
+    {
+      "ntype": "pod",
+      "id": 19,
+      "score": 4.5142257821164575,
+      "path": "api: emailservice2-0",
+      "name": "emailservice2-0"
+    },
+    {
+      "ntype": "pod",
+      "id": 18,
+      "score": 4.3237030338900055,
+      "path": "api: emailservice-2",
+      "name": "emailservice-2"
+    },
+    {
+      "ntype": "pod",
+      "id": 1,
+      "score": 3.614933720770125,
+      "name": "adservice-1"
+    },
+    {
+      "ntype": "pod",
+      "id": 2,
+      "score": 3.604327483769742,
+      "name": "adservice-2"
+    },
+    {
+      "ntype": "pod",
+      "id": 24,
+      "score": 3.532086850424118,
+      "name": "paymentservice-0"
+    },
+    {
+      "ntype": "pod",
+      "id": 26,
+      "score": 2.6443381449743177,
+      "name": "paymentservice-2"
+    }
+  ]
+}

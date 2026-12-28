@@ -1,0 +1,728 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "source_method": "TraceDiag-style",
+    "ranking_basis": "span duration and error status",
+    "score_semantics": {
+      "service_ranking_score": {
+        "label": "Service ranking score",
+        "type": "heuristic",
+        "definition": "Mean across a service's spans of span duration divided by the maximum span duration in the case, plus 1 for each span whose integer status code is at least 400 before averaging. A zero maximum duration is replaced by 1.",
+        "rounding_decimal_places": 4,
+        "ranking_order": "descending"
+      }
+    },
+    "generated_at": "2026-12-21T23:11:10.190760Z",
+    "scenario_name": "checkoutservice_cpu/1",
+    "provenance": {
+      "dataset": "RCAEval RE2-OB",
+      "scenario_id": "checkoutservice_cpu/1",
+      "notes": "Converted from TraceDiag-style trace duration and dependency output"
+    }
+  },
+  "incident": {
+    "incident_id": "checkoutservice_cpu_1_tracediag",
+    "system": "Online Boutique",
+    "title": "TraceDiag-style analysis of checkoutservice_cpu/1",
+    "summary": "Root cause ranking is derived from trace duration and service span behaviour, with trace parent-child relationships used as explanation evidence.",
+    "start_time": null,
+    "end_time": null
+  },
+  "entities": [
+    {
+      "id": "svc_checkoutservice",
+      "name": "checkoutservice",
+      "type": "service",
+      "confidence": null
+    },
+    {
+      "id": "svc_frontendservice",
+      "name": "frontendservice",
+      "type": "service",
+      "confidence": null
+    },
+    {
+      "id": "svc_recommendationservice",
+      "name": "recommendationservice",
+      "type": "service",
+      "confidence": null
+    },
+    {
+      "id": "svc_currencyservice",
+      "name": "currencyservice",
+      "type": "service",
+      "confidence": null
+    },
+    {
+      "id": "svc_paymentservice",
+      "name": "paymentservice",
+      "type": "service",
+      "confidence": null
+    },
+    {
+      "id": "svc_emailservice",
+      "name": "emailservice",
+      "type": "service",
+      "confidence": null
+    },
+    {
+      "id": "svc_productcatalogservice",
+      "name": "productcatalogservice",
+      "type": "service",
+      "confidence": null
+    }
+  ],
+  "root_causes": [
+    {
+      "entity_id": "svc_checkoutservice",
+      "rank": 1,
+      "score": 0.0216,
+      "diagnostic_metadata": {
+        "span_count": 9238,
+        "error_count": 0,
+        "score_semantics_ref": "service_ranking_score"
+      }
+    },
+    {
+      "entity_id": "svc_frontendservice",
+      "rank": 2,
+      "score": 0.0182,
+      "diagnostic_metadata": {
+        "span_count": 199519,
+        "error_count": 0,
+        "score_semantics_ref": "service_ranking_score"
+      }
+    },
+    {
+      "entity_id": "svc_recommendationservice",
+      "rank": 3,
+      "score": 0.0015,
+      "diagnostic_metadata": {
+        "span_count": 26434,
+        "error_count": 0,
+        "score_semantics_ref": "service_ranking_score"
+      }
+    },
+    {
+      "entity_id": "svc_currencyservice",
+      "rank": 4,
+      "score": 0.0004,
+      "diagnostic_metadata": {
+        "span_count": 55032,
+        "error_count": 0,
+        "score_semantics_ref": "service_ranking_score"
+      }
+    },
+    {
+      "entity_id": "svc_paymentservice",
+      "rank": 5,
+      "score": 0.0001,
+      "diagnostic_metadata": {
+        "span_count": 957,
+        "error_count": 0,
+        "score_semantics_ref": "service_ranking_score"
+      }
+    },
+    {
+      "entity_id": "svc_emailservice",
+      "rank": 6,
+      "score": 0.0001,
+      "diagnostic_metadata": {
+        "span_count": 1245,
+        "error_count": 0,
+        "score_semantics_ref": "service_ranking_score"
+      }
+    },
+    {
+      "entity_id": "svc_productcatalogservice",
+      "rank": 7,
+      "score": 0.0,
+      "diagnostic_metadata": {
+        "span_count": 99572,
+        "error_count": 0,
+        "score_semantics_ref": "service_ranking_score"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "svc_frontendservice",
+      "target": "svc_currencyservice",
+      "type": "trace_parent_child",
+      "weight": null,
+      "evidence_ids": [
+        "ev_001"
+      ]
+    },
+    {
+      "source": "svc_frontendservice",
+      "target": "svc_productcatalogservice",
+      "type": "trace_parent_child",
+      "weight": null,
+      "evidence_ids": [
+        "ev_002"
+      ]
+    },
+    {
+      "source": "svc_frontendservice",
+      "target": "svc_recommendationservice",
+      "type": "trace_parent_child",
+      "weight": null,
+      "evidence_ids": [
+        "ev_003"
+      ]
+    },
+    {
+      "source": "svc_recommendationservice",
+      "target": "svc_productcatalogservice",
+      "type": "trace_parent_child",
+      "weight": null,
+      "evidence_ids": [
+        "ev_004"
+      ]
+    },
+    {
+      "source": "svc_frontendservice",
+      "target": "svc_checkoutservice",
+      "type": "model_inferred_causal_effect",
+      "weight": null,
+      "evidence_ids": [
+        "ev_005"
+      ]
+    },
+    {
+      "source": "svc_checkoutservice",
+      "target": "svc_productcatalogservice",
+      "type": "trace_parent_child",
+      "weight": null,
+      "evidence_ids": [
+        "ev_006"
+      ]
+    },
+    {
+      "source": "svc_checkoutservice",
+      "target": "svc_currencyservice",
+      "type": "trace_parent_child",
+      "weight": null,
+      "evidence_ids": [
+        "ev_007"
+      ]
+    },
+    {
+      "source": "svc_checkoutservice",
+      "target": "svc_paymentservice",
+      "type": "trace_parent_child",
+      "weight": null,
+      "evidence_ids": [
+        "ev_008"
+      ]
+    },
+    {
+      "source": "svc_checkoutservice",
+      "target": "svc_emailservice",
+      "type": "trace_parent_child",
+      "weight": null,
+      "evidence_ids": [
+        "ev_009"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_001",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "frontendservice \u2192 currencyservice",
+      "evidence_ids": [
+        "ev_001"
+      ]
+    },
+    {
+      "id": "evt_002",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "frontendservice \u2192 productcatalogservice",
+      "evidence_ids": [
+        "ev_002"
+      ]
+    },
+    {
+      "id": "evt_003",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "frontendservice \u2192 recommendationservice",
+      "evidence_ids": [
+        "ev_003"
+      ]
+    },
+    {
+      "id": "evt_004",
+      "entity_id": "svc_recommendationservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "recommendationservice \u2192 productcatalogservice",
+      "evidence_ids": [
+        "ev_004"
+      ]
+    },
+    {
+      "id": "evt_005",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "frontendservice \u2192 checkoutservice",
+      "evidence_ids": [
+        "ev_005"
+      ]
+    },
+    {
+      "id": "evt_006",
+      "entity_id": "svc_checkoutservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "checkoutservice \u2192 productcatalogservice",
+      "evidence_ids": [
+        "ev_006"
+      ]
+    },
+    {
+      "id": "evt_007",
+      "entity_id": "svc_checkoutservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "checkoutservice \u2192 currencyservice",
+      "evidence_ids": [
+        "ev_007"
+      ]
+    },
+    {
+      "id": "evt_008",
+      "entity_id": "svc_checkoutservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "checkoutservice \u2192 paymentservice",
+      "evidence_ids": [
+        "ev_008"
+      ]
+    },
+    {
+      "id": "evt_009",
+      "entity_id": "svc_checkoutservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "checkoutservice \u2192 emailservice",
+      "evidence_ids": [
+        "ev_009"
+      ]
+    },
+    {
+      "id": "evt_010",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_010"
+      ]
+    },
+    {
+      "id": "evt_011",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_011"
+      ]
+    },
+    {
+      "id": "evt_012",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_012"
+      ]
+    },
+    {
+      "id": "evt_013",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_013"
+      ]
+    },
+    {
+      "id": "evt_014",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_014"
+      ]
+    },
+    {
+      "id": "evt_015",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_015"
+      ]
+    },
+    {
+      "id": "evt_016",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_016"
+      ]
+    },
+    {
+      "id": "evt_017",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_017"
+      ]
+    },
+    {
+      "id": "evt_018",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_018"
+      ]
+    },
+    {
+      "id": "evt_019",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "severity": null,
+      "label": "High-duration span in frontendservice",
+      "evidence_ids": [
+        "ev_019"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev_001",
+      "type": "trace",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "frontendservice",
+        "target": "currencyservice",
+        "type": "trace_parent_child",
+        "traceID": "46d5d1e1fc25a09db4a81d4d105cee3d",
+        "duration": 186.0,
+        "statusCode": 0
+      },
+      "content": "frontendservice calls currencyservice in trace 46d5d1e1fc25a09db4a81d4d105cee3d with duration 186.0 and status 0."
+    },
+    {
+      "id": "ev_002",
+      "type": "trace",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "frontendservice",
+        "target": "productcatalogservice",
+        "type": "trace_parent_child",
+        "traceID": "26e74eeaa91cde16a44883aa36a33007",
+        "duration": 13.0,
+        "statusCode": 0
+      },
+      "content": "frontendservice calls productcatalogservice in trace 26e74eeaa91cde16a44883aa36a33007 with duration 13.0 and status 0."
+    },
+    {
+      "id": "ev_003",
+      "type": "trace",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "frontendservice",
+        "target": "recommendationservice",
+        "type": "trace_parent_child",
+        "traceID": "a9bf40e2c393d087a780d0f3eac23aa5",
+        "duration": 3816.0,
+        "statusCode": 0
+      },
+      "content": "frontendservice calls recommendationservice in trace a9bf40e2c393d087a780d0f3eac23aa5 with duration 3816.0 and status 0."
+    },
+    {
+      "id": "ev_004",
+      "type": "trace",
+      "entity_id": "svc_recommendationservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "recommendationservice",
+        "target": "productcatalogservice",
+        "type": "trace_parent_child",
+        "traceID": "a9bf40e2c393d087a780d0f3eac23aa5",
+        "duration": 17.0,
+        "statusCode": 0
+      },
+      "content": "recommendationservice calls productcatalogservice in trace a9bf40e2c393d087a780d0f3eac23aa5 with duration 17.0 and status 0."
+    },
+    {
+      "id": "ev_005",
+      "type": "trace",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "frontendservice",
+        "target": "checkoutservice",
+        "type": "trace_parent_child",
+        "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+        "duration": 212952.0,
+        "statusCode": 0
+      },
+      "content": "frontendservice calls checkoutservice in trace 16f46b37c99b7d8c962cb8d5d65befde with duration 212952.0 and status 0."
+    },
+    {
+      "id": "ev_006",
+      "type": "trace",
+      "entity_id": "svc_checkoutservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "checkoutservice",
+        "target": "productcatalogservice",
+        "type": "trace_parent_child",
+        "traceID": "7ec141689d9879b9ed8d7dd7222daad6",
+        "duration": 8.0,
+        "statusCode": 0
+      },
+      "content": "checkoutservice calls productcatalogservice in trace 7ec141689d9879b9ed8d7dd7222daad6 with duration 8.0 and status 0."
+    },
+    {
+      "id": "ev_007",
+      "type": "trace",
+      "entity_id": "svc_checkoutservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "checkoutservice",
+        "target": "currencyservice",
+        "type": "trace_parent_child",
+        "traceID": "25c98444f413185060a8eb2c6ca72748",
+        "duration": 94.0,
+        "statusCode": 0
+      },
+      "content": "checkoutservice calls currencyservice in trace 25c98444f413185060a8eb2c6ca72748 with duration 94.0 and status 0."
+    },
+    {
+      "id": "ev_008",
+      "type": "trace",
+      "entity_id": "svc_checkoutservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "checkoutservice",
+        "target": "paymentservice",
+        "type": "trace_parent_child",
+        "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+        "duration": 234.0,
+        "statusCode": 0
+      },
+      "content": "checkoutservice calls paymentservice in trace 16f46b37c99b7d8c962cb8d5d65befde with duration 234.0 and status 0."
+    },
+    {
+      "id": "ev_009",
+      "type": "trace",
+      "entity_id": "svc_checkoutservice",
+      "timestamp": null,
+      "title": "Trace parent-child dependency",
+      "details": {
+        "source": "checkoutservice",
+        "target": "emailservice",
+        "type": "trace_parent_child",
+        "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+        "duration": 295.0,
+        "statusCode": 0
+      },
+      "content": "checkoutservice calls emailservice in trace 16f46b37c99b7d8c962cb8d5d65befde with duration 295.0 and status 0."
+    },
+    {
+      "id": "ev_010",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "777bc5b5f907d040d455a90a9328ae92",
+        "spanID": "f2df3b08fc4d79f9",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 2396393.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span f2df3b08fc4d79f9 in trace 777bc5b5f907d040d455a90a9328ae92 with duration 2396393.0."
+    },
+    {
+      "id": "ev_011",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "3a6f000f053639c106a48430dedc7982",
+        "spanID": "a4a5533c7bdd89ba",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 2174534.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span a4a5533c7bdd89ba in trace 3a6f000f053639c106a48430dedc7982 with duration 2174534.0."
+    },
+    {
+      "id": "ev_012",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "0d2d45a5bb7da9976cadecc78b367413",
+        "spanID": "0e85852136bd1fe4",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 2129370.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span 0e85852136bd1fe4 in trace 0d2d45a5bb7da9976cadecc78b367413 with duration 2129370.0."
+    },
+    {
+      "id": "ev_013",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "669f4efd0ae90ff6bae0d42b329cde86",
+        "spanID": "3de29bea8fa7db73",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 2010423.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span 3de29bea8fa7db73 in trace 669f4efd0ae90ff6bae0d42b329cde86 with duration 2010423.0."
+    },
+    {
+      "id": "ev_014",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "f0c5ef22577a69f2e6209b5c03cf3b5c",
+        "spanID": "66b5029a3c5dc93e",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 1885990.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span 66b5029a3c5dc93e in trace f0c5ef22577a69f2e6209b5c03cf3b5c with duration 1885990.0."
+    },
+    {
+      "id": "ev_015",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "e72867e0837b43e9aa5de87a38965d5e",
+        "spanID": "3418247593fe4431",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 1829229.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span 3418247593fe4431 in trace e72867e0837b43e9aa5de87a38965d5e with duration 1829229.0."
+    },
+    {
+      "id": "ev_016",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "9b9f75325a549ca28a4b6b9091b8af48",
+        "spanID": "823f62b0164776a2",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 1795942.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span 823f62b0164776a2 in trace 9b9f75325a549ca28a4b6b9091b8af48 with duration 1795942.0."
+    },
+    {
+      "id": "ev_017",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "1f31723a0d770d18e9c6109ed4078ffb",
+        "spanID": "1c6c94f49bbad076",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 1788443.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span 1c6c94f49bbad076 in trace 1f31723a0d770d18e9c6109ed4078ffb with duration 1788443.0."
+    },
+    {
+      "id": "ev_018",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "de6a503bf0003321a77f9ca923d0bd87",
+        "spanID": "fecaffccd09a1711",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 1779842.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span fecaffccd09a1711 in trace de6a503bf0003321a77f9ca923d0bd87 with duration 1779842.0."
+    },
+    {
+      "id": "ev_019",
+      "type": "trace_span",
+      "entity_id": "svc_frontendservice",
+      "timestamp": null,
+      "title": "Suspicious high-duration span",
+      "details": {
+        "traceID": "0981fb2d162f3d6fc0fce3be061f9ee2",
+        "spanID": "126c9004cb4e03f9",
+        "service": "frontendservice",
+        "operation": "frontend",
+        "duration": 1766210.0,
+        "statusCode": 0
+      },
+      "content": "Service frontendservice has suspicious span 126c9004cb4e03f9 in trace 0981fb2d162f3d6fc0fce3be061f9ee2 with duration 1766210.0."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "timestamp": 1647747326,
+  "level": "service",
+  "cmdb_id": "recommendationservice",
+  "failure_type": "k8s容器网络资源包损坏",
+  "cand": [
+    {
+      "ntype": "pod",
+      "id": 30,
+      "score": 241.91652594030776,
+      "name": "productcatalogservice-2"
+    },
+    {
+      "ntype": "api",
+      "id": 32,
+      "score": 134.47926953242177,
+      "path": "api: recommendationservice-/hipstershop.ProductCatalogService/ListProducts --38.40--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations --24.88--> api: frontend-hipstershop.RecommendationService/ListRecommendations --5.68--> api: frontend-hipstershop.Frontend/Recv.",
+      "name": "recommendationservice-/hipstershop.ProductCatalogService/ListProducts"
+    },
+    {
+      "ntype": "api",
+      "id": 33,
+      "score": 92.22572382590289,
+      "path": "api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations --24.88--> api: frontend-hipstershop.RecommendationService/ListRecommendations --5.68--> api: frontend-hipstershop.Frontend/Recv.",
+      "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+    },
+    {
+      "ntype": "pod",
+      "id": 28,
+      "score": 45.349326858626064,
+      "name": "productcatalogservice-0"
+    },
+    {
+      "ntype": "pod",
+      "id": 35,
+      "score": 42.902371411003145,
+      "path": "api: recommendationservice2-0",
+      "name": "recommendationservice2-0"
+    },
+    {
+      "ntype": "pod",
+      "id": 29,
+      "score": 42.89681111271917,
+      "name": "productcatalogservice-1"
+    },
+    {
+      "ntype": "pod",
+      "id": 20,
+      "score": 31.402799588044672,
+      "path": "api: frontend-0",
+      "name": "frontend-0"
+    },
+    {
+      "ntype": "api",
+      "id": 27,
+      "score": 21.16802650440757,
+      "path": "api: frontend-hipstershop.RecommendationService/ListRecommendations --5.68--> api: frontend-hipstershop.Frontend/Recv.",
+      "name": "frontend-hipstershop.RecommendationService/ListRecommendations"
+    },
+    {
+      "ntype": "api",
+      "id": 24,
+      "score": 14.396873052925594,
+      "path": "api: frontend-hipstershop.Frontend/Recv.",
+      "name": "frontend-hipstershop.Frontend/Recv."
+    },
+    {
+      "ntype": "pod",
+      "id": 33,
+      "score": 11.43403171199995,
+      "path": "api: recommendationservice-1",
+      "name": "recommendationservice-1"
+    }
+  ]
+}

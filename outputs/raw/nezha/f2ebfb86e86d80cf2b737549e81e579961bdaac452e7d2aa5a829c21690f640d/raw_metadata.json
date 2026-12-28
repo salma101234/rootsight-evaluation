@@ -1,0 +1,15 @@
+{
+  "source_mode": "existing_native_export",
+  "source_case_path": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\data\\nezha_exports\\enriched_v1_1\\case_0002.json",
+  "raw_sha256": "f2ebfb86e86d80cf2b737549e81e579961bdaac452e7d2aa5a829c21690f640d",
+  "case_index": 2,
+  "namespace": "hipster",
+  "native_context": {
+    "abnormal_window_time": "2022-08-22 04:04",
+    "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+  },
+  "model_execution_seconds": null,
+  "native_ranking_call_seconds": 43.47896016799859,
+  "source_manifest": null,
+  "scope": "Streamlit case loading and transformation only; no evaluation validation or timing report"
+}

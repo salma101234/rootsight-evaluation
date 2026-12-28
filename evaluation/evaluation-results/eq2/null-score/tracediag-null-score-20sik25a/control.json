@@ -1,0 +1,15 @@
+{
+  "model": "TraceDiag-style",
+  "source_use": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\checkoutservice_cpu_1\\tracediag\\20261221_231018_447552Z\\use.json",
+  "entity_id": "svc_checkoutservice",
+  "original_score": 0.0216,
+  "rank": 1,
+  "checks": {
+    "node_score_is_null": true,
+    "finding_score_is_null": true,
+    "rank_preserved": true,
+    "candidate_role_preserved": true,
+    "validator_passed": true
+  },
+  "status": "PASS"
+}

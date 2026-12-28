@@ -1,0 +1,74 @@
+{
+  "scenario": "nezha/hipster/case_0002/2022-08-22 04:04",
+  "operation": "retrieve_ranked_finding_evidence",
+  "position": 1,
+  "expected": {
+    "position": 1,
+    "native": {
+      "events": "120_198",
+      "score": 1.0,
+      "deepth": 4,
+      "pod": "adservice-5f6585d649-fnmft",
+      "resource": "MemoryUsageRate(%)"
+    },
+    "event_descriptions": {
+      "source_template_id": 120,
+      "target_template_id": 198,
+      "source": "adservice hipstershop.AdService/<:SPANID:> start",
+      "target": "MemoryUsageRate(%)"
+    }
+  },
+  "generic_baseline": {
+    "status": "PASS",
+    "path": [
+      "patterns",
+      0
+    ],
+    "record": {
+      "position": 1,
+      "native": {
+        "events": "120_198",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 120,
+        "target_template_id": 198,
+        "source": "adservice hipstershop.AdService/<:SPANID:> start",
+        "target": "MemoryUsageRate(%)"
+      }
+    }
+  },
+  "rootsight": {
+    "status": "PASS",
+    "linked_records": [
+      {
+        "evidence_id": "ev_pattern_0001",
+        "record": {
+          "position": 1,
+          "native": {
+            "events": "120_198",
+            "score": 1.0,
+            "deepth": 4,
+            "pod": "adservice-5f6585d649-fnmft",
+            "resource": "MemoryUsageRate(%)"
+          },
+          "event_descriptions": {
+            "source_template_id": 120,
+            "target_template_id": 198,
+            "source": "adservice hipstershop.AdService/<:SPANID:> start",
+            "target": "MemoryUsageRate(%)"
+          }
+        }
+      }
+    ]
+  },
+  "inputs": {
+    "model": "nezha",
+    "raw": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/experiments/nezha_case_0002/nezha/20261222_215847_220507Z/raw.json",
+    "seg": "C:/Users/salma/Desktop/CQ university/new rootsight/rootsight-evaluation/evaluation/evaluation-results/eq2/run-03pn2_1y/nezha/case_0002/seg.json",
+    "use": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "export_schema_version": "1.0",
+  "method": "Nezha original implementation with export launcher",
+  "case_index": 21,
+  "namespace": "hipster",
+  "context": {
+    "abnormal_window_time": "2022-08-22 07:19",
+    "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+  },
+  "patterns": [
+    {
+      "position": 1,
+      "native": {
+        "events": "130_34",
+        "score": 1.0,
+        "deepth": 8,
+        "pod": "shippingservice-7b598fc7d-lmggd",
+        "resource": "NetworkP90(ms)"
+      },
+      "event_descriptions": {
+        "source_template_id": 130,
+        "target_template_id": 34,
+        "source": "shippingservice hipstershop.ShippingService/QuoteByCountFloat start",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:>[QuoteByCountFloat] received request"
+      }
+    }
+  ],
+  "abnormal_pattern_score_native": [
+    "199_46",
+    "199_36",
+    "199_35",
+    "199_34",
+    "199_32",
+    "185_199",
+    "132_199",
+    "130_199",
+    "128_199",
+    "126_199"
+  ],
+  "measurements": {
+    "ranking_call_seconds": 68.44838700199944
+  },
+  "semantics": {
+    "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+    "score": "Native pattern score; not calibrated confidence.",
+    "deepth": "Native field spelling and value retained.",
+    "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+    "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+  }
+}

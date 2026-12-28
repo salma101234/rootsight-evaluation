@@ -1,0 +1,10 @@
+{
+  "model": "TraceDiag-style",
+  "source_use": "C:\\Users\\salma\\Desktop\\CQ university\\new rootsight\\rootsight-evaluation\\evaluation\\experiments\\checkoutservice_cpu_1\\tracediag\\20261221_231018_447552Z\\use.json",
+  "source_record": "relationships[0]",
+  "checks": {
+    "empty_list_preserved_and_accepted": true,
+    "dangling_reference_rejected": true
+  },
+  "status": "PASS"
+}

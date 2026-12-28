@@ -1,0 +1,197 @@
+{
+  "seg_type": "StructuredExplanationGraph",
+  "metadata": {
+    "schema_version": "1.0",
+    "source_method": "Nezha original implementation with export launcher",
+    "implementation_type": "original_with_export_launcher",
+    "generated_at": "2026-12-22T21:59:03.636403Z",
+    "scenario_name": "nezha/hipster/case_0004/2022-08-22 04:20",
+    "input_modality": [
+      "logs",
+      "metrics",
+      "traces"
+    ],
+    "candidate_scope": "Native ranked event patterns associated with full pod identifiers",
+    "candidate_identification": "One diagnostic_pattern entity per exported native pattern; no service aggregation",
+    "ranking_basis": "Native result list order: descending pattern score, then descending deepth",
+    "score_semantics": {
+      "score_type": "native_nezha_pattern_score",
+      "meaning": "Pattern frequency comparison score preserved without calibration or normalisation",
+      "display_normalisation": "none",
+      "cross_method_comparable": false,
+      "rank_semantics": "USE rank is one based native list position; not a tie aware service or benchmark rank"
+    },
+    "provenance": {
+      "dataset": "Nezha supplied benchmark (namespace=hipster)",
+      "scenario_id": "nezha/hipster/case_0004/2022-08-22 04:20",
+      "notes": "Native export context is in ev_case_context. Pattern records are retained in evidence details. associated_with links encode native pod association, not service causality. No observed timestamps, severity, or confidence are inferred. Export does not repair original Nezha ranking errors; retain its manifest and log."
+    }
+  },
+  "incident": {
+    "incident_id": "nezha_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+    "system": "Online Boutique",
+    "title": "Nezha analysis of nezha/hipster/case_0004/2022-08-22 04:20",
+    "summary": "1 native diagnostic patterns associated with 1 service instances. Event timing is unavailable.",
+    "start_time": null,
+    "end_time": null
+  },
+  "nodes": [
+    {
+      "id": "analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+      "type": "ExplanationNode",
+      "label": "nezha/hipster/case_0004/2022-08-22 04:20",
+      "entity_type": "analysis_context",
+      "confidence": null,
+      "rank": null,
+      "score": null,
+      "role": "context"
+    },
+    {
+      "id": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+      "type": "ExplanationNode",
+      "label": "frontend-579b9bff58-t2dbm",
+      "entity_type": "service_instance",
+      "confidence": null,
+      "rank": null,
+      "score": null,
+      "role": "context"
+    },
+    {
+      "id": "pattern_0001",
+      "type": "ExplanationNode",
+      "label": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+      "entity_type": "diagnostic_pattern",
+      "confidence": null,
+      "rank": 1,
+      "score": 1.0,
+      "role": "root_cause_candidate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "pattern_0001",
+      "target": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+      "type": "ExplanationRelationship",
+      "relationship_type": "associated_with",
+      "weight": null,
+      "evidence_ids": [
+        "ev_pattern_0001"
+      ]
+    }
+  ],
+  "evidence_links": [
+    {
+      "evidence_id": "ev_case_context",
+      "type": "EvidenceLink",
+      "linked_entity": "analysis_42fec9edfec5145ed1ebdb6017589b136e27c462d42a545837663d7d2f9ae743",
+      "entity_name": "nezha/hipster/case_0004/2022-08-22 04:20",
+      "evidence_type": "rca_context",
+      "timestamp": null,
+      "title": "Native Nezha export context",
+      "content": "Case context and export metadata. The query window is not an observed event timestamp.",
+      "details": {
+        "native_export_context": {
+          "export_schema_version": "1.0",
+          "method": "Nezha original implementation with export launcher",
+          "case_index": 4,
+          "namespace": "hipster",
+          "context": {
+            "abnormal_window_time": "2022-08-22 04:20",
+            "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+          },
+          "abnormal_pattern_score_native": [
+            "50_139",
+            "139_138",
+            "138_1"
+          ],
+          "measurements": {
+            "ranking_call_seconds": 65.35127911000018
+          },
+          "semantics": {
+            "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+            "score": "Native pattern score; not calibrated confidence.",
+            "deepth": "Native field spelling and value retained.",
+            "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+            "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+          }
+        }
+      }
+    },
+    {
+      "evidence_id": "ev_pattern_0001",
+      "type": "EvidenceLink",
+      "linked_entity": "pattern_0001",
+      "entity_name": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+      "evidence_type": "diagnostic_pattern",
+      "timestamp": null,
+      "title": "Nezha ranked event pattern",
+      "content": "Source template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started\nTarget template: TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete",
+      "details": {
+        "native_export_pattern": {
+          "position": 1,
+          "native": {
+            "events": "50_49",
+            "score": 1.0,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm"
+          },
+          "event_descriptions": {
+            "source_template_id": 50,
+            "target_template_id": 49,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete"
+          }
+        }
+      }
+    }
+  ],
+  "attributes": {
+    "ranked_root_causes": [
+      {
+        "entity_id": "pattern_0001",
+        "entity_name": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+        "rank": 1,
+        "score": 1.0,
+        "diagnostic_metadata": {
+          "native_pattern": {
+            "events": "50_49",
+            "score": 1.0,
+            "deepth": 1,
+            "pod": "frontend-579b9bff58-t2dbm"
+          },
+          "native_position": 1,
+          "rank_semantics": "native_pattern_list_position",
+          "event_descriptions": {
+            "source_template_id": 50,
+            "target_template_id": 49,
+            "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Placing order started",
+            "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Order placed complete"
+          }
+        }
+      }
+    ],
+    "timeline_events": [],
+    "relationships": [
+      {
+        "source_id": "pattern_0001",
+        "source_name": "frontend-579b9bff58-t2dbm | pattern 50_49 | position 1",
+        "target_id": "pod_d072f4256adcefb54c9e5bf9131e49a6f90a432403cc869647e5ad21fb3dfe28",
+        "target_name": "frontend-579b9bff58-t2dbm",
+        "type": "associated_with",
+        "weight": null,
+        "evidence_ids": [
+          "ev_pattern_0001"
+        ]
+      }
+    ],
+    "validation_report": {
+      "required_keys_present": true,
+      "entity_count": 3,
+      "root_cause_count": 1,
+      "relationship_count": 1,
+      "event_count": 0,
+      "evidence_count": 2,
+      "issues": []
+    }
+  }
+}

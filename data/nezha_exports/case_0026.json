@@ -1,0 +1,180 @@
+{
+  "export_schema_version": "1.0",
+  "method": "Nezha original implementation with export launcher",
+  "case_index": 26,
+  "namespace": "hipster",
+  "context": {
+    "abnormal_window_time": "2022-08-23 12:12",
+    "time_semantics": "Native query window string; timezone unspecified. Not an event timestamp."
+  },
+  "patterns": [
+    {
+      "position": 1,
+      "native": {
+        "events": "120_198",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 120,
+        "target_template_id": 198,
+        "source": "adservice hipstershop.AdService/<:SPANID:> start",
+        "target": "MemoryUsageRate(%)"
+      }
+    },
+    {
+      "position": 2,
+      "native": {
+        "events": "28_119",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 28,
+        "target_template_id": 119,
+        "source": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> Received ad request (context words=<:ITEM:>",
+        "target": "adservice hipstershop.AdServiceImpl/getAds end"
+      }
+    },
+    {
+      "position": 3,
+      "native": {
+        "events": "28_120",
+        "score": 1.0,
+        "deepth": 4,
+        "pod": "adservice-5f6585d649-fnmft",
+        "resource": "MemoryUsageRate(%)"
+      },
+      "event_descriptions": {
+        "source_template_id": 28,
+        "target_template_id": 120,
+        "source": "<:NUM:>:<:NUM:>:<:NUM:>.<:NUM:> INFO - TraceID: <:TRACEID:> SpanID: <:SPANID:> Received ad request (context words=<:ITEM:>",
+        "target": "adservice hipstershop.AdService/<:SPANID:> start"
+      }
+    },
+    {
+      "position": 4,
+      "native": {
+        "events": "18_78",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 78,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.ProductCatalogService/GetProduct start"
+      }
+    },
+    {
+      "position": 5,
+      "native": {
+        "events": "18_17",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 17,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad started"
+      }
+    },
+    {
+      "position": 6,
+      "native": {
+        "events": "18_80",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 80,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CurrencyService/GetSupportedCurrencies start"
+      }
+    },
+    {
+      "position": 7,
+      "native": {
+        "events": "18_82",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 82,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CartService/GetCart start"
+      }
+    },
+    {
+      "position": 8,
+      "native": {
+        "events": "18_84",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 84,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.CurrencyService/Convert start"
+      }
+    },
+    {
+      "position": 9,
+      "native": {
+        "events": "18_86",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 18,
+        "target_template_id": 86,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page started",
+        "target": "frontend hipstershop.RecommendationService/ListRecommendations start"
+      }
+    },
+    {
+      "position": 10,
+      "native": {
+        "events": "16_15",
+        "score": 1.0,
+        "deepth": 1,
+        "pod": "frontend-579b9bff58-t2dbm"
+      },
+      "event_descriptions": {
+        "source_template_id": 16,
+        "target_template_id": 15,
+        "source": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Choose Ad complete",
+        "target": "TraceID: <:TRACEID:> SpanID: <:SPANID:> Serving product page complete"
+      }
+    }
+  ],
+  "abnormal_pattern_score_native": [
+    "191_138",
+    "18_191",
+    "138_1"
+  ],
+  "measurements": {
+    "ranking_call_seconds": 62.25268662500093
+  },
+  "semantics": {
+    "position": "One based native list position, not a distinct service rank or tie aware evaluation rank.",
+    "score": "Native pattern score; not calibrated confidence.",
+    "deepth": "Native field spelling and value retained.",
+    "event_descriptions": "Resolved with Nezha from_id_to_template using the current template miner.",
+    "ground_truth": "Not exported as diagnostic predictions. Case indices follow native invocation order."
+  }
+}

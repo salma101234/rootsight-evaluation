@@ -1,0 +1,74 @@
+{
+  "timestamp": 1647749457,
+  "level": "service",
+  "cmdb_id": "recommendationservice",
+  "failure_type": "k8s容器cpu负载",
+  "cand": [
+    {
+      "ntype": "pod",
+      "id": 34,
+      "score": 617.9307774665102,
+      "path": "pod: recommendationservice-2 --15.64--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "name": "recommendationservice-2"
+    },
+    {
+      "ntype": "pod",
+      "id": 33,
+      "score": 413.6779586723068,
+      "path": "pod: recommendationservice-1 --17.89--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "name": "recommendationservice-1"
+    },
+    {
+      "ntype": "pod",
+      "id": 32,
+      "score": 272.6919498209705,
+      "path": "pod: recommendationservice-0 --14.15--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "name": "recommendationservice-0"
+    },
+    {
+      "ntype": "api",
+      "id": 32,
+      "score": 49.65865100093395,
+      "path": "api: recommendationservice-/hipstershop.ProductCatalogService/ListProducts --17.39--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "name": "recommendationservice-/hipstershop.ProductCatalogService/ListProducts"
+    },
+    {
+      "ntype": "api",
+      "id": 33,
+      "score": 47.62966571029569,
+      "path": "api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "name": "recommendationservice-/hipstershop.RecommendationService/ListRecommendations"
+    },
+    {
+      "ntype": "pod",
+      "id": 35,
+      "score": 38.62443590415308,
+      "path": "pod: recommendationservice2-0 --13.29--> api: recommendationservice-/hipstershop.RecommendationService/ListRecommendations",
+      "name": "recommendationservice2-0"
+    },
+    {
+      "ntype": "api",
+      "id": 27,
+      "score": 10.419932104773867,
+      "name": "frontend-hipstershop.RecommendationService/ListRecommendations"
+    },
+    {
+      "ntype": "pod",
+      "id": 24,
+      "score": 5.187213540102885,
+      "name": "paymentservice-0"
+    },
+    {
+      "ntype": "pod",
+      "id": 30,
+      "score": 5.103098261075417,
+      "name": "productcatalogservice-2"
+    },
+    {
+      "ntype": "pod",
+      "id": 19,
+      "score": 5.083192140711191,
+      "name": "emailservice2-0"
+    }
+  ]
+}

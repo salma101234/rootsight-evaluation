@@ -1,0 +1,48 @@
+{
+  "run_id": "20261221_231205_925960Z",
+  "scenario": "emailservice_mem_1",
+  "method": "TraceDiag-style",
+  "started_at_utc": "2026-12-21T23:12:05.927029+00:00",
+  "source_mode": "run_model",
+  "status": "PASS",
+  "timings_seconds": {
+    "model_execution": 53.89072640001541,
+    "evidence_preparation": 0.002763700031209737,
+    "explanation_modelling": 0.011183100054040551,
+    "timeline_figure_preparation": 1.2446906000259332,
+    "validation": 0.06051739997928962,
+    "transformation_total": 0.013946800085250288,
+    "measured_processing_total": 1.2586374001111835
+  },
+  "artifacts": {
+    "raw.json": {
+      "sha256": "7ab5e9972dea5c474c79a53813471afdadbe255106c1537ac73454c30552ae45",
+      "bytes": 5768
+    },
+    "raw_metadata.json": {
+      "sha256": "1ac382101414d2f0e06a31ff39fd3a126ba4642ea6bd26aeeb4380cca6778176",
+      "bytes": 1299
+    },
+    "seg.json": {
+      "sha256": "ed116d786f952afd278a11e7524a648137739a165e797014ee36d4b8be79dc34",
+      "bytes": 31071
+    },
+    "use.json": {
+      "sha256": "9db62b61eaa0b0fc7632981538f2652b951c5cd1cb1da5608c0820a7bfc9d137",
+      "bytes": 21933
+    },
+    "validation\\raw_to_use_validation.json": {
+      "sha256": "d7e54ef5b3bbb3b3127a47ac0f03c5286ca049da5f6d20b5b979eabe939de29f",
+      "bytes": 514494
+    },
+    "validation\\use_to_seg_validation.json": {
+      "sha256": "1e0001d8ac3ac694513008dc7b3b34178c9d1caccaa0c7c9f738670b0112120a",
+      "bytes": 666289
+    },
+    "validation\\visual_preparation.json": {
+      "sha256": "629605c304846068295d97c6fbfa10f6aa232a35ea67c9dc7e1f085d0702bb97",
+      "bytes": 569
+    }
+  },
+  "finished_at_utc": "2026-12-21T23:13:01.282018+00:00"
+}

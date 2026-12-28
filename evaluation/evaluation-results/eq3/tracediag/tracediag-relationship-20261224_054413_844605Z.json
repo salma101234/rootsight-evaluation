@@ -1,0 +1,61 @@
+{
+  "scenario": "checkoutservice_cpu/1",
+  "expected": {
+    "source": "frontendservice",
+    "target": "checkoutservice",
+    "type": "trace_parent_child",
+    "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+    "duration": 212952.0,
+    "statusCode": 0
+  },
+  "generic_baseline": {
+    "status": "PASS",
+    "matches": [
+      {
+        "path": [
+          "causal_links",
+          4
+        ],
+        "record": {
+          "source": "frontendservice",
+          "target": "checkoutservice",
+          "type": "trace_parent_child",
+          "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+          "duration": 212952.0,
+          "statusCode": 0
+        }
+      }
+    ]
+  },
+  "rootsight": {
+    "status": "PASS",
+    "edges": [
+      {
+        "source": "svc_frontendservice",
+        "target": "svc_checkoutservice",
+        "type": "ExplanationRelationship",
+        "relationship_type": "trace_parent_child",
+        "weight": null,
+        "evidence_ids": [
+          "ev_005"
+        ]
+      }
+    ],
+    "linked_records": [
+      {
+        "source": "frontendservice",
+        "target": "checkoutservice",
+        "type": "trace_parent_child",
+        "traceID": "16f46b37c99b7d8c962cb8d5d65befde",
+        "duration": 212952.0,
+        "statusCode": 0
+      }
+    ]
+  },
+  "inputs": {
+    "model": null,
+    "raw": "evaluation/experiments/checkoutservice_cpu_1/tracediag/20261221_231018_447552Z/raw.json",
+    "seg": "evaluation/evaluation-results/eq2/run-03pn2_1y/tracediag/checkoutservice_cpu_1/seg.json",
+    "use": null
+  }
+}
